@@ -130,7 +130,7 @@ em{font-style:normal;color:var(--rose)}
   font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-deep);
 }
 .eyebrow .bar{display:inline-block;width:4px;height:15px;flex:0 0 auto;background:var(--pink);border-radius:2px}
-.section-title{font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.32;margin-bottom:20px;max-width:22em}
+.section-title{font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.32;margin-bottom:20px;max-width:30em}
 .section-lede{font-size:clamp(.98rem,1.25vw,1.06rem);color:var(--muted);max-width:44em;margin-bottom:40px;line-height:1.75}
 
 /* ---------- 히어로 ---------- */
@@ -142,8 +142,8 @@ em{font-style:normal;color:var(--rose)}
 .hero::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background:
-    radial-gradient(660px 400px at 82% 10%,rgba(232,140,165,.22),transparent 68%),
-    radial-gradient(560px 380px at 6% 92%,rgba(217,240,231,.85),transparent 70%);
+    radial-gradient(1000px 680px at 100% -8%,rgba(232,140,165,.26),transparent 72%),
+    radial-gradient(820px 560px at -6% 104%,rgba(217,240,231,.7),transparent 68%);
 }
 .hero-in{position:relative}
 .hero-title{font-size:clamp(2.05rem,5.2vw,3.9rem);line-height:1.2;letter-spacing:-0.038em;margin-bottom:26px}
@@ -174,9 +174,9 @@ em{font-style:normal;color:var(--rose)}
 }
 .stat-num{
   font-size:clamp(2.4rem,3.6vw,3.05rem);font-weight:800;letter-spacing:-0.04em;
-  line-height:1;color:var(--ink);margin-bottom:16px;
+  line-height:1;color:var(--rose);margin-bottom:16px;
 }
-.stat-num small{font-size:.4em;font-weight:800;color:var(--rose);margin-left:4px;letter-spacing:0}
+.stat-num small{font-size:.4em;font-weight:800;color:var(--ink);margin-left:4px;letter-spacing:0}
 .stat-label{font-size:15px;font-weight:700;color:var(--ink);letter-spacing:-0.02em;margin-bottom:8px}
 .stat-desc{font-size:13.5px;line-height:1.68;color:var(--muted)}
 
@@ -342,7 +342,7 @@ em{font-style:normal;color:var(--rose)}
   backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   color:#FBF7F2;font-family:inherit;font-size:14px;font-weight:700;
   letter-spacing:-0.02em;line-height:1.15;cursor:pointer;
-  box-shadow:0 14px 30px -14px rgba(62,43,35,.6);
+  box-shadow:0 14px 30px -14px rgba(62,43,35,.6),0 0 0 1px rgba(251,247,242,.22);
   transition:border-color .16s ease,transform .16s ease,background-color .16s ease;
 }
 .amb-launcher:hover{background:#4B352B;transform:translateY(-1px)}
