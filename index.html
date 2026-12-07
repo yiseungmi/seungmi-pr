@@ -1103,7 +1103,8 @@ code{
     {
       id: 'redi', q: '@redi.action은 어떤 채널인가요?',
       k: ['redi', '레디', '인스타', '유튜브', '채널', '숏폼', '릴스', '쇼츠', '타깃'],
-      a: '@redi.action은 ‘뷰티 마케팅 부트캠프에 다니는 취준생의 하루’를 담는 인스타그램 릴스·유튜브 쇼츠 채널입니다. 진로와 취업을 고민하는 20대, 뷰티 마케팅 지망생을 타깃으로 2026년 10월부터 기획·촬영·편집·디자인·분석을 1인 100%로 맡고 있습니다.'
+      a: '@redi.action은 ‘뷰티 마케팅 부트캠프에 다니는 취준생의 하루’를 담는 인스타그램 릴스·유튜브 쇼츠 채널입니다. 진로와 취업을 고민하는 20대, 뷰티 마케팅 지망생을 타깃으로 2026년 10월부터 기획·촬영·편집·디자인·분석을 1인 100%로 맡고 있습니다.',
+      link: { label: '@redi.action 인스타그램', href: 'https://www.instagram.com/redi.action/' }
     },
     {
       id: 'cardnews', q: '카드뉴스는 어떻게 만들었나요?',
@@ -1143,7 +1144,8 @@ code{
     {
       id: 'bluron', q: 'Bluron은 뭔가요?',
       k: ['bluron', '블루론', '마카롱', '틴트팟', '립앤치크', '광고영상'],
-      a: '‘Bluron’은 마카롱처럼 생긴 블러리 틴트팟(립앤치크)을 가정해 만든 가상 브랜드입니다. 제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷으로 광고를 구성하고, 모든 컷에서 ‘Bluron’ 각인이 같은 모양으로 유지되도록 생성했습니다. 영상은 유튜브 링크로 볼 수 있습니다.'
+      a: '‘Bluron’은 마카롱처럼 생긴 블러리 틴트팟(립앤치크)을 가정해 만든 가상 브랜드입니다. 제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷으로 광고를 구성하고, 모든 컷에서 ‘Bluron’ 각인이 같은 모양으로 유지되도록 생성했습니다. 영상은 유튜브 링크로 볼 수 있습니다.',
+      link: { label: 'Bluron 광고 영상 보기', href: 'https://youtube.com/shorts/q8-iStUGqha?feature=share' }
     },
     {
       id: 'adesi', q: '아데시 팝업은 어떤 일이었나요?',
@@ -1203,12 +1205,14 @@ code{
     {
       id: 'hire', q: '채용·협업 제안은 어떻게 하나요?',
       k: ['채용', '면접', '협업', '함께', '제안', '구인', '지원', '일하고', '포지션'],
-      a: '채용과 협업 제안은 이메일 ' + EMAIL + '로 보내 주시면 됩니다. 숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 분야에서 함께 일하고 싶습니다.'
+      a: '채용과 협업 제안은 이메일 ' + EMAIL + '로 보내 주시면 됩니다. 숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 분야에서 함께 일하고 싶습니다.',
+      link: { label: EMAIL, href: 'mailto:' + EMAIL }
     },
     {
       id: 'contact', q: '연락은 어떻게 하나요?',
       k: ['연락', '이메일', '메일', '문의', 'dm', '컨택', '연락처', '주소'],
-      a: '이메일 ' + EMAIL + ', 인스타그램 @redi.action DM, 유튜브 @redi.action으로 연락하시면 됩니다.'
+      a: '이메일 ' + EMAIL + ', 인스타그램 @redi.action DM, 유튜브 @redi.action으로 연락하시면 됩니다.',
+      link: { label: EMAIL, href: 'mailto:' + EMAIL }
     },
     {
       id: 'private', q: '전화번호 알려주세요',
@@ -1294,7 +1298,7 @@ code{
       });
       if (score > bestScore) { bestScore = score; best = item; }
     });
-    if (best && bestScore >= 2) return { text: best.a };
+    if (best && bestScore >= 2) return { text: best.a, link: best.link || null };
     return { text: UNKNOWN, link: { label: EMAIL, href: 'mailto:' + EMAIL } };
   }
 
