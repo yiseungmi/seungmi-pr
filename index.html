@@ -1847,7 +1847,7 @@ body.scenes .scene-bar .mslate{display:block}
   function go(i, push) {
     if (i < 0 || i >= list.length) return;
     show(i);
-    if (push !== false) history.pushState(null, '', i ? '#' + list[i].id : location.pathname + location.search);
+    if (push !== false) { try { history.pushState(null, '', i ? '#' + list[i].id : location.pathname + location.search); } catch (e) {} }
   }
   /* 슬레이트를 치면: 큰 슬레이트가 올라와 "딱" 하고 다음 장면으로 */
   function clapTo(i) {
@@ -1872,8 +1872,8 @@ body.scenes .scene-bar .mslate{display:block}
     try { window.slateClack(0.62); } catch (e) {}
     /* 3) 탁! 그리고 다음 씬 */
     setTimeout(function () { slate.classList.add('hit'); }, 490);
-    setTimeout(function () { go(i); next.style.visibility = ''; cut.classList.add('out'); }, 900);
-    setTimeout(function () { cut.classList.remove('on', 'out'); busy = false; }, 1220);
+    setTimeout(function () { next.style.visibility = ''; cut.classList.add('out'); try { go(i); } catch (e) {} }, 900);
+    setTimeout(function () { cut.classList.remove('on', 'out'); next.style.visibility = ''; busy = false; }, 1220);
   }
   function setMode(scenes) {
     on = scenes;
