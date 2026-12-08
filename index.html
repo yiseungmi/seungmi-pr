@@ -555,6 +555,13 @@ main,.ftr{position:relative;z-index:1}
 #story .tl li.next p{color:var(--muted)}
 #story .tl li.next .tl-when{color:var(--rose-deep)}
 @media (max-width:720px){.takes li{grid-template-columns:1fr;margin-bottom:10px}.takes .res{grid-column:1}.roll>div{grid-template-columns:1fr;gap:4px}}
+.cta-btns{align-items:flex-start}
+.sns summary{list-style:none;width:100%}
+.sns summary::-webkit-details-marker{display:none}
+.sns-menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.sns-menu a{flex:1 1 auto;display:flex;justify-content:center;gap:8px;padding:11px 16px;border-radius:11px;background:#FBF7F2;font-size:14px;font-weight:700;color:#3E2B23;white-space:nowrap}
+.sns-menu a:hover{background:#F7D6E1;text-decoration:none}
+@media (max-width:720px){.sns{flex:1 1 100%;width:100%}.cta-btns{align-items:stretch}}
 #intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#FBF7F2;transition:opacity .5s,visibility .5s}
 #intro.out{opacity:0;visibility:hidden}
 .slate{width:min(340px,82vw);font-family:var(--mono)}
@@ -628,7 +635,6 @@ main,.ftr{position:relative;z-index:1}
               <p class="hcard-name">이승미</p>
               <p class="hcard-role">BEAUTY CONTENT MARKETER</p>
             </div>
-            <span class="hcard-badge">2026 지원용</span>
           </div>
           <div class="hcard-stats">
             <div>
@@ -1000,7 +1006,14 @@ main,.ftr{position:relative;z-index:1}
       </div>
       <div class="cta-btns">
         <a class="btn btn-rose" href="mailto:imgnueseel@gmail.com">이메일 보내기 <span class="ar" aria-hidden="true">→</span></a>
-        <a class="btn btn-line" href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">@redi.action 보기</a>
+        <details class="sns">
+          <summary class="btn btn-line">@redi.action 보기</summary>
+          <div class="sns-menu">
+            <a href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램 <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/@redi.action" target="_blank" rel="noopener">유튜브 <span aria-hidden="true">↗</span></a>
+            <a href="https://www.tiktok.com/@redi.action" target="_blank" rel="noopener">틱톡 <span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
       </div>
     </div>
   </section>
@@ -1019,6 +1032,7 @@ main,.ftr{position:relative;z-index:1}
         <a href="mailto:imgnueseel@gmail.com">imgnueseel@gmail.com</a>
         <a href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램 @redi.action</a>
         <a href="https://www.youtube.com/@redi.action" target="_blank" rel="noopener">유튜브 @redi.action</a>
+        <a href="https://www.tiktok.com/@redi.action" target="_blank" rel="noopener">틱톡 @redi.action</a>
       </div>
       <a class="ftr-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
     </div>
@@ -1583,6 +1597,18 @@ main,.ftr{position:relative;z-index:1}
     o.addEventListener('click', close);
     setTimeout(close, 1700);
   }
+})();
+</script>
+<script>
+(function () {
+  var d = document.querySelector('.sns');
+  if (!d) return;
+  document.addEventListener('click', function (e) {
+    if (!d.contains(e.target) || e.target.closest('.sns-menu a')) d.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+  });
 })();
 </script>
 </body>
