@@ -787,17 +787,18 @@ body.scenes .scene-bar{display:grid;grid-template-columns:1fr auto 1fr;align-ite
   #caps .wrap,#about .wrap,#story .wrap{max-width:1360px}
 
   /* NG → OK: 네 개의 테이크를 나란히 */
-  #caps .takes{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px;counter-reset:take}
+  #caps .takes{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px;counter-reset:take;align-items:stretch}
   #caps .takes li{counter-increment:take;display:flex;flex-direction:column;gap:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;box-shadow:var(--shadow-1)}
   #caps .takes h3{font-size:1.2rem;align-self:auto;margin-bottom:16px}
   #caps .takes h3::before{content:"TAKE 0" counter(take);display:block;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.14em;color:var(--rose-deep);margin-bottom:6px}
-  #caps .takes .ng{padding:14px 16px}
+  #caps .takes .ng{padding:12px 16px}
+  #caps .takes .ok{margin-bottom:14px}
   #caps .takes .ng p{text-decoration:line-through;text-decoration-color:rgba(212,106,135,.55);text-decoration-thickness:1.5px}
-  #caps .takes .ok{position:relative;margin-top:30px;padding:16px;background:#3E2B23;border-color:#3E2B23;color:#FFF6EF;box-shadow:none;flex:1}
+  #caps .takes .ok{position:relative;margin-top:28px;padding:14px 16px;background:#3E2B23;border-color:#3E2B23;color:#FFF6EF;box-shadow:none}
   #caps .takes .ok::before{content:"↓";position:absolute;left:50%;top:-26px;transform:translateX(-50%);font-weight:900;color:var(--rose-mid)}
   #caps .takes .ok span{color:#F0B7C6}
   #caps .takes div p{font-size:15px;line-height:1.6}
-  #caps .takes .res{font-size:1.05rem;font-weight:900;padding:14px 0 0;margin-top:14px;border-top:1px dashed var(--line);color:var(--rose-mid)}
+  #caps .takes .res{font-size:1.05rem;font-weight:900;padding:12px 0 0;margin-top:0;border-top:1px dashed var(--line);color:var(--rose-mid)}
   #caps .takes-note{margin-top:14px}
 
   /* 크레딧: 역할 4칸 + 학력·현장·도구 3칸 */
