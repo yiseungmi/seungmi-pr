@@ -648,9 +648,6 @@ body.scenes .jump img{display:block;width:100%;height:min(240px,32vh);object-fit
   body.scenes .work-media{grid-column:2;grid-row:1/span 3;min-width:0}
   body.scenes .work-media>.grp:first-child,body.scenes .work-media>.duo:first-child>.grp{margin-top:0}
   body.scenes .work:not(:has(.work-media)){grid-template-columns:1fr}
-  body.scenes #w1 .row.wide{max-width:640px}
-  body.scenes #w1 .row.narrow{max-width:360px}
-  body.scenes #w1 .grp:not(:first-child){margin-top:14px}
   body.scenes #w3 .row.slides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 }
 @media (max-width:899px){
@@ -832,6 +829,41 @@ body.scenes .scene-bar{display:grid;grid-template-columns:1fr auto 1fr;align-ite
   #story .tl li.next{background:linear-gradient(165deg,#C65A78,#8E3550 80%)}
   #story .tl li.next .tl-when{color:#FFE3EA}
   #story .tl li.next p{color:#FBE1E8}
+}
+/* ===== 3~6씬: 프로젝트를 화면 가득 ===== */
+@media (min-width:1100px){
+  body.scenes #projects .wrap{max-width:1380px}
+  body.scenes .work{grid-template-columns:320px minmax(0,1fr);column-gap:40px;padding:30px 32px}
+  body.scenes .work h3{font-size:1.45rem}
+  body.scenes .work-desc{font-size:15px;line-height:1.7}
+  body.scenes .work-stat b{font-size:2.2rem}
+  body.scenes .grp-h{font-size:13.5px}
+  body.scenes .row figcaption{font-size:12.5px}
+
+  /* 레디: 카드뉴스는 오른쪽 크게, 썸네일은 왼쪽 설명 아래 */
+  body.scenes #w1{grid-template-rows:auto auto auto 1fr}
+  body.scenes #w1 .work-media{display:contents}
+  body.scenes #w1 .work-media>.grp:first-child{grid-column:2;grid-row:1/-1;margin-top:0;align-self:center}
+  body.scenes #w1 .work-media>.grp:nth-child(2){grid-column:1;grid-row:2;margin-top:20px}
+  body.scenes #w1 .row.narrow{max-width:none;gap:8px}
+  body.scenes #w1 .row.narrow img{height:clamp(120px,18vh,200px);object-fit:cover;object-position:50% 25%}
+  body.scenes #w1>.btn{grid-row:3;margin-top:18px}
+  body.scenes #w1 .row.wide{max-width:none}
+
+  /* 영상 4컷은 넓게 */
+  body.scenes #w2 .row.four{gap:14px}
+
+  /* 듀이트리: 핵심 슬라이드 크게, 나머지 둘은 옆에 */
+  body.scenes #w3 .row.slides{grid-template-columns:1.55fr 1fr;gap:16px;align-items:center}
+  body.scenes #w3 .row.slides figure:first-child{grid-row:1/span 2}
+  body.scenes #w3 .row.slides figure{flex:none!important}
+
+  /* AI: 캐릭터 시트와 광고 컷, 화보를 넓게 */
+  body.scenes #w4 .duo{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px}
+  body.scenes #w4 .row{gap:12px}
+  body.scenes #w4 .duo .row:not(:only-child) img,body.scenes #w4 .duo .grp+.grp img{height:clamp(190px,28vh,320px);object-fit:cover}
+  body.scenes #w4 .row.four img{height:clamp(140px,20vh,240px);object-fit:cover;object-position:50% 30%}
+  body.scenes #w4 .grp{margin-top:16px}
 }
 #intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#FBF7F2;transition:opacity .5s,visibility .5s}
 #intro.out{opacity:0;visibility:hidden}
