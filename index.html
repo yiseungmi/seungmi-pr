@@ -528,6 +528,33 @@ main,.ftr{position:relative;z-index:1}
 .mb-imgs img{width:100%;border:1px solid var(--line);border-radius:12px}
 .mb-imgs figcaption{font-size:11.5px;color:var(--faint);margin-top:6px;line-height:1.5}
 @media (max-width:720px){.trio{grid-template-columns:1fr}}
+.takes{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:12px}
+.takes li{display:grid;grid-template-columns:90px 1fr 1fr;gap:10px 14px;align-items:stretch}
+.takes h3{font-size:14.5px;align-self:center}
+.takes .ng,.takes .ok{border-radius:14px;padding:14px 18px;border:1px solid var(--line)}
+.takes .ng{background:transparent;border-style:dashed;color:var(--faint)}
+.takes .ok{background:var(--card);box-shadow:var(--shadow-1);color:var(--ink);font-weight:700}
+.takes span{display:block;font-size:11px;font-weight:900;letter-spacing:.14em;margin-bottom:4px}
+.takes .ok span{color:var(--rose-deep)}
+.takes div p{font-size:13.8px;line-height:1.65}
+.takes .res{grid-column:3;font-size:12.5px;font-weight:800;color:var(--rose-deep);padding:0 4px 10px}
+.takes-note{font-size:12px;color:var(--faint);margin-top:8px}
+.roll{margin:34px 0 22px;border-top:2px solid var(--ink)}
+.roll>div{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.roll dt{font-size:13px;font-weight:800;color:var(--rose-deep);letter-spacing:.06em}
+.roll b{display:block;font-size:1.15rem;margin-bottom:4px}
+.roll span{font-size:13.8px;color:var(--muted)}
+#story .tl{display:block;border-left:2px solid var(--line);margin-left:6px}
+#story .tl li{background:none;border:0;box-shadow:none;border-radius:0;padding:0 0 28px 26px;transform:none}
+#story .tl li::before{left:-7px;right:auto;top:4px;width:12px;height:12px;border-radius:50%;background:var(--rose)}
+#story .tl li .tl-icon{display:none}
+#story .tl li .tl-when{margin-bottom:4px}
+#story .tl li p{font-size:13.5px}
+#story .tl li.next{color:inherit;padding-bottom:0}
+#story .tl li.next h3{color:var(--ink)}
+#story .tl li.next p{color:var(--muted)}
+#story .tl li.next .tl-when{color:var(--rose-deep)}
+@media (max-width:720px){.takes li{grid-template-columns:1fr;margin-bottom:10px}.takes .res{grid-column:1}.roll>div{grid-template-columns:1fr;gap:4px}}
 #intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#FBF7F2;transition:opacity .5s,visibility .5s}
 #intro.out{opacity:0;visibility:hidden}
 .slate{width:min(340px,82vw);font-family:var(--mono)}
@@ -554,9 +581,10 @@ main,.ftr{position:relative;z-index:1}
       <span class="brand-tx">이승미 <span aria-hidden="true">·</span> 뷰티 콘텐츠 마케터</span>
     </a>
     <nav class="nav" aria-label="페이지 목차">
-      <a href="#story">스토리</a>
-      <a href="#caps">역량</a>
-      <a href="#projects">프로젝트</a>
+      <a href="#projects">작품</a>
+      <a href="#caps">NG·OK</a>
+      <a href="#about">크레딧</a>
+      <a href="#story">메이킹</a>
       <a href="#proposal">제안</a>
       <a href="#docs">서류</a>
       <button type="button" class="btn btn-rose btn-sm" data-bot-open>Q&amp;A 챗봇</button>
@@ -588,7 +616,7 @@ main,.ftr{position:relative;z-index:1}
             <span class="tag"><i aria-hidden="true"></i>인스타·유튜브 @redi.action</span>
           </div>
           <div class="hero-cta">
-            <a class="btn btn-solid" href="#projects">대표 프로젝트 보기 <span class="ar" aria-hidden="true">→</span></a>
+            <a class="btn btn-solid" href="#projects">작품부터 보기 <span class="ar" aria-hidden="true">→</span></a>
             <button type="button" class="btn btn-line" data-bot-open>Q&amp;A 챗봇에게 묻기</button>
           </div>
         </div>
@@ -649,208 +677,14 @@ main,.ftr{position:relative;z-index:1}
     </div>
   </div>
 
-  <!-- ===== 스토리 ===== -->
-  <section class="sec" id="story" aria-labelledby="story-h">
-    <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">01</span><span class="sec-eyebrow">Story &amp; Timeline</span></div>
-      <h2 id="story-h" class="rv">왜 이승미인가요?</h2>
-      <p class="story-quote rv">전공도, 현장도, 채널도 — <em>직접 해 보고 숫자로 확인</em>한 것들입니다.</p>
-      <p class="story-txt rv">
-        중국학전공에서 <strong>중국 소비자 대상 마케팅</strong>을 수강하며 시장의 언어를 먼저 익혔습니다.
-        콘서트·행사 현장과 뷰티 브랜드 ‘아데시’ 팝업스토어에서 <strong>고객의 질문과 망설임을 직접</strong> 받았고,
-        서울시 AI 기반 K-뷰티 부트캠프에서 상품기획·브랜딩·데이터 분석·AI 콘텐츠를 실습했습니다.
-      </p>
-      <p class="story-txt rv">
-        그 이론은 채널에서 바로 시험했습니다. <strong>@redi.action</strong>을 1인으로 운영하며 영상별 지표를 표로 정리했고,
-        제목과 첫 장면, 자막을 바꿀 때마다 같은 지표로 다시 확인했습니다.
-        그 결과 유튜브 쇼츠 계속 시청 비율은 <strong>12.0%에서 32.5%</strong>가 됐고,
-        조회의 <strong>98.9%는 팔로워가 아닌</strong> 처음 만나는 시청자에게서 나왔습니다.
-      </p>
-
-      <div class="trio">
-        <article class="rv"><span>01</span><h3>트렌드 포착</h3><p>유행의 시작을 먼저 알아봅니다. 듀이트리 기업 과제에서 신흥 탄력 성분 보르피린을 먼저 제안했고, 과제 기간 중 관련 제품이 잇따라 출시됐습니다.</p></article>
-        <article class="rv"><span>02</span><h3>공감형 콘텐츠 기획</h3><p>리뷰를 쓰고 읽으며 소비자의 언어를 익혔고, 시청자의 상황에서 출발한 숏폼으로 조회의 98.9%를 처음 만나는 시청자에게서 얻었습니다.</p></article>
-        <article class="rv"><span>03</span><h3>데이터 검증</h3><p>유튜브 쇼츠 계속 시청 비율을 12.0%에서 32.5%로 높이며, 가설을 세우고 숫자로 확인하는 습관을 들였습니다.</p></article>
-      </div>
-
-      <ol class="tl">
-        <li class="rv">
-          <span class="tl-when">~ 2026.02</span>
-          <span class="tl-icon" aria-hidden="true">🎓</span>
-          <h3>중국학 전공</h3>
-          <p>중국학전공 · 중국 소비자 대상 마케팅 수강 · 新HSK 4급(2025.03)</p>
-        </li>
-        <li class="rv">
-          <span class="tl-when">2022.07 – 2026.11</span>
-          <span class="tl-icon" aria-hidden="true">🏬</span>
-          <h3>팝업·행사 현장</h3>
-          <p>콘서트·행사 운영 다수 · 대학 축제 2일간 신규 가입 60명 · 아데시 팝업 2일</p>
-        </li>
-        <li class="rv">
-          <span class="tl-when">2026.09 – 2026.12</span>
-          <span class="tl-icon" aria-hidden="true">💄</span>
-          <h3>K-뷰티 부트캠프</h3>
-          <p>서울시 AI 기반 K-뷰티 실무인재 양성 과정 · 듀이트리 6인 팀 기업 과제 · 12월 수료 예정</p>
-        </li>
-        <li class="rv">
-          <span class="tl-when">2026.10 – 현재</span>
-          <span class="tl-icon" aria-hidden="true">📈</span>
-          <h3>숏폼 데이터 실험</h3>
-          <p>@redi.action 1인 운영 · 영상별 조회·계속 시청·건너뛰기 표 정리 · 틀린 가설 수정</p>
-        </li>
-        <li class="next rv">
-          <span class="tl-when">NEXT</span>
-          <span class="tl-icon" aria-hidden="true">✦</span>
-          <h3>뷰티 콘텐츠·인플루언서 마케터</h3>
-          <p>시딩 성과를 숫자로 읽고, 다음 캠페인의 크리에이터 소싱과 가이드로 돌려놓는 일</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ===== 역량 ===== -->
-  <section class="sec sec-line" id="caps" aria-labelledby="caps-h">
-    <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">02</span><span class="sec-eyebrow">Core Strengths</span></div>
-      <h2 id="caps-h" class="rv">핵심 역량 4가지</h2>
-      <p class="sec-lede rv">말로만 하지 않고, 숫자와 결과물로 남긴 네 가지입니다.</p>
-
-      <div class="caps">
-        <article class="cap rv">
-          <span class="cap-no">01</span>
-          <h3>데이터로 먼저 검증하는 숏폼 기획</h3>
-          <p class="cap-stat"><b>2.7배</b><span>유튜브 쇼츠 계속 시청<br>12.0% → 32.5%</span></p>
-          <ul>
-            <li>계속 시청 12.0%→32.5%, <b>유효 조회 영상당 22→423회</b> (2026.12.4 캡처)</li>
-            <li>인스타 첫 3초 건너뛰기 78.5%→44.3%, 평균 조회 4→8초, 조회 <b>173→1,194회</b> (12.2 캡처)</li>
-            <li>조회의 <b>98.9%가 비팔로워</b>, 유튜브 시청자 98%가 신규 — 처음 만나는 시청자에게서 나온 반응</li>
-          </ul>
-        </article>
-
-        <article class="cap rv">
-          <span class="cap-no">02</span>
-          <h3>소비자·현장을 직접 관찰하는 힘</h3>
-          <p class="cap-stat"><b>11장</b><span>피그마 카드뉴스<br>기획·촬영·디자인 1인</span></p>
-          <ul>
-            <li>아데시 팝업스토어 2일 — 고객 응대·제품 상세 안내·구매 유도·이벤트·재고 파악</li>
-            <li>퍼스널 컬러 진단 후기 × GPT 컬러리스트를 <b>3:4(1080×1440) 카드뉴스 11장</b>으로 제작</li>
-            <li>롬앤 제품으로 10년 추구미 분석, 뷰티 소모임 화보 촬영 — 브랜드·소비자·커뮤니티를 여러 방향에서</li>
-          </ul>
-        </article>
-
-        <article class="cap rv">
-          <span class="cap-no">03</span>
-          <h3>AI로 기획부터 숏폼까지 1인 완결</h3>
-          <p class="cap-stat"><b>1인</b><span>버추얼 모델 · 광고 영상<br>기획부터 편집까지</span></p>
-          <ul>
-            <li>힉스필드로 멕시코 B2B 입점을 가정한 <b>버추얼 모델과 캐릭터 시트</b> 제작, UGC형 소개 숏폼 구성</li>
-            <li>얼굴 클로즈업과 전신 앞·뒤를 같은 스타일로 맞춰 <b>영상마다 모델이 달라지지 않게</b> 기준을 세움</li>
-            <li>가상 브랜드 ‘Bluron’ — 제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷, 모든 컷에 같은 각인 유지</li>
-          </ul>
-        </article>
-
-        <article class="cap rv">
-          <span class="cap-no">04</span>
-          <h3>브랜드 기획·시딩 실행력</h3>
-          <p class="cap-stat"><b>5단계</b><span>채널에서 검증한 방식을<br>시딩에 옮긴 프레임</span></p>
-          <ul>
-            <li>듀이트리 신규 스킨케어 라인 6인 팀 — 신흥 탄력 성분 <b>‘보르피린(Volufiline)’을 먼저 제안</b>, 과제 기간 중 관련 제품이 잇따라 출시</li>
-            <li>30대 소비자 기준 <b>효과 70% · 피부 적합성 40.2% · 사용감 33.5%</b>(오픈서베이·화해 리포트)로 라인 구성</li>
-            <li>비건 브랜드 ‘메이링’ 기획, 톤28 블루 펩타이드 시딩 프레임 5단계 제안</li>
-          </ul>
-        </article>
-      </div>
-
-      <div class="cred">
-        <div class="cred-c rv">
-          <h3>EDUCATION</h3>
-          <ul>
-            <li>중국학전공 <span>(2021.03–2026.02 · 3.68/4.5)</span></li>
-            <li>서울시 AI 기반 K-뷰티 실무인재 양성 과정 <span>(2026.09–12 수료 예정)</span></li>
-            <li>新HSK 4급 <span>(2025.03)</span></li>
-          </ul>
-        </div>
-        <div class="cred-c rv">
-          <h3>FIELD</h3>
-          <ul>
-            <li>뷰티 브랜드 ‘아데시’ 팝업스토어 <span>(2026.11 · 2일)</span></li>
-            <li>콘서트·행사 현장 운영 다수 <span>((주)수호대 외 3곳)</span></li>
-            <li>대학 축제 신규 가입 유치 <span>(2일간 60명)</span></li>
-          </ul>
-        </div>
-        <div class="cred-c rv">
-          <h3>TOOLS</h3>
-          <ul>
-            <li>피그마 · 프리미어 프로 · 캡컷 · 블로</li>
-            <li>힉스필드 · 클로드 · ChatGPT · Gemini</li>
-            <li>인스타그램 인사이트 · 유튜브 스튜디오</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== 이런 사람 ===== -->
-  <section class="sec sec-line" id="about" aria-labelledby="about-h">
-    <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">03</span><span class="sec-eyebrow">About Me</span></div>
-      <h2 id="about-h" class="rv">이런 사람이에요</h2>
-      <p class="sec-lede rv">강점만 적지 않았습니다. 잘한 것도, 틀린 판단도 그대로 남겼습니다.</p>
-
-      <div class="about-grid">
-        <article class="ab rv">
-          <span class="ab-ic" aria-hidden="true">🗒️</span>
-          <h3>솔직함이 기본값</h3>
-          <p>잘된 것만 자랑하지 않습니다. 계속 시청 7.8%로 채널 최저를 기록한 영상도, 원인을 잘못 짚었던 판단도 포트폴리오에 그대로 적었습니다.</p>
-        </article>
-        <article class="ab rv">
-          <span class="ab-ic" aria-hidden="true">🛠️</span>
-          <h3>일단 직접 해 봅니다</h3>
-          <p>전공과 다른 뷰티로 진로를 바꿨고, 채널은 기획·촬영·편집·디자인·분석을 100% 혼자 합니다. 카드뉴스 11장도 AI 광고 영상도 직접 만들었습니다.</p>
-        </article>
-        <article class="ab rv">
-          <span class="ab-ic" aria-hidden="true">📊</span>
-          <h3>기록하고 숫자로 확인</h3>
-          <p>영상별 조회·계속 시청·건너뛰기·저장·공유를 표로 정리하고 캡처 기준일을 남깁니다. 기억이 아니라 기록으로 다음 편을 정합니다.</p>
-        </article>
-        <article class="ab warn rv">
-          <span class="ab-ic" aria-hidden="true">🔁</span>
-          <h3>단점 · 보완</h3>
-          <p>판단이 빨리 굳는 편입니다. 한 영상이 인스타에서 부진했을 때 원인을 팔로워 이탈로 단정했는데, 데이터를 나눠 보니 조회의 83.4%가 이미 비팔로워였습니다. 지금은 데이터를 나눠 보기 전에는 결론을 쓰지 않습니다.</p>
-        </article>
-      </div>
-
-      <div class="promise rv">
-        <h3>입사 후 3가지 약속</h3>
-        <div class="pr-grid">
-          <div>
-            <p class="pr-no">01</p>
-            <h4>시딩 성과를 한 표로</h4>
-            <p>조회수만 보지 않고 반응·저장·공유까지 한눈에 정리해, 다음 캠페인에 바로 반영하겠습니다.</p>
-          </div>
-          <div>
-            <p class="pr-no">02</p>
-            <h4>반응 좋은 첫 장면을 다음 가이드로</h4>
-            <p>반응이 좋았던 콘텐츠의 첫 장면과 메시지를 비교해 크리에이터 소싱과 가이드에 적용하겠습니다.</p>
-          </div>
-          <div>
-            <p class="pr-no">03</p>
-            <h4>트렌드를 미리 읽고 실행</h4>
-            <p>여러 채널에서 반복해 보이는 신호를 먼저 제안하겠습니다. 과제에서 보르피린을 먼저 제안했을 때처럼요.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ===== 프로젝트 ===== -->
   <section class="sec sec-line" id="projects" aria-labelledby="projects-h">
     <div class="wrap">
       <div class="sec-head-row">
         <div>
-          <div class="sec-head rv"><span class="sec-no">04</span><span class="sec-eyebrow">Key Projects</span></div>
-          <h2 id="projects-h" class="rv">핵심 프로젝트</h2>
-          <p class="sec-lede rv">직접 만들고 숫자로 확인한 것만 담았습니다. 카드를 누르면 과정과 결과가 펼쳐집니다.</p>
+          <div class="sec-head rv"><span class="sec-no">01</span><span class="sec-eyebrow">Now Showing</span></div>
+          <h2 id="projects-h" class="rv">작품부터 보여 드릴게요</h2>
+          <p class="sec-lede rv">설명보다 결과물이 먼저입니다. 카드를 누르면 만든 과정과 숫자가 펼쳐집니다.</p>
         </div>
       </div>
 
@@ -952,10 +786,149 @@ main,.ftr{position:relative;z-index:1}
     </div>
   </section>
 
+  <!-- ===== NG / OK ===== -->
+  <section class="sec" id="caps" aria-labelledby="caps-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">02</span><span class="sec-eyebrow">NG &amp; OK Takes</span></div>
+      <h2 id="caps-h" class="rv">NG를 내고, 다시 찍었습니다</h2>
+      <p class="sec-lede rv">잘된 컷만 남기지 않았습니다. 무엇이 틀렸고 어떻게 바꿨는지가 제가 일하는 방식입니다.</p>
+      <ol class="takes">
+        <li class="rv"><h3>제목</h3><div class="ng"><span>NG</span><p>‘뷰티 마케팅 부트캠프 다니는 갓생 브이로그’</p></div><div class="ok"><span>OK</span><p>‘인생노잼시기 극복하는 부캠 일상’</p></div><p class="res">계속 시청 12.0% → 24.0%</p></li>
+        <li class="rv"><h3>첫 장면</h3><div class="ng"><span>NG</span><p>하루를 요약한 컷 편집 인트로</p></div><div class="ok"><span>OK</span><p>첫 장면부터 속마음을 말하듯 거는 자막</p></div><p class="res">첫 3초 건너뛰기 78.5% → 44.3%</p></li>
+        <li class="rv"><h3>자막</h3><div class="ng"><span>NG</span><p>흰 배경 위 흰·분홍 글자</p></div><div class="ok"><span>OK</span><p>짙은 박스 속 밝은 글자, 핵심 단어만 강조</p></div><p class="res">0.5초 안에 읽히게</p></li>
+        <li class="rv"><h3>내 판단</h3><div class="ng"><span>NG</span><p>부진의 원인을 팔로워 이탈로 단정 (판단이 빨리 굳는 편입니다)</p></div><div class="ok"><span>OK</span><p>데이터를 나눠 보기 전에는 결론을 쓰지 않기</p></div><p class="res">나눠 보니 조회의 83.4%가 이미 비팔로워</p></li>
+      </ol>
+      <p class="takes-note rv">제목·첫 장면·자막을 함께 바꿔 가며 확인한 수치입니다. 한 가지 요소만의 효과로 분리한 실험은 아닙니다.</p>
+    </div>
+  </section>
+
+  <!-- ===== 크레딧 ===== -->
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">03</span><span class="sec-eyebrow">Credits</span></div>
+      <h2 id="about-h" class="rv">이 채널의 크레딧</h2>
+      <p class="sec-lede rv">기획·촬영·편집·디자인·분석, 크레딧에 올라가는 이름은 모두 한 사람입니다.</p>
+      <dl class="roll">
+        <div class="rv"><dt>기획</dt><dd><b>숏폼 기획·데이터 검증</b><span>유튜브 쇼츠 계속 시청 12.0% → 32.5%, 인스타 조회 173 → 1,194회</span></dd></div>
+        <div class="rv"><dt>트렌드</dt><dd><b>신호를 먼저 읽고 제안</b><span>듀이트리 6인 팀에서 신흥 탄력 성분 보르피린을 먼저 제안</span></dd></div>
+        <div class="rv"><dt>제작</dt><dd><b>촬영·디자인·AI 콘텐츠</b><span>카드뉴스 11장 1인 제작, 힉스필드 버추얼 모델과 가상 브랜드 Bluron</span></dd></div>
+        <div class="rv"><dt>현장</dt><dd><b>고객의 질문과 망설임 듣기</b><span>아데시 팝업 2일, 콘서트·행사 운영 다수, 대학 축제 신규 가입 60명</span></dd></div>
+      </dl>
+
+      <div class="cred">
+        <div class="cred-c rv">
+          <h3>EDUCATION</h3>
+          <ul>
+            <li>중국학전공 <span>(2021.03–2026.02 · 3.68/4.5)</span></li>
+            <li>서울시 AI 기반 K-뷰티 실무인재 양성 과정 <span>(2026.09–12 수료 예정)</span></li>
+            <li>新HSK 4급 <span>(2025.03)</span></li>
+          </ul>
+        </div>
+        <div class="cred-c rv">
+          <h3>FIELD</h3>
+          <ul>
+            <li>뷰티 브랜드 ‘아데시’ 팝업스토어 <span>(2026.11 · 2일)</span></li>
+            <li>콘서트·행사 현장 운영 다수 <span>((주)수호대 외 3곳)</span></li>
+            <li>대학 축제 신규 가입 유치 <span>(2일간 60명)</span></li>
+          </ul>
+        </div>
+        <div class="cred-c rv">
+          <h3>TOOLS</h3>
+          <ul>
+            <li>피그마 · 프리미어 프로 · 캡컷 · 블로</li>
+            <li>힉스필드 · 클로드 · ChatGPT · Gemini</li>
+            <li>인스타그램 인사이트 · 유튜브 스튜디오</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 스토리 ===== -->
+  <section class="sec" id="story" aria-labelledby="story-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">04</span><span class="sec-eyebrow">Making Film</span></div>
+      <h2 id="story-h" class="rv">메이킹 필름</h2>
+      <p class="story-quote rv">전공도, 현장도, 채널도 — <em>직접 해 보고 숫자로 확인</em>한 것들입니다.</p>
+      <p class="story-txt rv">
+        중국학전공에서 <strong>중국 소비자 대상 마케팅</strong>을 수강하며 시장의 언어를 먼저 익혔습니다.
+        콘서트·행사 현장과 뷰티 브랜드 ‘아데시’ 팝업스토어에서 <strong>고객의 질문과 망설임을 직접</strong> 받았고,
+        서울시 AI 기반 K-뷰티 부트캠프에서 상품기획·브랜딩·데이터 분석·AI 콘텐츠를 실습했습니다.
+      </p>
+      <p class="story-txt rv">
+        그 이론은 채널에서 바로 시험했습니다. <strong>@redi.action</strong>을 1인으로 운영하며 영상별 지표를 표로 정리했고,
+        제목과 첫 장면, 자막을 바꿀 때마다 같은 지표로 다시 확인했습니다.
+        그 결과 유튜브 쇼츠 계속 시청 비율은 <strong>12.0%에서 32.5%</strong>가 됐고,
+        조회의 <strong>98.9%는 팔로워가 아닌</strong> 처음 만나는 시청자에게서 나왔습니다.
+      </p>
+
+      <ol class="tl">
+        <li class="rv">
+          <span class="tl-when">~ 2026.02</span>
+          <span class="tl-icon" aria-hidden="true">🎓</span>
+          <h3>중국학 전공</h3>
+          <p>중국학전공 · 중국 소비자 대상 마케팅 수강 · 新HSK 4급(2025.03)</p>
+        </li>
+        <li class="rv">
+          <span class="tl-when">2022.07 – 2026.11</span>
+          <span class="tl-icon" aria-hidden="true">🏬</span>
+          <h3>팝업·행사 현장</h3>
+          <p>콘서트·행사 운영 다수 · 대학 축제 2일간 신규 가입 60명 · 아데시 팝업 2일</p>
+        </li>
+        <li class="rv">
+          <span class="tl-when">2026.09 – 2026.12</span>
+          <span class="tl-icon" aria-hidden="true">💄</span>
+          <h3>K-뷰티 부트캠프</h3>
+          <p>서울시 AI 기반 K-뷰티 실무인재 양성 과정 · 듀이트리 6인 팀 기업 과제 · 12월 수료 예정</p>
+        </li>
+        <li class="rv">
+          <span class="tl-when">2026.10 – 현재</span>
+          <span class="tl-icon" aria-hidden="true">📈</span>
+          <h3>숏폼 데이터 실험</h3>
+          <p>@redi.action 1인 운영 · 영상별 조회·계속 시청·건너뛰기 표 정리 · 틀린 가설 수정</p>
+        </li>
+        <li class="next rv">
+          <span class="tl-when">NEXT</span>
+          <span class="tl-icon" aria-hidden="true">✦</span>
+          <h3>뷰티 콘텐츠·인플루언서 마케터</h3>
+          <p>시딩 성과를 숫자로 읽고, 다음 캠페인의 크리에이터 소싱과 가이드로 돌려놓는 일</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 다음 편 ===== -->
+  <section class="sec" id="next" aria-labelledby="next-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">05</span><span class="sec-eyebrow">Coming Next</span></div>
+      <h2 id="next-h" class="rv">다음 편 예고</h2>
+      <p class="sec-lede rv">입사하면 이 세 편부터 찍겠습니다.</p>
+      <div class="promise rv">
+        <div class="pr-grid">
+          <div>
+            <p class="pr-no">1화</p>
+            <h4>시딩 성과를 한 표로</h4>
+            <p>조회수만 보지 않고 반응·저장·공유까지 한눈에 정리해, 다음 캠페인에 바로 반영하겠습니다.</p>
+          </div>
+          <div>
+            <p class="pr-no">2화</p>
+            <h4>반응 좋은 첫 장면을 다음 가이드로</h4>
+            <p>반응이 좋았던 콘텐츠의 첫 장면과 메시지를 비교해 크리에이터 소싱과 가이드에 적용하겠습니다.</p>
+          </div>
+          <div>
+            <p class="pr-no">3화</p>
+            <h4>트렌드를 미리 읽고 실행</h4>
+            <p>여러 채널에서 반복해 보이는 신호를 먼저 제안하겠습니다. 과제에서 보르피린을 먼저 제안했을 때처럼요.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== 시딩 프레임 ===== -->
   <section class="sec sec-line" id="proposal" aria-labelledby="proposal-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">05</span><span class="sec-eyebrow">Proposal</span></div>
+      <div class="sec-head rv"><span class="sec-no">06</span><span class="sec-eyebrow">Proposal</span></div>
       <h2 id="proposal-h" class="rv">브랜드 숏폼·시딩 기획 프레임</h2>
       <p class="sec-lede rv">채널에서 검증한 방식을 인플루언서 시딩에 옮긴 다섯 단계입니다. 기획이 감이 아니라 순서로 굴러가도록, 마지막에 지표로 다시 첫 단계로 돌아옵니다.</p>
 
@@ -986,7 +959,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== 서류 ===== -->
   <section class="sec sec-line" id="docs" aria-labelledby="docs-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">06</span><span class="sec-eyebrow">Documents</span></div>
+      <div class="sec-head rv"><span class="sec-no">07</span><span class="sec-eyebrow">Documents</span></div>
       <h2 id="docs-h" class="rv">서류 한눈에 보기</h2>
       <p class="sec-lede rv">공개 페이지라 원본 파일은 올리지 않았습니다. 채용·협업 검토용 원본은 지원하실 때 이메일로 바로 보내드립니다.</p>
 
@@ -1450,11 +1423,11 @@ main,.ftr{position:relative;z-index:1}
       a:'중국학전공에서 2021년 3월부터 2026년 2월까지 공부했고 학점은 3.68/4.5입니다. 중국 소비자 대상 마케팅을 수강했고 2025년 3월 新HSK 4급을 취득했습니다.' },
     { id:'tool', k:['툴','프로그램','편집','프리미어','캡컷','블로','figma','피그마','사용','무슨툴','어떤툴'],
       a:'피그마·프리미어 프로·캡컷·블로로 디자인과 편집을 하고, 힉스필드·클로드·ChatGPT·Gemini로 AI 콘텐츠를 만듭니다. 분석은 인스타그램 인사이트와 유튜브 스튜디오를 씁니다.' },
-    { id:'str', k:['강점','잘하','잘해','장점','역량','할수있는'],
+    { id:'str', k:['강점','잘하','잘해','장점','역량','할수있는','맡을수있는','역할','크레딧'],
       a:'네 가지에 강합니다. 가설을 숫자로 확인하는 데이터 검증, 현장에서 소비자를 관찰하는 힘, AI로 기획부터 숏폼까지 혼자 끝내는 제작, 브랜드 기획과 시딩 실행력입니다.' },
-    { id:'weak', k:['단점','보완','약점','부족','고칠','개선'],
+    { id:'weak', k:['단점','보완','약점','부족','고칠','개선','ng에서','배운것'],
       a:'판단이 빨리 굳는 편입니다. 한 영상이 인스타에서 부진했을 때 원인을 팔로워 이탈로 단정했는데, 데이터를 나눠 보니 조회의 83.4%가 이미 비팔로워였습니다. 지금은 데이터를 나눠 보기 전에는 결론을 쓰지 않습니다.' },
-    { id:'prom', k:['입사후','약속','기여','어떻게일하','포부'],
+    { id:'prom', k:['입사후','약속','기여','어떻게일하','포부','다음편','계획'],
       a:'세 가지를 약속합니다. ① 시딩 성과를 조회수뿐 아니라 반응·저장·공유까지 한 표로 정리해 다음 캠페인에 반영 ② 반응 좋은 콘텐츠의 첫 장면과 메시지를 크리에이터 소싱·가이드에 적용 ③ 여러 채널에서 반복되는 신호를 먼저 읽고 제안.' },
     { id:'hire', k:['채용','면접','협업','함께','제안','구인','지원','포지션'],
       a:'채용과 협업 제안은 이메일 ' + EMAIL + '로 보내 주시면 됩니다. 숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 분야에서 함께 일하고 싶습니다.',
@@ -1470,7 +1443,7 @@ main,.ftr{position:relative;z-index:1}
   ];
 
   var GREET = '안녕하세요, 인사담당자님! 뷰티 콘텐츠 마케터 이승미 지원자 Q&A 챗봇입니다.\n이 페이지에 정리된 이력·숫자·프로젝트만으로 답합니다. 아래 질문을 누르거나 직접 적어 주세요.';
-  var CHIPS = ['핵심 역량 4가지', '데이터 성과 사례', '단점과 보완', '입사 후 약속', '서류는 어떻게 받나요?'];
+  var CHIPS = ['맡을 수 있는 역할', '데이터 성과 사례', 'NG에서 배운 것', '다음 편 계획', '서류는 어떻게 받나요?'];
 
   var btn = document.getElementById('bot-btn');
   var panel = document.getElementById('bot');
