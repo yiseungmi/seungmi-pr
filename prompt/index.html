@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>숏폼 프롬프트 스튜디오 · 체험판 | 이승미</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{--bg:#FBF7F2;--card:#fff;--ink:#3E2B23;--sub:#8A7468;--line:#EBDFD5;--trend:#D46A87;--mood:#3E2B23}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+h1{margin:0;font-size:30px;letter-spacing:-.03em}header p{margin:4px 0 0;color:var(--sub)}
+#engine{font-size:13px;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px}
+main{display:grid;grid-template-columns:380px 1fr;gap:20px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0}
+label.t{display:block;font-weight:700;margin:16px 0 6px}label.t:first-child{margin-top:0}
+.drop{display:flex;align-items:center;justify-content:center;text-align:center;border:1.5px dashed #c9bfce;border-radius:12px;padding:14px;color:var(--sub);cursor:pointer;min-height:64px}
+.drop.on,.drop:hover,.drop:focus-within{border-color:var(--mood);background:#faf7fb}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+#imgDrop{aspect-ratio:1/1;overflow:hidden}#imgDrop img{max-width:100%;max-height:100%;object-fit:contain}
+input[type=text],textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;color:inherit;background:#fff}
+input[type=text]:disabled{background:#f6f3f7;color:var(--sub)}
+textarea{resize:vertical}
+.ana{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fcfbfd}
+.ana .row{display:grid;grid-template-columns:62px 1fr;align-items:center;gap:8px;margin-top:8px}
+.ana .row span{font-size:13px;color:var(--sub)}
+.ana input[type=text]{padding:7px 10px}
+#anaStatus{font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+#anaStatus.busy{color:var(--mood)}#anaStatus.bad{color:#b3162f}
+#reanalyze{background:transparent;border:1px solid var(--line);font-size:12px;padding:3px 10px;white-space:nowrap}
+#features{font-size:12.5px;color:var(--sub);margin:8px 0 0}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px}
+button:disabled{opacity:.5;cursor:wait}
+.choice{color:#fff;padding:16px 10px;font-weight:700}.choice small{display:block;font-weight:400;font-size:12px;opacity:.85}
+.trend{background:var(--trend)}.mood{background:var(--mood)}
+.hint{color:var(--sub);font-size:13px;margin:14px 0 0}
+.empty{color:var(--sub);text-align:center;padding:90px 10px}
+h2{margin:0 0 6px;font-size:21px}h3{margin:24px 0 8px;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.who{display:inline-block;font-size:13px;background:#f3eef5;border-radius:99px;padding:2px 12px;margin-bottom:8px}
+.copy{background:var(--ink);color:#fff;font-size:12px;padding:6px 12px}
+.result textarea{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;background:#faf8fb}
+table{width:100%;border-collapse:collapse}td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}td:first-child{white-space:nowrap;color:var(--sub);width:80px}
+.warn{background:#fff5e0;border-radius:10px;padding:10px 14px;margin-top:20px;font-size:13px}.warn ul{margin:0;padding-left:18px}
+.err{color:#b3162f;white-space:pre-wrap}
+.back{display:inline-block;font-size:13px;font-weight:700;color:var(--sub);text-decoration:none;margin-bottom:14px}
+.back:hover{color:var(--trend)}
+.demo{background:#fff;border:1px solid var(--line);border-left:4px solid var(--trend);border-radius:12px;padding:12px 16px;margin:0 0 20px;font-size:13.5px;color:var(--sub)}
+.demo b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../#w6">← 이승미 포트폴리오로 돌아가기</a>
+<header>
+  <div><h1>숏폼 프롬프트 스튜디오</h1><p>제품 이미지만 넣으면 브랜드·제품명·카테고리를 알아내고 숏폼 마케팅 프롬프트를 만들어요.</p></div>
+  <span id="engine">○ 공개 체험판</span>
+</header>
+<p class="demo"><b>공개 체험판이에요.</b> 실제 버전은 제 컴퓨터의 로컬 서버에서 Gemini API로 제품 이미지를 분석하고, 유행을 검색해 프롬프트를 만들어요. 여기서는 API 키 없이 돌아가는 <b>기본 템플릿</b>으로 흐름을 체험할 수 있어요. 브랜드·제품명·카테고리는 직접 적어 주세요. 넣은 이미지와 문서는 이 브라우저 안에서만 쓰이고 어디에도 전송되지 않아요.</p>
+<main>
+  <section class="card">
+    <label class="t">1. 제품 이미지</label>
+    <label class="drop" id="imgDrop"><input type="file" id="image" accept="image/png,image/jpeg,image/webp"><span>클릭하거나 이미지를 끌어다 놓기<br>JPG · PNG · WEBP</span></label>
+
+    <label class="t">2. 자동 분석 결과 <small style="font-weight:400;color:var(--sub)">(틀리면 고쳐 주세요)</small></label>
+    <div class="ana">
+      <div id="anaStatus"><span id="anaText">체험판에서는 직접 적어 주세요.</span><button id="reanalyze" hidden>다시 분석</button></div>
+      <div class="row"><span>브랜드</span><input type="text" id="brand" maxlength="100" placeholder="예) 롬앤"></div>
+      <div class="row"><span>제품명</span><input type="text" id="name" maxlength="100" placeholder="예) 쥬시 래스팅 틴트 25"></div>
+      <div class="row"><span>카테고리</span><input type="text" id="category" maxlength="60" placeholder="예) 립 틴트"></div>
+      <p id="features" hidden></p>
+    </div>
+
+    <label class="t">3. 제품 설명 문서 <small style="font-weight:400;color:var(--sub)">(선택)</small></label>
+    <label class="drop" id="docDrop"><input type="file" id="doc" accept=".txt,.md,.pdf,.docx"><span>있으면 넣어 주세요 · TXT · MD · PDF · DOCX</span></label>
+    <label class="t" for="memo">추가 요청 (선택)</label>
+    <textarea id="memo" rows="2" placeholder="예) 20대 타깃, 모델 없이 제품만"></textarea>
+    <p class="hint" id="hint">제품 이미지를 넣으면 숏폼 선택 버튼이 나와요.</p>
+    <div class="choices" id="choices" hidden>
+      <button class="choice trend" data-type="trend">시즌 유행 숏폼<small>요즘 포맷·빠른 컷</small></button>
+      <button class="choice mood" data-type="mood">브랜드 무드 숏폼<small>색감·분위기 중심</small></button>
+    </div>
+  </section>
+  <section class="card result" id="result" aria-live="polite"><div class="empty">여기에 프롬프트가 나타나요.</div></section>
+</main>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+let image = null, doc = null, useGemini = false, features = '', analyzing = false, seq = 0;
+const FIELDS = ['brand', 'name', 'category'];
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const val = id => $(id).value.trim();
+const refresh = () => {
+  const ready = !!(image && !analyzing && FIELDS.some(val));
+  $('choices').hidden = !ready; $('hint').hidden = ready;
+  $('hint').textContent = !image ? '제품 이미지를 넣으면 숏폼 선택 버튼이 나와요.'
+    : analyzing ? '분석이 끝나면 숏폼 선택 버튼이 나와요.' : '브랜드, 제품명, 카테고리 중 하나는 적어 주세요.';
+};
+const readAs = (file, how) => new Promise((ok, no) => {
+  const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = no; r['readAs' + how](file);
+});
+const status = (text, cls = '') => { $('anaText').textContent = text; $('anaStatus').className = cls; };
+
+async function analyzeImage() {
+  const my = ++seq;
+  analyzing = true; refresh();
+  FIELDS.forEach(id => ($(id).disabled = true));
+  $('reanalyze').hidden = true; $('features').hidden = true;
+  status('이미지를 분석하는 중이에요… (10~30초)', 'busy');
+  try {
+    const res = await fetch('/api/analyze', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ image }) });
+    const data = await res.json();
+    if (my !== seq) return; // 그 사이에 다른 이미지를 넣었으면 무시
+    if (!res.ok) throw new Error(data.error);
+    $('brand').value = data.brand; $('name').value = data.product_name; $('category').value = data.category;
+    features = data.features;
+    const sure = { high: '분석 완료!', medium: '분석 완료 · 일부는 추측이라 확인해 주세요.', low: '확실하지 않아요 · 꼭 확인하고 고쳐 주세요.' }[data.confidence];
+    status(sure + (data.note ? ' ' + data.note : ''), data.confidence === 'low' ? 'bad' : '');
+    if (features) { $('features').textContent = '이미지에서 본 특징: ' + features; $('features').hidden = false; }
+  } catch (err) {
+    if (my !== seq) return;
+    status('분석하지 못했어요. 직접 적어 주세요. (' + err.message + ')', 'bad');
+  } finally {
+    if (my === seq) {
+      analyzing = false;
+      FIELDS.forEach(id => ($(id).disabled = false));
+      $('reanalyze').hidden = false;
+      refresh();
+    }
+  }
+}
+
+async function setImage(file) {
+  if (!/^image\/(png|jpeg|webp)$/.test(file.type)) return alert('JPG, PNG, WEBP 이미지만 넣어주세요.');
+  const el = new Image();
+  el.src = await readAs(file, 'DataURL');
+  try { await el.decode(); } catch { return alert('이미지를 열 수 없어요.'); }
+  const k = Math.min(1, 1600 / Math.max(el.width, el.height));
+  const c = document.createElement('canvas');
+  c.width = Math.round(el.width * k); c.height = Math.round(el.height * k);
+  const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(el, 0, 0, c.width, c.height);
+  const url = c.toDataURL('image/jpeg', .9);
+  image = { type: 'image/jpeg', data: url.split(',')[1] };
+  $('imgDrop').querySelector('span').innerHTML = `<img src="${url}" alt="제품 이미지 미리보기">`;
+  $('imgDrop').querySelector('span').style.cssText = 'display:contents';
+  features = '';
+  if (useGemini) analyzeImage();
+  else { status('체험판이라 자동 분석은 꺼져 있어요. 직접 적어 주세요.', 'bad'); refresh(); }
+}
+async function setDoc(file) {
+  const ext = file.name.split('.').pop().toLowerCase();
+  if (!['txt','md','pdf','docx'].includes(ext)) return alert('TXT, MD, PDF, DOCX 파일만 넣어주세요. (한글 파일은 PDF로 저장해서 넣어주세요)');
+  if (file.size > 10 * 1024 * 1024) return alert('문서는 10MB 이하로 넣어주세요.');
+  doc = {
+    name: file.name,
+    data: (await readAs(file, 'DataURL')).split(',')[1],
+    text: ext === 'txt' || ext === 'md' ? await file.text() : ''
+  };
+  $('docDrop').querySelector('span').textContent = '✓ ' + file.name;
+  refresh();
+}
+for (const [drop, input, set] of [['imgDrop','image',setImage], ['docDrop','doc',setDoc]]) {
+  $(input).onchange = e => e.target.files[0] && set(e.target.files[0]);
+  const d = $(drop);
+  d.ondragover = e => { e.preventDefault(); d.classList.add('on'); };
+  d.ondragleave = () => d.classList.remove('on');
+  d.ondrop = e => { e.preventDefault(); d.classList.remove('on'); e.dataTransfer.files[0] && set(e.dataTransfer.files[0]); };
+}
+FIELDS.forEach(id => ($(id).oninput = refresh));
+$('reanalyze').onclick = () => image && useGemini && analyzeImage();
+
+// Gemini 키가 없을 때 쓰는 기본 템플릿 (이미지는 분석하지 않음)
+function template(type) {
+  const brand = val('brand'), name = val('name'), category = val('category'), memo = val('memo');
+  const facts = (doc?.text || '').split('\n').map(s => s.replace(/^[#\-*\s]+/, '').trim()).filter(Boolean).slice(0, 4).join(' / ');
+  const m = new Date().getMonth() + 1;
+  const season = m >= 3 && m <= 5 ? ['spring','봄'] : m >= 6 && m <= 8 ? ['summer','여름'] : m >= 9 && m <= 11 ? ['autumn','가을'] : ['winter holiday','겨울'];
+  const t = type === 'trend';
+  const keep = 'Keep the product exactly as in the reference image: same shape, color, logo and lettering.';
+  const info = [brand && `Brand: "${brand}".`, name && `Product: "${name}".`, category && `Category (Korean): ${category}.`,
+    facts && `Product notes (Korean): ${facts}.`, memo && `Extra direction (Korean): ${memo}.`].filter(Boolean).join(' ');
+  const cuts = t ? [
+    ['0-2초','제품이 화면 앞으로 튀어 들어오는 훅'], ['2-6초','손에 들고 여는 1인칭 클로즈업'],
+    ['6-11초','제형을 바르는 접사와 빠른 전환'], ['11-15초','제품 정면 고정 컷']
+  ] : [
+    ['0-4초','부드러운 빛 속에서 제품 실루엣이 드러남'], ['4-8초','패키지 질감을 훑는 느린 접사'],
+    ['8-12초','제형이 천천히 퍼지는 매크로'], ['12-15초','여백을 둔 제품 정면 컷']
+  ];
+  const shots = t ? [
+    '0-2s: the product snaps toward the camera, punchy hook.', '2-6s: first-person hands open the product, handheld close-up.',
+    '6-11s: macro of the texture being swatched, fast match cuts.', '11-15s: locked front hero shot.'
+  ] : [
+    '0-4s: product silhouette emerges from soft light, slow push-in.', '4-8s: slow macro glide across the packaging.',
+    '8-12s: the texture spreads slowly in extreme macro.', '12-15s: still front hero shot with generous negative space.'
+  ];
+  const look = t ? `Trendy ${season[0]} beauty short-form, bright direct light, playful saturated colors, UGC energy`
+                 : 'Calm cinematic brand film, soft directional light, tonal palette drawn from the packaging, shallow depth of field';
+  return {
+    concept: t ? `${season[1]} 시즌 감성의 빠른 숏폼` : '제품 색감으로 채우는 차분한 브랜드 필름',
+    cuts: cuts.map(([time, scene]) => ({ time, scene })),
+    image_prompt: `9:16 vertical key frame. ${look}. ${info} ${keep}`,
+    video_prompt: `9:16 vertical, 15 seconds. ${look}. ${info}\n${shots.join('\n')}\nSound: ${t ? 'upbeat beat with crisp ASMR clicks' : 'quiet ambient pad with subtle texture sounds'}.\n${keep}`,
+    cautions: ['체험판(기본 템플릿) 결과예요. 실제 버전은 Gemini가 이미지를 분석하고 유행을 검색해 만들어요.',
+      ...(doc && !doc.text ? ['PDF·DOCX 내용은 기본 템플릿에 반영되지 않았어요.'] : [])]
+  };
+}
+
+const box = (title, id, value, rows) => value ? `<h3>${title}<button class="copy" data-for="${id}">복사</button></h3><textarea id="${id}" rows="${rows}">${esc(value)}</textarea>` : '';
+const link = (url, text) => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
+function render(r, type) {
+  const who = [val('brand'), val('name'), val('category')].filter(Boolean).join(' · ');
+  const trends = (r.trend_basis || []).filter(x => x.title).map(x => `<tr><td>유행</td><td><b>${esc(x.title)}</b> ${esc(x.why)}</td></tr>`).join('');
+  const sources = (r.sources || []).map(s => `<tr><td>출처</td><td>${link(s.url, s.title)}</td></tr>`).join('');
+  const warns = (r.cautions || []).filter(Boolean);
+  $('result').innerHTML = `
+    ${who ? `<span class="who">${esc(who)}</span>` : ''}
+    <h2>${type === 'trend' ? '시즌 유행' : '브랜드 무드'} 숏폼</h2><div>${esc(r.concept)}</div>
+    ${r.product_notes ? `<p class="hint">${esc(r.product_notes)}</p>` : ''}
+    ${trends || sources ? `<h3>반영한 유행</h3><table>${trends}${sources}</table>` : ''}
+    ${box('① 첫 장면 이미지 프롬프트', 'p1', r.image_prompt, 6)}
+    ${box('② 영상 프롬프트', 'p2', r.video_prompt, 12)}
+    <h3>컷 구성</h3><table>${(r.cuts || []).map(c => `<tr><td>${esc(c.time)}</td><td>${esc(c.scene)}</td></tr>`).join('')}</table>
+    ${box('게시 문구', 'p3', [r.caption, (r.hashtags || []).join(' ')].filter(Boolean).join('\n\n'), 4)}
+    ${warns.length ? `<div class="warn"><ul>${warns.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}`;
+}
+
+$('result').onclick = async e => {
+  const b = e.target.closest('.copy'); if (!b) return;
+  const area = $(b.dataset.for);
+  try { await navigator.clipboard.writeText(area.value); } catch { area.select(); document.execCommand('copy'); }
+  b.textContent = '복사됨'; setTimeout(() => (b.textContent = '복사'), 1500);
+};
+
+document.querySelectorAll('.choice').forEach(btn => btn.onclick = async () => {
+  const type = btn.dataset.type;
+  if (!useGemini) return render(template(type), type);
+  const buttons = document.querySelectorAll('.choice');
+  buttons.forEach(b => (b.disabled = true));
+  let sec = 0;
+  const wait = () => $('result').innerHTML = `<div class="empty">Gemini가 제품을 보고 프롬프트를 쓰는 중이에요… ${sec}초<br>${type === 'trend' ? '유행 검색까지 해서 1~3분' : '30초~2분'} 정도 걸려요.</div>`;
+  wait(); const timer = setInterval(() => { sec++; wait(); }, 1000);
+  try {
+    const res = await fetch('/api/generate', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ type, brand: val('brand'), name: val('name'), category: val('category'), features,
+        memo: val('memo'), image, doc: doc ? { name: doc.name, data: doc.data } : null }) });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error);
+    clearInterval(timer); render(data, type);
+  } catch (err) {
+    clearInterval(timer);
+    $('result').innerHTML = `<p class="err">생성하지 못했어요.\n${esc(err.message)}</p><p class="hint">폴더의 .env 파일에 Gemini API 키가 들어 있는지 확인하고 버튼을 다시 눌러주세요.</p>`;
+  } finally {
+    buttons.forEach(b => (b.disabled = false));
+  }
+});
+
+// 공개 체험판: 서버와 API 키 없이 기본 템플릿으로만 동작
+useGemini = false;
+</script>
+</body>
+</html>
