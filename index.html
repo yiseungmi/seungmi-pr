@@ -616,7 +616,7 @@ main,.ftr{position:relative;z-index:1}
 .mslate.hit .ms-arm{transition:transform .13s cubic-bezier(.6,0,1,.6)}
 .mslate.hit{animation:thud .18s .13s}
 /* ===== 씬 보기: 한 화면에 한 장면 ===== */
-body.scenes{overflow:hidden;--hh:69px;--bh:104px}
+body.scenes{overflow:hidden;--hh:69px;--bh:72px}
 body.scenes .hdr{position:fixed;left:0;right:0}
 body.scenes main{position:fixed;left:0;right:0;top:var(--hh);bottom:var(--bh);overflow-x:hidden;overflow-y:auto;display:flex;flex-direction:column;overscroll-behavior:contain}
 body.scenes main>*{display:none}
@@ -654,7 +654,7 @@ body.scenes .jump img{display:block;width:100%;height:min(240px,32vh);object-fit
   body.scenes #w3 .row.slides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 }
 @media (max-width:899px){
-  body.scenes{--bh:96px}
+  body.scenes{--bh:68px}
   body.scenes .jump{grid-template-columns:1fr 1fr}
   body.scenes .jump img{height:130px}
 }
@@ -693,37 +693,30 @@ body.scenes .jump img{display:block;width:100%;height:min(240px,32vh);object-fit
   body.scenes #story .tl{grid-column:2;grid-row:2/span 3;margin-top:0}
 }
 .scene-bar,.scene-back{display:none}
-body.scenes .scene-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:14px;position:fixed;left:0;right:0;bottom:0;height:var(--bh);padding:0 22px 14px;z-index:80;background:var(--bg,#FBF7F2);border-top:1px solid var(--line-soft)}
+body.scenes main{transition:opacity .16s ease}
+body.scenes main.leaving{opacity:0}
+body.scenes main.entering>.scene-on{animation:sceneIn .34s cubic-bezier(.2,.8,.2,1)}
+@keyframes sceneIn{from{opacity:0;transform:translateY(10px)}}
+body.scenes .scene-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;position:fixed;left:0;right:0;bottom:0;height:var(--bh);padding:0 22px;z-index:80;background:var(--bg,#FBF7F2);border-top:1px solid var(--line-soft)}
 .scene-bar button{cursor:pointer}
 .sb-side{background:none;border:0;padding:8px 4px;font-size:13px;font-weight:700;color:var(--muted);align-self:center}
 .sb-side:disabled{opacity:.3;cursor:default}
 .sb-prev{justify-self:start}
 .sb-right{justify-self:end;text-align:right}
 .sb-count{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--rose-deep)}
-.sb-next{width:min(360px,56vw)}
-.sb-next.mslate{display:block;margin:0}
-body.scenes .scene-bar .mslate{display:block}
-.sb-next .ms-board{padding:9px 16px 10px}
-.sb-next .ms-line{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sb-next .ms-arm{transform:rotate(-4deg)}
-.sb-next:hover .ms-arm{transform:rotate(-9deg)}
-.sb-next.hit .ms-arm{transform:rotate(0)}
+.sb-next{display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 6px;color:var(--ink);font-size:13px;font-weight:800}
+.sb-slate{display:block;width:58px}
+.sb-slate>span{display:block}
+.sb-arm{height:10px;border-radius:3px;background:repeating-linear-gradient(115deg,#3E2B23 0 9px,#E88CA5 9px 18px);transform-origin:0 100%;transform:rotate(-14deg);transition:transform .16s;margin-bottom:2px}
+.sb-board{height:30px;border-radius:2px 2px 7px 7px;background:#3E2B23;box-shadow:inset 0 9px 0 0 transparent;position:relative}
+.sb-board::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:2px;background:repeating-linear-gradient(115deg,#3E2B23 0 9px,#E88CA5 9px 18px)}
+.sb-next:hover .sb-arm{transform:rotate(-22deg)}
+.sb-next.hit .sb-arm{transform:rotate(0);transition:transform .11s cubic-bezier(.6,0,1,.6)}
+.sb-next:focus-visible{outline:2px solid var(--rose);outline-offset:4px;border-radius:8px}
 @media (max-width:620px){
-  body.scenes .scene-bar{grid-template-columns:auto 1fr auto;gap:10px;padding:0 12px 12px}
-  .sb-next{width:100%}
+  body.scenes .scene-bar{gap:10px;padding:0 12px}
 }
 .scene-back.show{display:block;position:fixed;left:16px;bottom:18px;z-index:90;background:#3E2B23;color:#FFF6EF;border:0;border-radius:999px;padding:11px 18px;font-size:13px;font-weight:800;cursor:pointer}
-#cut{position:fixed;inset:0;z-index:300;display:grid;place-items:center;visibility:hidden;background:rgba(251,247,242,0);transition:background .34s,opacity .3s}
-#cut.on{visibility:visible;background:rgba(251,247,242,1)}
-#cut.out{opacity:0}
-#cut .slate{width:min(560px,86vw);transition:transform .46s cubic-bezier(.2,.85,.25,1)}
-#cut .slate .slate-top,#cut .slate .slate-hinge{height:54px;border-radius:9px;background:repeating-linear-gradient(115deg,#3E2B23 0 38px,#E88CA5 38px 76px)}
-#cut .slate .slate-board{padding:30px 34px 32px;border-radius:0 0 20px 20px}
-#cut .slate-board b{font-size:3.2rem;margin-bottom:12px}
-#cut .slate-board span{font-size:14px}
-#cut .slate{cursor:default}
-#cut .slate:hover .slate-top{transform:rotate(-17deg)}
-#cut .slate.hit .slate-top{transform:rotate(0)}
 /* ===== 첫 화면 필름 지표 ===== */
 .hero-stage{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;grid-template-areas:"l c r";gap:22px;align-items:center}
 .hero-stage>.hero-in{grid-area:c;min-width:0}
@@ -1871,14 +1864,11 @@ body.scenes .scene-bar .mslate{display:block}
   var bar = document.createElement('div');
   bar.className = 'scene-bar';
   bar.innerHTML = '<button type="button" class="sb-side sb-prev">← 이전</button>' +
-    '<button type="button" class="mslate sb-next"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta"></span><span class="ms-line"></span></span></button>' +
+    '<button type="button" class="sb-next"><span class="sb-slate" aria-hidden="true"><span class="sb-arm"></span><span class="sb-board"></span></span><span class="sb-label">다음 씬</span></button>' +
     '<div class="sb-right"><span class="sb-count" aria-live="polite"></span><button type="button" class="sb-side sb-all">전체 보기</button></div>';
-  var cut = document.createElement('div');
-  cut.id = 'cut'; cut.setAttribute('aria-hidden', 'true');
-  cut.innerHTML = '<div class="slate"><span class="slate-top"></span><span class="slate-hinge"></span><span class="slate-board"><b></b><span></span></span></div>';
   var back = document.createElement('button');
   back.type = 'button'; back.className = 'scene-back'; back.textContent = '씬으로 보기';
-  document.body.appendChild(bar); document.body.appendChild(cut); document.body.appendChild(back);
+  document.body.appendChild(bar); document.body.appendChild(back);
   var next = bar.querySelector('.sb-next'), prev = bar.querySelector('.sb-prev');
 
   function indexOf(id) {
@@ -1904,8 +1894,9 @@ body.scenes .scene-bar .mslate{display:block}
     Array.prototype.forEach.call(el.querySelectorAll('.work'), function (w) { w.classList.toggle('scene-work', w.id === sc.view); });
     Array.prototype.forEach.call(el.querySelectorAll('.rv'), function (r) { r.classList.add('in'); });
     var last = i === list.length - 1, to = last ? list[0] : list[i + 1];
-    next.querySelector('.ms-meta').textContent = last ? '처음부터 다시' : '다음 씬 · 슬레이트를 치세요';
-    next.querySelector('.ms-line').textContent = last ? '레디, 액션!' : to.line;
+    next.querySelector('.sb-label').textContent = last ? '처음으로' : '다음 씬';
+    next.setAttribute('aria-label', last ? '처음 씬으로' : '다음 씬: ' + to.line);
+    next.title = last ? '처음으로' : to.line;
     next.classList.remove('hit');
     prev.disabled = i === 0;
     bar.querySelector('.sb-count').textContent = 'SCENE ' + pad(i + 1) + ' / ' + list.length;
@@ -1921,30 +1912,20 @@ body.scenes .scene-bar .mslate{display:block}
     if (push !== false) { try { history.pushState(null, '', i ? '#' + list[i].id : location.pathname + location.search); } catch (e) {} }
   }
   /* 슬레이트를 치면: 큰 슬레이트가 올라와 "딱" 하고 다음 장면으로 */
+  /* 작은 슬레이트가 그 자리에서 "딱" 치고, 장면은 짧게 바뀐다 */
   function clapTo(i) {
     if (busy) return;
-    if (still) { try { window.slateClack(0.05); } catch (e) {} go(i); return; }
+    try { window.slateClack(still ? 0.02 : 0.11); } catch (e) {}
+    if (still) { go(i); return; }
     busy = true;
-    var slate = cut.querySelector('.slate');
-    cut.querySelector('b').textContent = 'SCENE ' + pad(i + 1);
-    cut.querySelector('.slate-board span').textContent = list[i].line || 'Redi, Action!';
-    /* 1) 큰 슬레이트를 작은 슬레이트 자리·크기에 겹쳐 놓는다 */
-    slate.classList.remove('hit'); cut.classList.remove('out');
-    slate.style.transition = 'none'; slate.style.transform = '';
-    var from = next.getBoundingClientRect(), to = slate.getBoundingClientRect();
-    var k = from.width / to.width;
-    slate.style.transform = 'translate(' + (from.left + from.width / 2 - (to.left + to.width / 2)) + 'px,' +
-      (from.bottom - k * to.height / 2 - (to.top + to.height / 2)) + 'px) scale(' + k + ')';
-    void slate.offsetWidth;
-    /* 2) 커지면서 화면 가운데로 */
-    next.style.visibility = 'hidden';
-    cut.classList.add('on');
-    slate.style.transition = ''; slate.style.transform = '';
-    try { window.slateClack(0.62); } catch (e) {}
-    /* 3) 탁! 그리고 다음 씬 */
-    setTimeout(function () { slate.classList.add('hit'); }, 490);
-    setTimeout(function () { next.style.visibility = ''; cut.classList.add('out'); try { go(i); } catch (e) {} }, 900);
-    setTimeout(function () { cut.classList.remove('on', 'out'); next.style.visibility = ''; busy = false; }, 1220);
+    next.classList.add('hit');
+    setTimeout(function () { main.classList.add('leaving'); }, 120);
+    setTimeout(function () {
+      try { go(i); } catch (e) {}
+      main.classList.remove('leaving');
+      main.classList.add('entering');
+    }, 290);
+    setTimeout(function () { main.classList.remove('entering'); busy = false; }, 660);
   }
   function setMode(scenes) {
     on = scenes;
@@ -2042,7 +2023,7 @@ body.scenes .scene-bar .mslate{display:block}
 </script>
 <script>
 (function () {
-  var slates = Array.prototype.slice.call(document.querySelectorAll('.mslate:not(.sb-next)'));
+  var slates = Array.prototype.slice.call(document.querySelectorAll('.mslate'));
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* 스크롤해서 도착하면 한 번 친다 (소리 없음) */
   if (!still && 'IntersectionObserver' in window) {
