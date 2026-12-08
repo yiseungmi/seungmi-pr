@@ -3,956 +3,692 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>이승미 · 콘텐츠 마케터 PR 페이지</title>
-<meta name="description" content="솔직함에서 출발해 데이터로 다듬는 콘텐츠 마케터 이승미. @redi.action 1인 운영, 계속 시청 12.0%→32.5%, 인스타 첫 3초 건너뛰기 78.5%→44.3%, 듀이트리·AI 버추얼 모델·Bluron 프로젝트.">
+<title>이승미 · 뷰티 콘텐츠 마케터</title>
+<meta name="description" content="솔직함에서 출발해 데이터로 다듬는 콘텐츠 마케터 이승미. @redi.action 1인 운영, 유튜브 쇼츠 계속 시청 12.0%→32.5%, 인스타 첫 3초 건너뛰기 78.5%→44.3%, 듀이트리·AI 버추얼 모델·Bluron·시딩 프레임.">
 <meta name="theme-color" content="#FBF7F2">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="이승미 · 콘텐츠 마케터 PR 페이지">
-<meta property="og:description" content="솔직함에서 출발해, 데이터로 다듬는 콘텐츠 마케터. 숏폼 채널 1인 운영 · 계속 시청 32.5% · 비팔로워 조회 98.9%.">
+<meta property="og:title" content="이승미 · 뷰티 콘텐츠 마케터">
+<meta property="og:description" content="솔직함에서 출발해, 데이터로 다듬는 콘텐츠 마케터. 숏폼 채널 1인 운영 · 계속 시청 32.5% · 비팔로워 98.9%.">
 <meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233E2B23'/%3E%3Cpath d='M19 44V20h6.5L32 32.5 38.5 20H45v24h-5.6V30.6L32 43l-7.4-12.4V44z' fill='%23E88CA5'/%3E%3C/svg%3E">
 <style>
 /* =========================================================
-   이승미 · 자기 PR 페이지
-   톤: 포트폴리오 팔레트 — 아이보리 #FBF7F2 · 에스프레소 #3E2B23
-       더스티 로즈 #E88CA5 / #D46A87 · 소프트 민트 #D9F0E7
+   이승미 · PR 페이지
+   팔레트: 아이보리 #FBF7F2 · 에스프레소 #3E2B23
+           더스티 로즈 #E88CA5 / #D46A87 / #A84F6B · 민트 #D9F0E7
    ========================================================= */
 :root{
   --bg:#FBF7F2;
-  --bg-soft:#F5EEE7;
+  --bg-2:#F6EFE7;
   --card:#FFFFFF;
   --card-2:#FBF6F0;
-  --line:rgba(62,43,35,.14);
-  --line-soft:rgba(62,43,35,.09);
+  --line:rgba(62,43,35,.13);
+  --line-soft:rgba(62,43,35,.08);
   --ink:#3E2B23;
-  --head:#3E2B23;
   --body:#4A382F;
   --muted:#6E5A50;
-  --faint:#7A655A;
-  --rose:#D46A87;
+  --faint:#8A7568;
+  --rose:#E88CA5;
+  --rose-mid:#D46A87;
   --rose-deep:#A84F6B;
   --rose-soft:rgba(232,140,165,.14);
-  --pink:#E88CA5;
-  --pink-strong:#DE7E99;
+  --rose-wash:rgba(232,140,165,.07);
   --mint:#D9F0E7;
+  --mint-2:#EAF7F1;
   --mint-ink:#1E4D3B;
   --mint-muted:#4C6E5F;
-  --radius:18px;
-  --shell:1120px;
-  --shadow-sm:0 1px 2px rgba(62,43,35,.05),0 10px 26px -20px rgba(62,43,35,.28);
-  --shadow-md:0 2px 4px rgba(62,43,35,.05),0 22px 48px -28px rgba(62,43,35,.35);
+  --r-sm:12px;
+  --r:18px;
+  --r-lg:26px;
+  --shadow-1:0 1px 2px rgba(62,43,35,.04),0 12px 30px -22px rgba(62,43,35,.3);
+  --shadow-2:0 2px 6px rgba(62,43,35,.05),0 28px 60px -34px rgba(62,43,35,.38);
+  --wrap:1180px;
+  --ease:cubic-bezier(.22,.7,.3,1);
 }
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{
-  margin:0;
-  background:var(--bg);
-  color:var(--body);
+  margin:0;background:var(--bg);color:var(--body);
   font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",
     "Malgun Gothic","맑은 고딕","Noto Sans KR","Helvetica Neue",system-ui,sans-serif;
-  font-size:17px;
-  line-height:1.7;
-  letter-spacing:-0.01em;
-  word-break:keep-all;
-  overflow-wrap:anywhere;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
+  font-size:17px;line-height:1.72;letter-spacing:-0.011em;
+  word-break:keep-all;overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
-img,svg{max-width:100%;height:auto}
-[hidden]{display:none!important}
+img,svg{max-width:100%;height:auto;display:block}
 a{color:var(--rose-deep);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 p{margin:0}
-h1,h2,h3{margin:0;color:var(--head);font-weight:800;letter-spacing:-0.03em;line-height:1.25}
-em{font-style:normal;color:var(--rose)}
-::selection{background:rgba(232,140,165,.32);color:var(--ink)}
-
-.shell{width:100%;max-width:var(--shell);margin:0 auto;padding:0 28px}
-
-.skip-link{
-  position:absolute;left:-999px;top:8px;z-index:200;
-  background:var(--ink);color:var(--bg);font-weight:700;
-  padding:10px 16px;border-radius:10px;
-}
-.skip-link:focus{left:16px}
+ul,ol,dl,dd{margin:0}
+h1,h2,h3,h4{margin:0;color:var(--ink);font-weight:800;letter-spacing:-0.035em;line-height:1.24}
+strong{font-weight:800;color:var(--ink)}
+em{font-style:normal;color:var(--rose-mid)}
+button{font-family:inherit}
+[hidden]{display:none!important}
+::selection{background:rgba(232,140,165,.3);color:var(--ink)}
 :focus-visible{outline:2px solid var(--rose-deep);outline-offset:3px;border-radius:6px}
 
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-999px;top:8px;z-index:300;background:var(--ink);color:var(--bg);font-weight:700;padding:10px 16px;border-radius:10px}
+.skip:focus{left:16px}
+
 /* ---------- 상단 바 ---------- */
-.topbar{
-  position:sticky;top:0;z-index:60;
-  background:rgba(251,247,242,.9);
-  backdrop-filter:blur(14px) saturate(140%);
-  -webkit-backdrop-filter:blur(14px) saturate(140%);
-  border-bottom:1px solid var(--line-soft);
-}
-.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.top-brand{
-  display:inline-flex;align-items:center;gap:10px;
-  color:var(--head);font-size:15px;font-weight:600;letter-spacing:-0.02em;min-width:0;
-}
-.top-brand:hover{text-decoration:none;color:var(--rose-deep)}
-.mark{
-  display:inline-grid;place-items:center;width:28px;height:28px;flex:0 0 auto;
-  border-radius:9px;background:var(--ink);
-  border:1px solid var(--ink);color:#FBF7F2;
-  font-size:13px;font-weight:800;
-}
-.top-brand-text{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.sep{color:#C4B3A7;padding:0 2px}
-.top-nav{display:flex;align-items:center;gap:22px;flex:0 0 auto}
-.top-nav a{color:var(--muted);font-size:14px;font-weight:500;letter-spacing:-0.01em}
-.top-nav a:hover{color:var(--ink);text-decoration:none}
+.hdr{position:sticky;top:0;z-index:70;background:rgba(251,247,242,.86);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-bottom:1px solid var(--line-soft)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.brand{display:inline-flex;align-items:center;gap:11px;color:var(--ink);font-size:15px;font-weight:700;letter-spacing:-0.03em;min-width:0}
+.brand:hover{text-decoration:none}
+.brand-mk{display:grid;place-items:center;width:30px;height:30px;flex:0 0 auto;border-radius:9px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:800}
+.brand-tx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-tx span{color:var(--faint);font-weight:600;padding:0 4px}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{position:relative;color:var(--muted);font-size:14px;font-weight:600;letter-spacing:-0.02em;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--rose);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.nav a:hover,.nav a.on{color:var(--ink);text-decoration:none}
+.nav a.on::after,.nav a:hover::after{transform:scaleX(1)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--rose),var(--rose-mid));transition:width .1s linear}
 
 /* ---------- 버튼 ---------- */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  border:1px solid transparent;border-radius:12px;
-  font-family:inherit;font-size:16px;font-weight:700;letter-spacing:-0.02em;line-height:1;
-  padding:15px 24px;cursor:pointer;
-  transition:transform .15s ease,background-color .15s ease,border-color .15s ease,box-shadow .15s ease;
-}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;border-radius:999px;font-family:inherit;font-size:15.5px;font-weight:700;letter-spacing:-0.02em;line-height:1.15;padding:15px 26px;cursor:pointer;transition:transform .16s var(--ease),background-color .16s,box-shadow .16s,border-color .16s;text-align:center}
 .btn:hover{text-decoration:none}
 .btn:active{transform:translateY(1px)}
-.btn-cyan{background:var(--pink);color:var(--ink);box-shadow:0 10px 24px -14px rgba(212,106,135,.75)}
-.btn-cyan:hover{background:var(--pink-strong)}
-.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-.btn-ghost:hover{border-color:rgba(62,43,35,.32);background:rgba(62,43,35,.035)}
-.btn-sm{padding:10px 16px;font-size:14px;border-radius:10px}
-.btn-lg{font-size:16.5px;padding:17px 26px;flex-direction:column;gap:6px}
-.btn-hint{font-size:11.5px;font-weight:500;opacity:.7;letter-spacing:0}
+.btn-solid{background:var(--ink);color:#FBF7F2;box-shadow:0 14px 30px -18px rgba(62,43,35,.75)}
+.btn-solid:hover{background:#4C362B}
+.btn-rose{background:var(--rose);color:var(--ink);box-shadow:0 14px 30px -16px rgba(212,106,135,.85)}
+.btn-rose:hover{background:#E27C97}
+.btn-line{background:transparent;color:var(--ink);border-color:rgba(62,43,35,.22)}
+.btn-line:hover{background:rgba(62,43,35,.04);border-color:rgba(62,43,35,.4)}
+.btn-sm{padding:10px 18px;font-size:13.5px}
+.btn .ar{transition:transform .25s var(--ease)}
+.btn:hover .ar{transform:translateX(3px)}
 
-/* ---------- 공통 섹션 ---------- */
-.section{padding:92px 0}
-.section-line{border-top:1px solid var(--line-soft)}
-.eyebrow{
-  display:flex;align-items:center;gap:10px;margin:0 0 20px;
-  font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-deep);
-}
-.eyebrow .bar{display:inline-block;width:4px;height:15px;flex:0 0 auto;background:var(--pink);border-radius:2px}
-.section-title{font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.32;margin-bottom:20px;max-width:30em}
-.section-lede{font-size:clamp(.98rem,1.25vw,1.06rem);color:var(--muted);max-width:44em;margin-bottom:40px;line-height:1.75}
+/* ---------- 섹션 공통 ---------- */
+.sec{position:relative;padding:104px 0;scroll-margin-top:92px}
+.sec-line{border-top:1px solid var(--line-soft)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
+.sec-no{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--rose-mid)}
+.sec-eyebrow{font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--faint);text-transform:uppercase}
+.sec h2{font-size:clamp(1.85rem,3.5vw,2.95rem);line-height:1.22;letter-spacing:-0.045em;max-width:22em}
+.sec-lede{margin-top:18px;font-size:clamp(1rem,1.25vw,1.08rem);line-height:1.8;color:var(--muted);max-width:46em}
+.sec-head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;flex-wrap:wrap}
 
 /* ---------- 히어로 ---------- */
-.hero{
-  position:relative;display:flex;align-items:center;
-  min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);
-  padding:76px 0 72px;overflow:hidden;
-}
-.hero::before{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background:
-    radial-gradient(1000px 680px at 100% -8%,rgba(232,140,165,.26),transparent 72%),
-    radial-gradient(820px 560px at -6% 104%,rgba(217,240,231,.7),transparent 68%);
-}
-.hero-in{position:relative}
-.hero-title{font-size:clamp(2.05rem,5.2vw,3.9rem);line-height:1.2;letter-spacing:-0.038em;margin-bottom:26px}
-.hero-brand{
-  font-size:15px;font-weight:600;color:var(--muted);letter-spacing:.01em;
-  margin-bottom:26px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;
-}
-.hero-brand .div{color:#C4B3A7}
-.hero-sub{
-  font-size:clamp(1rem,1.35vw,1.16rem);color:var(--body);line-height:1.78;
-  max-width:40em;margin-bottom:38px;
-}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
-.hero-note{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--muted)}
-.hero-note .dot{width:6px;height:6px;flex:0 0 auto;border-radius:50%;background:var(--mint-ink);box-shadow:0 0 0 3px rgba(30,77,59,.12)}
+.hero{position:relative;overflow:hidden;padding:clamp(56px,9vw,104px) 0 0}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(1100px 700px at 102% -12%,rgba(232,140,165,.3),transparent 70%),
+  radial-gradient(860px 620px at -8% 110%,rgba(217,240,231,.85),transparent 66%)}
+.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:end}
+.hero-eyebrow{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:800;letter-spacing:.2em;color:var(--rose-deep);margin-bottom:26px}
+.hero-eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--rose-mid);box-shadow:0 0 0 4px rgba(232,140,165,.22)}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.35rem);line-height:1.13;letter-spacing:-0.055em;font-weight:900;margin-bottom:26px}
+.hero h1 em{white-space:nowrap;background:linear-gradient(180deg,transparent 58%,rgba(232,140,165,.32) 58%,rgba(232,140,165,.32) 94%,transparent 94%);padding:0 .04em;border-radius:3px}
+.hero-lead{font-size:clamp(1rem,1.3vw,1.1rem);line-height:1.82;color:var(--body);max-width:34em}
+.hero-lead strong{color:var(--ink)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;letter-spacing:-0.01em;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.8);border:1px solid var(--line);color:var(--ink);backdrop-filter:blur(6px)}
+.tag i{width:5px;height:5px;border-radius:50%;background:var(--rose);flex:0 0 auto}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
 
-/* ---------- 숫자 ---------- */
-.stats{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.stat{
-  position:relative;background:var(--card);border:1px solid var(--line);
-  border-radius:var(--radius);padding:30px 28px 28px;overflow:hidden;
-  box-shadow:var(--shadow-sm);
-}
-.stat::after{
-  content:"";position:absolute;left:0;right:0;bottom:0;height:3px;
-  background:linear-gradient(90deg,var(--pink),rgba(232,140,165,0));
-  opacity:.9;
-}
-.stat-num{
-  font-size:clamp(2.4rem,3.6vw,3.05rem);font-weight:800;letter-spacing:-0.04em;
-  line-height:1;color:var(--rose);margin-bottom:16px;
-}
-.stat-num small{font-size:.4em;font-weight:800;color:var(--ink);margin-left:4px;letter-spacing:0}
-.stat-label{font-size:15px;font-weight:700;color:var(--ink);letter-spacing:-0.02em;margin-bottom:8px}
-.stat-desc{font-size:13.5px;line-height:1.68;color:var(--muted)}
+/* 히어로 명함 */
+.hcard{position:relative;background:linear-gradient(160deg,#FFFFFF 0%,#FDF9F4 55%,#F8F0E7 100%);border:1px solid var(--line);border-radius:var(--r-lg);padding:32px 30px 28px;box-shadow:var(--shadow-2)}
+.hcard::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(420px 260px at 88% 4%,rgba(232,140,165,.16),transparent 70%);pointer-events:none}
+.hcard-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--line-soft)}
+.hcard-name{font-size:1.32rem;font-weight:900;letter-spacing:-0.04em}
+.hcard-role{font-size:12.5px;font-weight:700;letter-spacing:.05em;color:var(--rose-deep);margin-top:4px}
+.hcard-badge{flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.04em;padding:5px 9px;border-radius:999px;background:var(--mint);color:var(--mint-ink);border:1px solid rgba(30,77,59,.16)}
+.hcard-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;padding:20px 0 18px}
+.hcard-stats div{padding-right:12px}
+.hcard-stats div+div{padding-left:14px;border-left:1px solid var(--line-soft)}
+.hcard-k{font-size:10.5px;font-weight:800;letter-spacing:.05em;color:var(--faint);line-height:1.4;min-height:2.6em}
+.hcard-v{font-size:1.42rem;font-weight:900;letter-spacing:-0.05em;color:var(--rose-mid);line-height:1.1;margin-top:6px}
+.hcard-v small{font-size:.52em;font-weight:800;color:var(--ink);margin-left:2px;letter-spacing:0}
+.hcard-v em{font-size:.5em;color:var(--faint);font-weight:700;margin-left:3px;letter-spacing:0}
+.hcard-foot{display:flex;align-items:center;gap:9px;padding-top:16px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--muted);line-height:1.5}
+.hcard-foot .live{width:7px;height:7px;border-radius:50%;background:#2F7D5C;box-shadow:0 0 0 3px rgba(47,125,92,.16);flex:0 0 auto}
 
-.cmp{
-  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  padding:8px 26px 6px;box-shadow:var(--shadow-sm);
-}
-.cmp-head{
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding:16px 0 6px;flex-wrap:wrap;
-}
-.cmp-head h3{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--rose-deep)}
-.cmp-head span{font-size:12px;color:var(--muted)}
-.cmp-row{
-  display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 18px;
-  padding:15px 0;border-top:1px solid var(--line-soft);
-}
-.cmp-label{font-size:14.5px;font-weight:600;color:var(--ink);letter-spacing:-0.015em}
-.cmp-note{grid-column:1;font-size:12px;color:var(--muted);line-height:1.5}
-.cmp-val{
-  grid-column:2;grid-row:1 / span 2;text-align:right;
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  font-size:14.5px;white-space:nowrap;
-}
-.cmp-val .before{color:#8D7A6E}
-.cmp-val .arrow{color:#C4B3A7;margin:0 7px}
-.cmp-val .after{color:var(--rose);font-weight:700}
-.cmp-foot{padding:14px 0 16px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--muted);line-height:1.7}
+/* ---------- 지표 띠 ---------- */
+.kpi{margin-top:clamp(44px,6vw,72px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpi div{padding:26px 22px 28px 0}
+.kpi div+div{padding-left:26px;border-left:1px solid var(--line-soft)}
+.kpi-k{font-size:11.5px;font-weight:800;letter-spacing:.05em;color:var(--faint);margin-bottom:10px;line-height:1.45}
+.kpi-v{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:900;letter-spacing:-0.055em;line-height:1;color:var(--ink)}
+.kpi-v span{color:var(--rose-mid)}
+.kpi-v em{font-size:.42em;font-style:normal;color:var(--faint);font-weight:700;letter-spacing:0;margin-left:6px}
+.kpi-note{grid-column:1/-1;padding-top:16px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--faint)}
 
-/* ---------- 경로 ---------- */
-.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
-.step{
-  position:relative;min-width:0;
-  background:var(--card);
-  border:1px solid var(--line);border-radius:var(--radius);
-  padding:24px 20px 26px;box-shadow:var(--shadow-sm);
-}
-.step::before{
-  content:"";position:absolute;left:20px;right:20px;top:0;height:2px;border-radius:2px;
-  background:linear-gradient(90deg,var(--pink),transparent);opacity:.9;
-}
-.step-num{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--rose-deep);margin-bottom:12px}
-.step-when{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:var(--faint);margin:-6px 0 10px}
-.step h3{font-size:16px;line-height:1.45;letter-spacing:-0.025em;margin-bottom:10px}
-.step p{font-size:13.5px;line-height:1.68;color:var(--muted)}
-.path-caption{margin-top:26px;font-size:13.5px;color:var(--muted)}
+/* ---------- 흐르는 띠 ---------- */
+.tick{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink);color:#F6E7DE;overflow:hidden;padding:13px 0;margin-top:4px}
+.tick-in{display:flex;width:max-content;animation:tickmove 46s linear infinite}
+.tick:hover .tick-in{animation-play-state:paused}
+.tick span{display:inline-flex;align-items:center;gap:18px;padding:0 22px;font-size:12.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;white-space:nowrap;color:#E4CFC4}
+.tick span b{color:#F0B7C6;font-weight:800}
+.tick .sep{color:rgba(232,140,165,.6);font-size:9px;padding:0}
+@keyframes tickmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-/* ---------- 작업물 ---------- */
-.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.work{
-  display:flex;flex-direction:column;
-  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  padding:28px 26px 24px;box-shadow:var(--shadow-sm);
-  transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
-}
-.work:hover{border-color:rgba(212,106,135,.4);transform:translateY(-2px);box-shadow:var(--shadow-md)}
-.work.wide{grid-column:span 2}
-.work-kicker{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--rose-deep);margin-bottom:14px}
-.work h3{font-size:1.26rem;line-height:1.4;margin-bottom:12px}
-.work-desc{font-size:14.5px;line-height:1.74;color:var(--body);flex:1 1 auto}
-.work-meta{
-  margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);
-  display:flex;flex-wrap:wrap;gap:8px 12px;font-size:12px;color:var(--muted);
-}
-.work-meta span{display:inline-flex;align-items:center;gap:6px}
-.work-meta span::before{content:"";width:3px;height:3px;border-radius:50%;background:#C4B3A7}
-.work-when{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--faint)}
+/* ---------- 스토리 ---------- */
+.story-quote{font-size:clamp(1.2rem,2.2vw,1.7rem);font-weight:800;letter-spacing:-0.04em;line-height:1.5;color:var(--ink);max-width:32em;margin:0 0 20px}
+.story-quote em{color:var(--rose-mid)}
+.story-txt{max-width:48em;font-size:1.01rem;line-height:1.85;color:var(--muted)}
+.story-txt+.story-txt{margin-top:14px}
 
-.more{margin-top:14px;border-top:1px solid var(--line-soft);padding-top:12px}
-.more summary{
-  cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:7px;
-  font-size:12.5px;font-weight:800;color:var(--rose-deep);
-}
-.more summary::-webkit-details-marker{display:none}
-.more summary::after{
-  content:"+";display:inline-grid;place-items:center;width:16px;height:16px;
-  border:1px solid rgba(168,79,107,.35);border-radius:5px;font-size:11px;line-height:1;
-}
-.more[open] summary::after{content:"−"}
-.more summary:hover{color:#8E3F58}
-.more ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:9px}
-.more li{position:relative;padding-left:13px;font-size:13px;line-height:1.7;color:var(--muted)}
-.more li::before{content:"";position:absolute;left:2px;top:9px;width:4px;height:4px;border-radius:50%;background:#D9B9C2}
-.more li b{color:var(--ink);font-weight:700}
-.work-link{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:13px;font-weight:800;color:var(--rose-deep);border-bottom:1px solid rgba(168,79,107,.3);padding-bottom:2px;align-self:flex-start}
-.work-link:hover{text-decoration:none;border-bottom-color:var(--rose-deep)}
-.works-note{margin-top:24px;font-size:13px;color:var(--muted)}
+.tl{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:tl}
+.tl li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px 24px;box-shadow:var(--shadow-1);transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s}
+.tl li:hover{transform:translateY(-3px);box-shadow:var(--shadow-2);border-color:rgba(212,106,135,.35)}
+.tl li::before{content:"";position:absolute;left:20px;right:20px;top:0;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--rose),rgba(232,140,165,0))}
+.tl-when{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--rose-deep);margin-bottom:14px}
+.tl-icon{display:block;font-size:19px;line-height:1;margin-bottom:12px}
+.tl h3{font-size:15.5px;line-height:1.42;letter-spacing:-0.03em;margin-bottom:8px}
+.tl p{font-size:12.5px;line-height:1.65;color:var(--muted)}
+.tl li.next{background:var(--ink);border-color:var(--ink);color:#EADCD2}
+.tl li.next::before{background:linear-gradient(90deg,var(--rose),rgba(232,140,165,0))}
+.tl li.next h3{color:#FFF6EF}
+.tl li.next p{color:#C9B3A5}
+.tl li.next .tl-when{color:#F0B7C6}
 
-/* ---------- 프레임 제안 ---------- */
-.frame{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.frame-step{
-  position:relative;background:var(--card);border:1px solid var(--line);
-  border-radius:14px;padding:20px 18px;box-shadow:var(--shadow-sm);
-}
-.frame-step .n{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--rose);margin-bottom:10px}
-.frame-step h3{font-size:14.5px;line-height:1.4;margin-bottom:8px}
-.frame-step p{font-size:12.5px;line-height:1.62;color:var(--muted)}
+/* ---------- 역량 ---------- */
+.caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.cap{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:32px 30px 30px;box-shadow:var(--shadow-1);overflow:hidden;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.cap:hover{transform:translateY(-3px);box-shadow:var(--shadow-2);border-color:rgba(212,106,135,.32)}
+.cap-no{display:inline-grid;place-items:center;min-width:34px;height:34px;padding:0 8px;border-radius:10px;background:var(--rose-soft);border:1px solid rgba(212,106,135,.22);color:var(--rose-deep);font-size:13px;font-weight:900;letter-spacing:0;margin-bottom:18px}
+.cap h3{font-size:clamp(1.1rem,1.6vw,1.32rem);line-height:1.36;letter-spacing:-0.035em;margin-bottom:16px;max-width:22em}
+.cap-stat{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:16px;padding-bottom:16px;border-bottom:1px dashed var(--line)}
+.cap-stat b{font-size:clamp(2.1rem,3.4vw,2.85rem);font-weight:900;letter-spacing:-0.06em;line-height:1;color:var(--rose-mid)}
+.cap-stat span{font-size:12px;font-weight:700;color:var(--faint);line-height:1.4;letter-spacing:-0.01em}
+.cap ul{list-style:none;padding:0;display:grid;gap:10px}
+.cap li{position:relative;padding-left:16px;font-size:13.8px;line-height:1.68;color:var(--muted)}
+.cap li::before{content:"";position:absolute;left:1px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--rose);opacity:.75}
+.cap li b{color:var(--ink);font-weight:700}
 
-.example{
-  margin-top:20px;border:1px solid rgba(30,77,59,.18);border-radius:18px;padding:28px;
-  background:var(--mint);
-}
-.example h3{font-size:1.06rem;line-height:1.45;margin-bottom:6px;color:var(--mint-ink)}
-.ex-sub{font-size:12.5px;color:var(--mint-muted);margin-bottom:16px}
-.ex-list{margin:0}
-.ex-row{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:11px 0;border-top:1px solid rgba(30,77,59,.16)}
-.ex-row dt{font-size:12px;font-weight:800;letter-spacing:.03em;color:var(--mint-ink);padding-top:2px}
-.ex-row dd{margin:0;font-size:13.5px;line-height:1.68;color:#244C3C}
-.ex-foot{margin-top:14px;font-size:12px;color:var(--mint-muted)}
+/* 자격 스트립 */
+.cred{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.cred-c{background:var(--card-2);border:1px solid var(--line);border-radius:var(--r);padding:24px 24px 26px}
+.cred-c h3{font-size:11.5px;font-weight:800;letter-spacing:.16em;color:var(--rose-deep);margin-bottom:14px}
+.cred-c li{font-size:13.5px;line-height:1.6;color:var(--body);list-style:none;position:relative;padding-left:12px}
+.cred-c li+li{margin-top:7px}
+.cred-c li::before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:50%;background:#D9B9C2}
+.cred-c li span{color:var(--faint);font-size:12px}
 
-/* ---------- 강점 ---------- */
-.strengths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.pillar{
-  position:relative;background:var(--card);border:1px solid var(--line);
-  border-radius:var(--radius);padding:28px 26px 26px;overflow:hidden;box-shadow:var(--shadow-sm);
-}
-.pillar::before{
-  content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
-  background:linear-gradient(180deg,var(--pink),rgba(232,140,165,0));
-}
-.pillar-key{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--rose-deep);margin-bottom:14px}
-.pillar h3{font-size:1.1rem;line-height:1.45;margin-bottom:10px}
-.pillar p{font-size:14px;line-height:1.74;color:var(--body)}
+/* ---------- 이런 사람 ---------- */
+.about-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:38px}
+.ab{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px 28px;box-shadow:var(--shadow-1);transition:transform .28s var(--ease),box-shadow .28s var(--ease)}
+.ab:hover{transform:translateY(-3px);box-shadow:var(--shadow-2)}
+.ab-ic{display:block;font-size:20px;line-height:1;margin-bottom:14px}
+.ab h3{font-size:15.5px;line-height:1.4;letter-spacing:-0.03em;margin-bottom:9px}
+.ab p{font-size:13.5px;line-height:1.7;color:var(--muted)}
+.ab.warn{background:linear-gradient(170deg,#FFFFFF,var(--mint-2));border-color:rgba(30,77,59,.18)}
+.ab.warn h3{color:var(--mint-ink)}
+.ab.warn p{color:#3C5C4E}
 
-.cred{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
-.cred-card{background:var(--card-2);border:1px solid var(--line);border-radius:16px;padding:24px}
-.cred-card h3{font-size:11.5px;letter-spacing:.14em;color:var(--rose-deep);margin-bottom:14px;font-weight:800}
-.cred-card ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.cred-card li{font-size:13.5px;line-height:1.6;color:var(--body)}
-.cred-card li span{color:var(--muted);font-size:12.5px}
+.promise{margin-top:56px;background:var(--ink);border-radius:var(--r-lg);padding:clamp(28px,4vw,44px);color:#EADCD2;position:relative;overflow:hidden}
+.promise::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 300px at 92% 0%,rgba(232,140,165,.2),transparent 70%);pointer-events:none}
+.promise h3{font-size:1.28rem;letter-spacing:-0.035em;color:#FFF6EF;margin-bottom:26px;position:relative}
+.pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative}
+.pr-no{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;font-weight:800;letter-spacing:.12em;color:#F0B7C6;margin-bottom:10px}
+.pr-grid h4{font-size:15.5px;color:#FFF6EF;margin-bottom:8px;letter-spacing:-0.03em}
+.pr-grid p{font-size:13.5px;line-height:1.7;color:#C9B3A5}
+
+/* ---------- 프로젝트 ---------- */
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.pcard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-1);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-2);border-color:rgba(212,106,135,.35)}
+.pcard-hit{display:block;width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer;color:inherit}
+.pcard-vis{position:relative;height:168px;display:grid;place-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.pcard-vis::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(62,43,35,.1) 1px,transparent 1px);background-size:14px 14px;opacity:.5}
+.pcard-vis b{position:relative;font-size:clamp(2rem,4.4vw,2.9rem);font-weight:900;letter-spacing:-0.06em;line-height:1;z-index:1}
+.pcard-vis small{position:relative;z-index:1;display:block;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-top:10px;opacity:.7}
+.vis-rose{background:linear-gradient(140deg,#FBE6EC,#F7D6E1 60%,#F3C9D7)}
+.vis-rose b{color:#8E3F58}
+.vis-mint{background:linear-gradient(140deg,#EAF7F1,#D9F0E7 60%,#C9E8DB)}
+.vis-mint b{color:#1E4D3B}
+.vis-sand{background:linear-gradient(140deg,#F8EFE4,#F1E1CE 60%,#E9D4BC)}
+.vis-sand b{color:#6B4A34}
+.vis-ink{background:linear-gradient(140deg,#4B352B,#3E2B23 70%,#32221B)}
+.vis-ink b{color:#F5C9D6}
+.vis-ink small{color:#D6BCAE}
+.pcard-body{display:block;padding:24px 26px 26px}
+.pcard-meta{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.09em;color:var(--rose-deep);text-transform:uppercase;margin-bottom:12px}
+.pcard-title{display:block;font-size:1.2rem;font-weight:800;letter-spacing:-0.035em;line-height:1.4;color:var(--ink);margin-bottom:10px}
+.pcard-desc{display:block;font-size:13.8px;line-height:1.72;color:var(--muted);margin-bottom:18px}
+.pcard-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid var(--line-soft)}
+.pcard-tags{display:flex;gap:6px;flex-wrap:wrap}
+.pcard-tags i{font-style:normal;font-size:11px;font-weight:700;color:var(--faint);background:var(--bg-2);border-radius:999px;padding:4px 9px}
+.pcard-more{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--rose-deep);white-space:nowrap}
+.pcard-more .ar{transition:transform .25s var(--ease)}
+.pcard-hit:hover .pcard-more .ar{transform:translateX(3px)}
+.pmore{display:flex;justify-content:center;margin-top:26px}
+.pmore-btn{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:13px 24px;font-size:13.5px;font-weight:700;cursor:pointer;transition:border-color .2s,color .2s,background-color .2s}
+.pmore-btn:hover{border-color:rgba(212,106,135,.4);color:var(--rose-deep);background:var(--rose-wash)}
+
+/* ---------- 모달 ---------- */
+.modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:24px}
+.modal-bg{position:absolute;inset:0;background:rgba(38,26,20,.55);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:fade .22s ease}
+.modal-card{position:relative;width:min(760px,100%);max-height:min(86vh,900px);overflow-y:auto;background:var(--bg);border-radius:22px;box-shadow:0 40px 90px -40px rgba(20,12,8,.7);animation:pop .26s var(--ease)}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}
+.modal-x{position:sticky;top:14px;float:right;margin:14px 14px -44px 0;z-index:2;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.92);color:var(--muted);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.modal-x:hover{color:var(--ink);border-color:rgba(62,43,35,.3)}
+.modal-body{padding:34px 36px 40px}
+.mb-kicker{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--rose-deep);text-transform:uppercase;margin-bottom:12px}
+.mb-title{font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.3;letter-spacing:-0.04em;margin-bottom:12px}
+.mb-lede{font-size:14.5px;line-height:1.78;color:var(--muted);margin-bottom:24px;padding-bottom:22px;border-bottom:1px solid var(--line-soft)}
+.mb-rows{display:grid;gap:0;margin-bottom:24px}
+.mb-row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:11px 0;border-bottom:1px solid var(--line-soft);font-size:13.8px;line-height:1.7}
+.mb-row dt{font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--rose-deep);padding-top:3px}
+.mb-row dd{color:var(--body)}
+.mb-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 24px}
+.mb-stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 18px}
+.mb-stat span{display:block;font-size:11px;font-weight:800;color:var(--faint);letter-spacing:.03em;line-height:1.4;margin-bottom:8px}
+.mb-stat b{font-size:1.3rem;font-weight:900;letter-spacing:-0.05em;color:var(--rose-mid)}
+.mb-stat i{font-style:normal;font-size:.55em;color:var(--faint);font-weight:700;margin-left:4px;letter-spacing:0}
+.mb-h{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--rose-deep);margin-bottom:12px}
+.mb-list{list-style:none;padding:0;display:grid;gap:9px;margin-bottom:22px}
+.mb-list li{position:relative;padding-left:16px;font-size:13.8px;line-height:1.72;color:var(--muted)}
+.mb-list li::before{content:"";position:absolute;left:1px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--rose)}
+.mb-list li b{color:var(--ink)}
+.mb-link{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;color:var(--rose-deep);padding-bottom:2px;border-bottom:1px solid rgba(168,79,107,.35)}
+.mb-note{font-size:12px;color:var(--faint);margin-top:14px;line-height:1.7}
+body.no-scroll{overflow:hidden}
+
+/* ---------- 시딩 프레임 ---------- */
+.frame{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin-top:38px}
+.frame li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 19px 24px;box-shadow:var(--shadow-1);transition:transform .28s var(--ease),box-shadow .28s var(--ease)}
+.frame li:hover{transform:translateY(-3px);box-shadow:var(--shadow-2)}
+.frame .fn{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--rose-mid);margin-bottom:12px}
+.frame h3{font-size:14.5px;line-height:1.4;letter-spacing:-0.03em;margin-bottom:8px}
+.frame p{font-size:12.5px;line-height:1.62;color:var(--muted)}
+.example{margin-top:16px;background:var(--mint);border:1px solid rgba(30,77,59,.16);border-radius:var(--r-lg);padding:32px 32px 30px}
+.example h3{font-size:1.06rem;letter-spacing:-0.03em;color:var(--mint-ink);margin-bottom:4px}
+.ex-sub{font-size:12.5px;color:var(--mint-muted);margin-bottom:18px}
+.ex-rows{display:grid;gap:0}
+.ex-row{display:grid;grid-template-columns:112px 1fr;gap:14px;padding:11px 0;border-top:1px solid rgba(30,77,59,.15);font-size:13.5px;line-height:1.7}
+.ex-row dt{font-size:11.5px;font-weight:800;letter-spacing:.04em;color:var(--mint-ink);padding-top:2px}
+.ex-row dd{color:#244C3C}
+.ex-foot{margin-top:16px;font-size:12px;color:var(--mint-muted)}
+
+/* ---------- 서류 ---------- */
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:38px}
+.doc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px 24px;box-shadow:var(--shadow-1)}
+.doc::after{content:"";position:absolute;right:16px;top:16px;width:26px;height:32px;border:1.5px solid rgba(168,79,107,.28);border-radius:4px;background:repeating-linear-gradient(180deg,transparent 0 6px,rgba(168,79,107,.18) 6px 7px)}
+.doc-k{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--rose-deep);margin-bottom:12px}
+.doc h3{font-size:1.05rem;letter-spacing:-0.03em;margin-bottom:8px}
+.doc p{font-size:13px;line-height:1.65;color:var(--muted);margin-bottom:16px}
+.doc-state{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;color:var(--faint);background:var(--bg-2);border:1px solid var(--line-soft);border-radius:999px;padding:6px 11px}
+.doc-state svg{width:12px;height:12px}
+.docs-note{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;background:var(--card-2);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.docs-note p{font-size:13.5px;line-height:1.7;color:var(--muted);max-width:34em}
+.docs-note p b{color:var(--ink)}
 
 /* ---------- 마지막 CTA ---------- */
-.cta-section{padding:78px 0 92px}
-.cta-band{
-  display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
-  background:linear-gradient(120deg,rgba(232,140,165,.22),rgba(255,255,255,.92));
-  border:1px solid rgba(212,106,135,.3);border-radius:22px;padding:44px;
-}
-.cta-title{font-size:clamp(1.55rem,2.6vw,2.1rem);margin-bottom:10px}
-.cta-sub{font-size:15px;line-height:1.7;color:var(--body);max-width:36em}
-.cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.cta{position:relative;overflow:hidden;background:var(--ink);color:#EADCD2;padding:clamp(52px,7vw,84px) 0}
+.cta::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(700px 420px at 88% -10%,rgba(232,140,165,.28),transparent 68%),
+  radial-gradient(560px 380px at 0% 110%,rgba(217,240,231,.12),transparent 70%)}
+.cta-in{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:36px;flex-wrap:wrap}
+.cta h2{font-size:clamp(1.7rem,3.4vw,2.6rem);letter-spacing:-0.045em;line-height:1.28;color:#FFF6EF;max-width:20em;margin-bottom:16px}
+.cta p{font-size:14.5px;line-height:1.78;color:#C9B3A5;max-width:34em}
+.cta-btns{display:flex;flex-wrap:wrap;gap:10px}
+.cta .btn-line{border-color:rgba(246,231,222,.35);color:#FBF7F2}
+.cta .btn-line:hover{background:rgba(246,231,222,.1);border-color:rgba(246,231,222,.6)}
 
 /* ---------- 푸터 ---------- */
-.footer{border-top:1px solid rgba(62,43,35,.2);padding:38px 0 46px;background:var(--ink)}
-.footer-in{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.footer-signature{font-size:15px;font-weight:700;color:#E8C9BC;letter-spacing:-0.02em;margin-bottom:10px}
-.footer-brand{font-size:14px;font-weight:700;color:#FBF7F2;margin-bottom:6px}
-.footer-note{font-size:13px;color:#B79E90}
-.footer-right{display:flex;align-items:center;gap:10px;font-size:13px;color:#C9B0A3;flex-wrap:wrap}
-.footer-right a{color:#F0B7C6;font-weight:600}
-.footer-sep{color:#7A5F52}
+.ftr{background:var(--ink);border-top:1px solid rgba(246,231,222,.14);padding:44px 0 52px;color:#C9B3A5}
+.ftr-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
+.ftr-sig{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:800;letter-spacing:-0.04em;color:#F6E7DE;margin-bottom:14px}
+.ftr-name{font-size:13.5px;font-weight:700;color:#FFF6EF;margin-bottom:6px}
+.ftr-note{font-size:12px;color:#9C8578;line-height:1.7}
+.ftr-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12.5px}
+.ftr-links a{color:#F0B7C6;font-weight:600}
+.ftr-top{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#9C8578}
 
 /* =========================================================
-   AI 앰배서더 위젯
+   Q&A 챗봇
    ========================================================= */
-.amb-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.bot-btn{position:fixed;right:22px;bottom:22px;z-index:90;display:flex;align-items:center;gap:11px;padding:11px 20px 11px 12px;border-radius:999px;border:1px solid rgba(62,43,35,.92);background:rgba(62,43,35,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#FBF7F2;font-size:14px;font-weight:800;letter-spacing:-0.02em;line-height:1.15;cursor:pointer;box-shadow:0 16px 34px -16px rgba(62,43,35,.7),0 0 0 1px rgba(251,247,242,.18);transition:transform .18s var(--ease),background-color .18s}
+.bot-btn:hover{background:#4C362B;transform:translateY(-1px)}
+.bot-btn-ic{display:grid;place-items:center;width:34px;height:34px;flex:0 0 auto;border-radius:50%;background:rgba(232,140,165,.2);border:1px solid rgba(232,140,165,.55);color:#F0B7C6}
+.bot-btn-tx{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left}
+.bot-btn-tx small{font-size:10.5px;font-weight:500;color:#D4BDB0;letter-spacing:0}
 
-.amb-launcher{
-  position:fixed;right:22px;bottom:22px;z-index:90;
-  display:flex;align-items:center;gap:10px;
-  padding:11px 18px 11px 12px;border-radius:999px;
-  border:1px solid rgba(62,43,35,.9);background:rgba(62,43,35,.97);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  color:#FBF7F2;font-family:inherit;font-size:14px;font-weight:700;
-  letter-spacing:-0.02em;line-height:1.15;cursor:pointer;
-  box-shadow:0 14px 30px -14px rgba(62,43,35,.6),0 0 0 1px rgba(251,247,242,.22);
-  transition:border-color .16s ease,transform .16s ease,background-color .16s ease;
-}
-.amb-launcher:hover{background:#4B352B;transform:translateY(-1px)}
-.amb-launcher-icon{
-  display:inline-grid;place-items:center;width:34px;height:34px;flex:0 0 auto;
-  border-radius:50%;background:rgba(232,140,165,.2);
-  border:1px solid rgba(232,140,165,.55);color:#F0B7C6;
-}
-.amb-launcher-text{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left}
-.amb-launcher-sub{font-size:11px;font-weight:500;color:#D4BDB0;letter-spacing:0}
+.bot{position:fixed;right:22px;bottom:90px;z-index:95;display:flex;flex-direction:column;width:400px;max-width:calc(100vw - 28px);height:min(640px,calc(100svh - 128px));background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 40px 90px -40px rgba(30,18,12,.65);overflow:hidden;animation:pop .2s var(--ease)}
+.bot-head{display:flex;align-items:center;gap:11px;padding:14px 14px 13px;background:linear-gradient(180deg,rgba(232,140,165,.18),transparent);border-bottom:1px solid var(--line-soft)}
+.bot-av{display:grid;place-items:center;width:38px;height:38px;flex:0 0 auto;border-radius:12px;background:var(--ink);color:#FBF7F2;font-size:15px;font-weight:800;border:1px solid rgba(232,140,165,.5)}
+.bot-ht{flex:1 1 auto;min-width:0}
+.bot-ht b{display:block;font-size:14px;font-weight:800;color:var(--ink);letter-spacing:-0.02em;line-height:1.3}
+.bot-ht span{display:block;font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.bot-badge{flex:0 0 auto;font-size:10px;font-weight:800;padding:4px 8px;border-radius:999px;background:var(--mint);color:var(--mint-ink);border:1px solid rgba(30,77,59,.16)}
+.bot-x{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.bot-x:hover{color:var(--ink);border-color:rgba(62,43,35,.3)}
+.bot-note{font-size:11px;color:var(--muted);padding:8px 16px;background:var(--bg-2);border-bottom:1px solid var(--line-soft);line-height:1.5}
+.bot-body{flex:1 1 auto;overflow-y:auto;padding:16px 14px 8px;display:flex;flex-direction:column;gap:10px;scrollbar-width:thin;scrollbar-color:#D8C7BA transparent}
+.bot-body::-webkit-scrollbar{width:8px}
+.bot-body::-webkit-scrollbar-thumb{background:#D8C7BA;border-radius:8px}
+.msg{display:flex;flex-direction:column;gap:6px;max-width:100%}
+.msg.u{align-items:flex-end}
+.msg.b{align-items:flex-start}
+.bub{max-width:91%;padding:10px 13px;border-radius:14px;font-size:13.3px;line-height:1.7;letter-spacing:-0.01em}
+.msg.b .bub{background:var(--card);border:1px solid var(--line);color:var(--ink);border-bottom-left-radius:5px}
+.msg.u .bub{background:var(--rose);color:var(--ink);font-weight:600;border-bottom-right-radius:5px}
+.bot-a{font-size:12.5px;font-weight:800;color:var(--rose-deep);border-bottom:1px solid rgba(168,79,107,.35);padding-bottom:2px;align-self:flex-start}
+.bot-a:hover{text-decoration:none;border-bottom-color:var(--rose-deep)}
+.typing .bub{display:flex;gap:4px;align-items:center;padding:13px 14px}
+.typing i{width:5px;height:5px;border-radius:50%;background:#B39A8C;animation:blink 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.16s}
+.typing i:nth-child(3){animation-delay:.32s}
+@keyframes blink{0%,60%,100%{opacity:.28}30%{opacity:1}}
+.bot-chips{display:flex;gap:7px;overflow-x:auto;padding:9px 14px 10px;border-top:1px solid var(--line-soft);scrollbar-width:none}
+.bot-chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-family:inherit;font-size:12px;font-weight:700;color:var(--muted);background:var(--card);border:1px solid var(--line);padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:border-color .15s,color .15s,background-color .15s}
+.chip:hover{border-color:rgba(212,106,135,.45);color:var(--rose-deep);background:var(--rose-wash)}
+.bot-form{display:flex;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--line-soft);background:var(--bg-2)}
+.bot-in{flex:1 1 auto;min-width:0;font-family:inherit;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:11px;padding:11px 13px;outline:none}
+.bot-in::placeholder{color:#A08B7E}
+.bot-in:focus{border-color:rgba(212,106,135,.55)}
+.bot-send{flex:0 0 auto;width:42px;height:42px;border-radius:11px;border:none;cursor:pointer;background:var(--ink);color:#FBF7F2;display:grid;place-items:center;transition:background-color .15s}
+.bot-send:hover{background:#55392E}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-.amb-panel{
-  position:fixed;right:22px;bottom:92px;z-index:95;
-  display:flex;flex-direction:column;
-  width:396px;max-width:calc(100vw - 32px);
-  height:min(620px,calc(100svh - 130px));
-  background:var(--bg);border:1px solid var(--line);border-radius:18px;
-  box-shadow:var(--shadow-md);
-  overflow:hidden;
-  animation:amb-in .18s ease-out;
-}
-@keyframes amb-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-
-.amb-head{
-  display:flex;align-items:center;gap:11px;
-  padding:14px 14px 12px;border-bottom:1px solid var(--line-soft);
-  background:linear-gradient(180deg,rgba(232,140,165,.16),transparent);
-}
-.amb-avatar{
-  display:grid;place-items:center;width:38px;height:38px;flex:0 0 auto;border-radius:12px;
-  background:var(--ink);
-  border:1px solid rgba(232,140,165,.5);color:#FBF7F2;font-size:15px;font-weight:800;
-}
-.amb-head-text{min-width:0;flex:1 1 auto}
-.amb-title{font-size:14.5px;font-weight:800;color:var(--ink);letter-spacing:-0.02em;line-height:1.3}
-.amb-sub{font-size:11.5px;color:var(--muted);line-height:1.4;margin-top:2px}
-.amb-badge{
-  flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.02em;
-  padding:4px 8px;border-radius:999px;
-  background:var(--rose-soft);color:var(--rose-deep);border:1px solid rgba(212,106,135,.3);
-}
-.amb-close{
-  flex:0 0 auto;width:30px;height:30px;border-radius:50%;
-  border:1px solid var(--line);background:transparent;color:var(--muted);
-  font-size:18px;line-height:1;cursor:pointer;
-}
-.amb-close:hover{color:var(--ink);border-color:rgba(62,43,35,.32)}
-.amb-notice{
-  font-size:11.5px;color:var(--muted);padding:8px 16px;
-  border-bottom:1px solid var(--line-soft);background:var(--bg-soft);
-}
-
-.amb-body{
-  flex:1 1 auto;overflow-y:auto;padding:16px 14px 8px;
-  display:flex;flex-direction:column;gap:10px;
-  scrollbar-width:thin;scrollbar-color:#D8C7BA transparent;
-}
-.amb-body::-webkit-scrollbar{width:8px}
-.amb-body::-webkit-scrollbar-thumb{background:#D8C7BA;border-radius:8px}
-
-.amb-msg{display:flex;flex-direction:column;gap:6px;max-width:100%}
-.amb-msg-user{align-items:flex-end}
-.amb-msg-bot{align-items:flex-start}
-.amb-bubble{
-  max-width:90%;padding:10px 13px;border-radius:14px;
-  font-size:13.5px;line-height:1.7;letter-spacing:-0.01em;
-}
-.amb-msg-bot .amb-bubble{
-  background:var(--card);border:1px solid var(--line);color:var(--ink);
-  border-bottom-left-radius:5px;
-}
-.amb-msg-user .amb-bubble{
-  background:var(--pink);color:var(--ink);font-weight:600;
-  border-bottom-right-radius:5px;
-}
-.amb-link{
-  font-size:12.5px;font-weight:800;color:var(--rose-deep);
-  border-bottom:1px solid rgba(168,79,107,.35);padding-bottom:2px;
-}
-.amb-link:hover{text-decoration:none;border-bottom-color:var(--rose-deep)}
-.amb-typing .amb-bubble{display:flex;gap:4px;align-items:center;padding:13px 14px}
-.amb-dot{width:5px;height:5px;border-radius:50%;background:#B39A8C;animation:amb-blink 1.1s infinite}
-.amb-dot:nth-child(2){animation-delay:.16s}
-.amb-dot:nth-child(3){animation-delay:.32s}
-@keyframes amb-blink{0%,60%,100%{opacity:.28}30%{opacity:1}}
-
-.amb-chips{
-  display:flex;gap:7px;overflow-x:auto;padding:8px 14px 10px;
-  border-top:1px solid var(--line-soft);scrollbar-width:none;
-}
-.amb-chips::-webkit-scrollbar{display:none}
-.amb-chip{
-  flex:0 0 auto;font-family:inherit;font-size:12px;font-weight:600;
-  color:var(--muted);background:var(--card);border:1px solid var(--line);
-  padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;
-  transition:border-color .15s ease,color .15s ease,background-color .15s ease;
-}
-.amb-chip:hover{border-color:rgba(212,106,135,.45);color:var(--rose-deep);background:var(--rose-soft)}
-
-.amb-form{display:flex;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--line-soft);background:var(--bg-soft)}
-.amb-input{
-  flex:1 1 auto;min-width:0;font-family:inherit;font-size:14px;color:var(--ink);
-  background:var(--card);border:1px solid var(--line);border-radius:11px;
-  padding:11px 13px;outline:none;
-}
-.amb-input::placeholder{color:#A08B7E}
-.amb-input:focus{border-color:rgba(212,106,135,.55)}
-.amb-send{
-  flex:0 0 auto;width:42px;height:42px;border-radius:11px;border:none;cursor:pointer;
-  background:var(--ink);color:#FBF7F2;display:grid;place-items:center;
-  transition:background-color .15s ease;
-}
-.amb-send:hover{background:#55392E}
+/* ---------- 스크롤 등장 ---------- */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
 
 /* ---------- 반응형 ---------- */
-@media (max-width:1000px){
-  .path{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1080px){
+  .hero-in{grid-template-columns:1fr}
+  .hcard{max-width:520px}
+  .tl{grid-template-columns:repeat(3,minmax(0,1fr))}
   .frame{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .about-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cred{grid-template-columns:1fr}
 }
-@media (max-width:860px){
-  .top-nav{gap:16px}
-  .top-nav a{font-size:13px}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stat:last-child{grid-column:1 / -1}
-  .strengths{grid-template-columns:1fr}
+@media (max-width:900px){
+  .nav a{display:none}
+  .nav{gap:10px}
+  .kpi{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi div:nth-child(odd){padding-left:0;border-left:0}
+  .kpi div:nth-child(-n+2){border-bottom:1px solid var(--line-soft)}
+  .kpi div:nth-child(3){border-left:0;padding-left:0}
+  .kpi div:nth-child(4){border-left:1px solid var(--line-soft)}
+  .cap, .pgrid{grid-template-columns:1fr}
+  .promise .pr-grid{grid-template-columns:1fr;gap:20px}
+  .frame{grid-template-columns:1fr 1fr}
+  .docs{grid-template-columns:1fr}
 }
 @media (max-width:720px){
   body{font-size:16px}
-  .shell{padding:0 20px}
-  .topbar-in{height:58px}
-  .top-nav a{display:none}
-  .section{padding:64px 0}
-  .hero{padding:52px 0 56px;min-height:0;display:block}
-  .hero-title{font-size:clamp(1.9rem,8.4vw,2.6rem);line-height:1.24}
-  .hero-brand{font-size:14px}
-  .hero-cta{flex-direction:column;align-items:stretch}
-  .hero-cta .btn{width:100%}
-  .hero-note{font-size:12.5px;align-items:flex-start;line-height:1.6}
-  .hero-note .dot{margin-top:7px}
-  .section-title{margin-bottom:16px}
-  .section-lede{margin-bottom:30px;font-size:14.5px}
-  .stats{grid-template-columns:1fr;gap:12px}
-  .stat:last-child{grid-column:auto}
-  .stat{padding:24px 22px}
-  .cmp{padding:8px 18px 6px}
-  .cmp-row{grid-template-columns:1fr;gap:6px}
-  .cmp-val{grid-column:1;grid-row:auto;text-align:left;font-size:14px}
-  .path{grid-template-columns:1fr;gap:10px}
-  .step{padding:22px 20px}
-  .works{grid-template-columns:1fr}
-  .work.wide{grid-column:auto}
-  .work{padding:24px 22px}
-  .frame{grid-template-columns:1fr;gap:10px}
-  .frame-step{padding:18px 18px}
-  .example{padding:22px 20px}
+  .wrap{padding:0 20px}
+  .hdr-in{height:60px}
+  .brand-tx span{display:none}
+  .sec{padding:68px 0}
+  .hero{padding-top:44px}
+  .hero h1{letter-spacing:-0.045em}
+  .hero-cta .btn{flex:1 1 100%}
+  .tl{grid-template-columns:1fr 1fr;gap:10px}
+  .tl li{padding:18px 16px 20px}
+  .about-grid{grid-template-columns:1fr}
+  .pgrid{gap:14px}
+  .pcard-vis{height:132px}
+  .pcard-body{padding:20px 20px 22px}
+  .pcard-title{font-size:1.1rem}
+  .frame{gap:9px}
+  .example{padding:24px 20px}
   .ex-row{grid-template-columns:1fr;gap:2px}
-  .cta-band{padding:30px 24px;flex-direction:column;align-items:stretch;gap:20px}
-  .cta-btns .btn{width:100%}
-  .footer-in{align-items:flex-start;flex-direction:column}
-
-  .amb-launcher{right:14px;bottom:14px;padding:10px 15px 10px 10px;font-size:13px}
-  .amb-launcher-icon{width:30px;height:30px}
-  .amb-panel{
-    right:0;left:0;bottom:0;width:100%;max-width:100%;
-    height:min(86svh,640px);border-radius:18px 18px 0 0;
-    border-left:none;border-right:none;border-bottom:none;
-  }
+  .modal{padding:0;align-items:flex-end}
+  .modal-card{border-radius:20px 20px 0 0;max-height:92svh;width:100%}
+  .modal-body{padding:26px 22px 34px}
+  .mb-row{grid-template-columns:1fr;gap:2px}
+  .mb-row dt{padding-top:0}
+  .docs-note{flex-direction:column;align-items:stretch}
+  .cta-in{flex-direction:column;align-items:stretch}
+  .cta-btns .btn{flex:1 1 100%}
+  .ftr-in{flex-direction:column;align-items:flex-start}
+  .bot-btn{right:14px;bottom:14px;padding:10px 16px 10px 10px;font-size:13px}
+  .bot-btn-ic{width:30px;height:30px}
+  .bot{right:0;left:0;bottom:0;width:100%;max-width:100%;height:min(88svh,680px);border-radius:20px 20px 0 0;border-left:0;border-right:0;border-bottom:0}
 }
-@media (max-width:400px){
-  .shell{padding:0 16px}
-  .top-brand-text{font-size:13.5px}
-  .mark{width:25px;height:25px;font-size:12px}
+@media (max-width:430px){
+  .wrap{padding:0 16px}
+  .hero-tags{gap:6px}
+  .tag{font-size:11.5px;padding:6px 11px}
+  .tl{grid-template-columns:1fr}
+  .frame{grid-template-columns:1fr}
+  .kpi div{padding:20px 14px 22px 0}
+  .kpi div+div{padding-left:16px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main">본문으로 바로 가기</a>
+<a class="skip" href="#main">본문으로 바로 가기</a>
 
-<header class="topbar">
-  <div class="shell topbar-in">
-    <a class="top-brand" href="#top">
-      <span class="mark" aria-hidden="true">승</span>
-      <span class="top-brand-text">이승미 <span class="sep" aria-hidden="true">·</span> 콘텐츠 마케터</span>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top">
+      <span class="brand-mk" aria-hidden="true">승</span>
+      <span class="brand-tx">이승미 <span aria-hidden="true">·</span> 뷰티 콘텐츠 마케터</span>
     </a>
-    <nav class="top-nav" aria-label="페이지 목차">
-      <a href="#numbers">숫자</a>
-      <a href="#path">경로</a>
-      <a href="#works">작업물</a>
-      <a href="#frame">프레임</a>
-      <a href="#strengths">강점</a>
-      <a href="#contact">함께 일하기</a>
-      <button type="button" class="btn btn-cyan btn-sm" data-amb-open>AI 앰배서더</button>
+    <nav class="nav" aria-label="페이지 목차">
+      <a href="#story">스토리</a>
+      <a href="#caps">역량</a>
+      <a href="#projects">프로젝트</a>
+      <a href="#proposal">제안</a>
+      <a href="#docs">서류</a>
+      <button type="button" class="btn btn-rose btn-sm" data-bot-open>Q&amp;A 챗봇</button>
     </nav>
   </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
 
-  <!-- 히어로 -->
+  <!-- ===== 히어로 ===== -->
   <section class="hero" id="top">
-    <div class="shell hero-in">
-      <p class="eyebrow"><span class="bar" aria-hidden="true"></span>Content Marketing Portfolio · 2026</p>
-      <h1 class="hero-title">
-        솔직함에서 출발해,<br>
-        <em>데이터</em>로 다듬는<br>
-        콘텐츠 마케터
-      </h1>
-      <p class="hero-brand">
-        <span>이승미 · Lee Seungmi</span>
-        <span class="div" aria-hidden="true">|</span>
-        <span>인스타그램 · 유튜브 @redi.action</span>
-        <span class="div" aria-hidden="true">|</span>
-        <span>뷰티 마케팅 부트캠프 2026.12 수료 예정</span>
-      </p>
-      <p class="hero-sub">
-        사람들이 열광하는 솔직하고 트렌디한 콘텐츠를 만듭니다.
-        유행의 시작을 먼저 알아보고, 리뷰와 댓글에서 소비자의 언어를 모아 기획하고,
-        마지막에는 숫자로 확인합니다.
-      </p>
-      <div class="hero-cta">
-        <button type="button" class="btn btn-cyan btn-lg" data-amb-open>
-          AI 앰배서더에게 물어보기
-          <span class="btn-hint" aria-hidden="true">오른쪽 아래에서 열립니다</span>
-        </button>
-        <a class="btn btn-ghost btn-lg" href="#works">대표 작업물 보기</a>
+    <div class="wrap">
+      <div class="hero-in">
+        <div>
+          <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>Content Marketing Portfolio · 2026</p>
+          <h1>솔직함에서 출발해,<br><em>데이터</em>로 다듬는<br>콘텐츠 마케터</h1>
+          <p class="hero-lead">
+            이승미입니다. 사람들이 열광하는 솔직하고 트렌디한 콘텐츠를 만듭니다.
+            유행의 시작을 먼저 알아보고, <strong>리뷰와 댓글에서 소비자의 언어를 모아</strong> 기획하고,
+            마지막에는 <strong>숫자로 확인</strong>합니다.
+          </p>
+          <div class="hero-tags">
+            <span class="tag"><i aria-hidden="true"></i>대진대학교 중국학전공</span>
+            <span class="tag"><i aria-hidden="true"></i>K-뷰티 부트캠프 2026.12 수료 예정</span>
+            <span class="tag"><i aria-hidden="true"></i>新HSK 4급</span>
+            <span class="tag"><i aria-hidden="true"></i>인스타·유튜브 @redi.action</span>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-solid" href="#projects">대표 프로젝트 보기 <span class="ar" aria-hidden="true">→</span></a>
+            <button type="button" class="btn btn-line" data-bot-open>Q&amp;A 챗봇에게 묻기</button>
+          </div>
+        </div>
+
+        <aside class="hcard rv" aria-label="채널 요약">
+          <div class="hcard-top">
+            <div>
+              <p class="hcard-name">이승미</p>
+              <p class="hcard-role">BEAUTY CONTENT MARKETER</p>
+            </div>
+            <span class="hcard-badge">2026 지원용</span>
+          </div>
+          <div class="hcard-stats">
+            <div>
+              <p class="hcard-k">최근 30일<br>조회수</p>
+              <p class="hcard-v">6.4<em>천</em></p>
+            </div>
+            <div>
+              <p class="hcard-k">계속 시청<br>12.0% →</p>
+              <p class="hcard-v">32.5<small>%</small></p>
+            </div>
+            <div>
+              <p class="hcard-k">조회 중<br>비팔로워</p>
+              <p class="hcard-v">98.9<small>%</small></p>
+            </div>
+          </div>
+          <p class="hcard-foot"><span class="live" aria-hidden="true"></span>기획·촬영·편집·디자인·분석까지 100% 직접 합니다</p>
+        </aside>
       </div>
-      <p class="hero-note">
-        <span class="dot" aria-hidden="true"></span>
-        AI 앰배서더는 이 페이지에 정리된 내용만 답합니다. 모르는 것은 지어내지 않습니다.
-      </p>
-    </div>
-  </section>
 
-  <!-- 숫자 -->
-  <section class="section" id="numbers" aria-labelledby="numbers-h">
-    <div class="shell">
-      <p class="eyebrow"><span class="bar" aria-hidden="true"></span>한눈에 보는 숫자</p>
-      <h2 class="section-title" id="numbers-h">말로만 하지 않고, <em>숫자로</em> 남은 것</h2>
-      <p class="section-lede">
-        직접 운영한 채널에서 가설을 세우고, 영상을 바꾸고, 같은 지표로 다시 확인했습니다.
-        아래 숫자는 2026년 12월 2일(인스타그램) · 12월 4일(유튜브) 캡처 기준입니다.
-      </p>
-
-      <ul class="stats">
-        <li class="stat">
-          <p class="stat-num">32.5<small>%</small></p>
-          <p class="stat-label">유튜브 쇼츠 계속 시청 비율</p>
-          <p class="stat-desc">전 12.0%에서 2.7배. 같은 기간 유효 조회수는 22회에서 423회로 늘었습니다.</p>
-        </li>
-        <li class="stat">
-          <p class="stat-num">98.9<small>%</small></p>
-          <p class="stat-label">인스타그램 조회 중 비팔로워</p>
-          <p class="stat-desc">처음 만나는 시청자에게서 나온 조회 비율입니다. 유튜브 시청자의 98%도 신규 시청자였습니다.</p>
-        </li>
-        <li class="stat">
-          <p class="stat-num">1,194<small>회</small></p>
-          <p class="stat-label">인스타그램 조회수</p>
-          <p class="stat-desc">전 173회. 같은 영상의 첫 3초 건너뛰기는 78.5%에서 44.3%, 평균 조회 시간은 4초에서 8초가 됐습니다.</p>
-        </li>
-      </ul>
-
-      <div class="cmp">
-        <div class="cmp-head">
-          <h3>숫자로 본 변화</h3>
-          <span>비교 기준: 초기 ‘갓생’ 영상 → 개선 후 영상</span>
+      <div class="kpi">
+        <div>
+          <p class="kpi-k">유튜브 쇼츠 계속 시청 비율</p>
+          <p class="kpi-v"><span>32.5%</span><em>전 12.0%</em></p>
         </div>
-        <div class="cmp-row">
-          <span class="cmp-label">유튜브 쇼츠 계속 시청 비율</span>
-          <span class="cmp-val"><span class="before">12.0%</span><span class="arrow">→</span><span class="after">32.5%</span></span>
-          <span class="cmp-note">‘갓생 일상’ 제목에서 시청자 상황에서 출발한 제목으로 바꾼 뒤</span>
+        <div>
+          <p class="kpi-k">유튜브 쇼츠 유효 조회수 · 영상당</p>
+          <p class="kpi-v"><span>423회</span><em>전 22회</em></p>
         </div>
-        <div class="cmp-row">
-          <span class="cmp-label">유튜브 쇼츠 유효 조회수</span>
-          <span class="cmp-val"><span class="before">22회</span><span class="arrow">→</span><span class="after">423회</span></span>
-          <span class="cmp-note">영상당 기록, 계속 시청과 함께 상승</span>
+        <div>
+          <p class="kpi-k">인스타그램 조회수</p>
+          <p class="kpi-v"><span>1,194회</span><em>전 173회</em></p>
         </div>
-        <div class="cmp-row">
-          <span class="cmp-label">인스타그램 첫 3초 건너뛰기 비율</span>
-          <span class="cmp-val"><span class="before">78.5%</span><span class="arrow">→</span><span class="after">44.3%</span></span>
-          <span class="cmp-note">낮을수록 좋은 지표입니다. 자막 가독성과 첫 장면을 고친 결과</span>
+        <div>
+          <p class="kpi-k">인스타그램 첫 3초 건너뛰기</p>
+          <p class="kpi-v"><span>44.3%</span><em>전 78.5%</em></p>
         </div>
-        <div class="cmp-row">
-          <span class="cmp-label">인스타그램 평균 조회 시간</span>
-          <span class="cmp-val"><span class="before">4초</span><span class="arrow">→</span><span class="after">8초</span></span>
-          <span class="cmp-note">같은 1분 영상에서 시청자가 머문 시간</span>
-        </div>
-        <div class="cmp-row">
-          <span class="cmp-label">인스타그램 조회수</span>
-          <span class="cmp-val"><span class="before">173회</span><span class="arrow">→</span><span class="after">1,194회</span></span>
-          <span class="cmp-note">조회한 사람 1,108명 · 저장·공유 비율 ‘평소보다 높음’</span>
-        </div>
-        <p class="cmp-foot">
-          12.4 기준 게시물 12개 · 최근 30일 조회 6.4천 회. 인스타그램 시청자는 여성 만 25~34세가 가장 많고, 조회의 98%가 한국에서 발생했습니다.
-        </p>
+        <p class="kpi-note">기준: 2026.12.2(인스타그램) · 2026.12.4(유튜브) 캡처 · 비교 대상은 2026.11.26 ‘갓생 일상’ 영상</p>
       </div>
     </div>
   </section>
 
-  <!-- 경로 -->
-  <section class="section section-line" id="path" aria-labelledby="path-h">
-    <div class="shell">
-      <p class="eyebrow"><span class="bar" aria-hidden="true"></span>경로 · 이 사람은 어떤 사람인가</p>
-      <h2 class="section-title" id="path-h">한 사람의 <em>5단계</em>, 30초면 이해됩니다</h2>
-      <ol class="path">
-        <li class="step">
-          <span class="step-num">01</span>
-          <span class="step-when">2021.03 – 2026.02</span>
+  <div class="tick" aria-hidden="true">
+    <div class="tick-in">
+      <span>오늘은 이만 컷 <b>✦</b> 내일도 다시 레디, 액션! <b class="sep">●</b> 가설 → 제작 → 지표 → 다음 편 <b class="sep">●</b> 솔직함에서 출발해 데이터로 다듬기 <b class="sep">●</b> 계속 시청 12.0% → 32.5% <b class="sep">●</b></span>
+      <span>오늘은 이만 컷 <b>✦</b> 내일도 다시 레디, 액션! <b class="sep">●</b> 가설 → 제작 → 지표 → 다음 편 <b class="sep">●</b> 솔직함에서 출발해 데이터로 다듬기 <b class="sep">●</b> 계속 시청 12.0% → 32.5% <b class="sep">●</b></span>
+    </div>
+  </div>
+
+  <!-- ===== 스토리 ===== -->
+  <section class="sec" id="story" aria-labelledby="story-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">01</span><span class="sec-eyebrow">Story &amp; Timeline</span></div>
+      <h2 id="story-h" class="rv">왜 이승미인가요?</h2>
+      <p class="story-quote rv">전공도, 현장도, 채널도 — <em>직접 해 보고 숫자로 확인</em>한 것들입니다.</p>
+      <p class="story-txt rv">
+        대진대학교 중국학전공에서 <strong>중국 소비자 대상 마케팅</strong>을 수강하며 시장의 언어를 먼저 익혔습니다.
+        콘서트·행사 현장과 뷰티 브랜드 ‘아데시’ 팝업스토어에서 <strong>고객의 질문과 망설임을 직접</strong> 받았고,
+        서울시 AI 기반 K-뷰티 부트캠프에서 상품기획·브랜딩·데이터 분석·AI 콘텐츠를 실습했습니다.
+      </p>
+      <p class="story-txt rv">
+        그 이론은 채널에서 바로 시험했습니다. <strong>@redi.action</strong>을 1인으로 운영하며 영상별 지표를 표로 정리했고,
+        제목과 첫 장면, 자막을 바꿀 때마다 같은 지표로 다시 확인했습니다.
+        그 결과 유튜브 쇼츠 계속 시청 비율은 <strong>12.0%에서 32.5%</strong>가 됐고,
+        조회의 <strong>98.9%는 팔로워가 아닌</strong> 처음 만나는 시청자에게서 나왔습니다.
+      </p>
+
+      <ol class="tl">
+        <li class="rv">
+          <span class="tl-when">~ 2026.02</span>
+          <span class="tl-icon" aria-hidden="true">🎓</span>
           <h3>중국학 전공</h3>
-          <p>대진대학교 중국학전공에서 중국 소비자 대상 마케팅을 수강하고 新HSK 4급(2025.03)을 취득했습니다. 시장의 언어와 소비 맥락을 먼저 익힌 출발점입니다.</p>
+          <p>대진대학교 중국학전공 · 중국 소비자 대상 마케팅 수강 · 新HSK 4급(2025.03)</p>
         </li>
-        <li class="step">
-          <span class="step-num">02</span>
-          <span class="step-when">2022.07 – 2025.04 · 2026.11</span>
+        <li class="rv">
+          <span class="tl-when">2022.07 – 2026.11</span>
+          <span class="tl-icon" aria-hidden="true">🏬</span>
           <h3>팝업·행사 현장</h3>
-          <p>콘서트·행사 현장 운영을 다수 맡았고, 대학 축제 부스에서 2일간 신규 가입 60명 목표를 달성했습니다. 2026년 11월에는 뷰티 브랜드 ‘아데시’ 팝업스토어에서 고객을 직접 응대했습니다.</p>
+          <p>콘서트·행사 운영 다수 · 대학 축제 2일간 신규 가입 60명 · 아데시 팝업 2일</p>
         </li>
-        <li class="step">
-          <span class="step-num">03</span>
-          <span class="step-when">2026.09 – 2026.12</span>
-          <h3>뷰티 마케팅 부트캠프</h3>
-          <p>서울시 AI 기반 K-뷰티 실무인재 양성 과정(SeSAC 에듀코스)에서 상품기획·브랜딩·CRM·광고 기획·데이터 분석·AI 콘텐츠를 실습하고, 12월 수료를 앞두고 있습니다.</p>
+        <li class="rv">
+          <span class="tl-when">2026.09 – 2026.12</span>
+          <span class="tl-icon" aria-hidden="true">💄</span>
+          <h3>K-뷰티 부트캠프</h3>
+          <p>서울시 AI 기반 K-뷰티 실무인재 양성 과정 · 듀이트리 6인 팀 기업 과제 · 12월 수료 예정</p>
         </li>
-        <li class="step">
-          <span class="step-num">04</span>
-          <span class="step-when">2026.10 – 현재</span>
+        <li class="rv">
+          <span class="tl-when">2026.10 – 현재</span>
+          <span class="tl-icon" aria-hidden="true">📈</span>
           <h3>숏폼 데이터 실험</h3>
-          <p>@redi.action을 1인으로 운영하며 영상별 지표를 표로 정리했습니다. 틀린 가설을 데이터로 잡아내고, 다음 날 실행으로 옮기는 방식을 여기서 만들었습니다.</p>
+          <p>@redi.action 1인 운영 · 영상별 조회·계속 시청·건너뛰기 표 정리 · 틀린 가설 수정</p>
         </li>
-        <li class="step">
-          <span class="step-num">05</span>
-          <span class="step-when">지금</span>
-          <h3>콘텐츠 마케터</h3>
-          <p>브랜드의 언어를 소비자의 언어로 번역하고, AI로 현지화 크리에이티브를 빠르게 뽑아 검증하는 일을 합니다.</p>
-        </li>
-      </ol>
-      <p class="path-caption">전공에서 익힌 시장 이해, 현장에서 배운 고객 반응, 부트캠프에서 갖춘 실무, 직접 운영한 채널의 데이터 — 네 갈래가 한 사람의 이야기로 모였습니다.</p>
-    </div>
-  </section>
-
-  <!-- 작업물 -->
-  <section class="section section-line" id="works" aria-labelledby="works-h">
-    <div class="shell">
-      <p class="eyebrow"><span class="bar" aria-hidden="true"></span>대표 작업물 · 기획과 실험</p>
-      <h2 class="section-title" id="works-h">여섯 개의 기록이 <em>제 이력서</em>입니다</h2>
-      <p class="section-lede">채널 하나를 끝까지 운영한 기록, 한 영상을 다시 만든 기록, 브랜드 과제와 AI 제작까지 — 직접 만들고 숫자로 확인한 것만 담았습니다. 카드의 ‘자세히’를 열면 과정이 보입니다.</p>
-
-      <div class="works">
-        <article class="work wide">
-          <p class="work-kicker">Project 01 · 숏폼 콘텐츠 채널 운영</p>
-          <h3>레디(Redi) @redi.action — 뷰티 마케팅 부트캠프에 다니는 취준생의 하루</h3>
-          <p class="work-desc">
-            인스타그램 릴스와 유튜브 쇼츠를 기획·촬영·편집·디자인·분석까지 1인 100%로 운영합니다.
-            진로와 취업을 고민하는 20대, 뷰티 마케팅 지망생을 타깃으로 배운 이론을 직접 실행하고 데이터로 검증하는 채널입니다.
-          </p>
-          <p class="work-meta">
-            <span class="work-when">2026.10 – 현재</span>
-            <span>게시물 12개(12.4 기준)</span>
-            <span>최근 30일 조회 6.4천 회</span>
-          </p>
-          <details class="more">
-            <summary>무엇을 만들고 어떻게 고쳤나</summary>
-            <ul>
-              <li><b>세 가지 기획 원칙</b> — ① 제목은 시청자의 상황에서 출발 ② 이야기의 한가운데서 시작 ③ 0.5초 안에 읽히게. 흰 배경 위 흰 자막을 짙은 박스 속 밝은 글자로 바꾸고 핵심 단어만 강조했습니다.</li>
-              <li><b>영상 하나에서 연재로</b> — 썸네일 아래 ‘부캠 졸업 D-day’를 넣어 영상들을 하나의 이야기로 묶고, 같은 박스·위치·폰트의 썸네일 템플릿으로 프로필에 통일감을 만들었습니다.</li>
-              <li><b>시그니처 마무리</b> — “오늘은 이만 컷, 내일도 다시 레디, 액션!”으로 매 영상을 닫아 다음 영상을 기다리게 했습니다.</li>
-              <li><b>플랫폼별 운영</b> — 추천 피드 비중이 큰 유튜브에는 ‘취준생’처럼 주제가 분명한 제목을 따로 붙였습니다.</li>
-              <li><b>피그마 카드뉴스 11장</b> — 퍼스널 컬러 진단 후기 × GPT로 나만의 컬러리스트 만들기. 공감 → 문제 공감 → 진단 과정·결과 → 만드는 법 → 프롬프트 공개 → 저장·DM 유도 흐름으로 3:4(1080×1440) 규격을 직접 디자인했습니다.</li>
-              <li><b>뷰티 콘텐츠 아카이브</b> — 롬앤 제품으로 10년 추구미 톺아보기, 폰카로 화보 찍는 뷰티 소모임 후기까지 브랜드 분석·소비자·커뮤니티를 여러 방향에서 다뤘습니다.</li>
-              <li><b>결과</b> — 계속 시청 12.0%→32.5%, 유효 조회 22→423회, 인스타 조회 173→1,194회, 첫 3초 건너뛰기 78.5%→44.3%, 평균 조회 4→8초.</li>
-            </ul>
-          </details>
-          <a class="work-link" href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램에서 보기<span aria-hidden="true"> ↗</span></a>
-        </article>
-
-        <article class="work">
-          <p class="work-kicker">Project 02 · 콘텐츠 하나 깊게 보기</p>
-          <h3>‘인생노잼시기 극복하는 #부트캠프 일상’ — 처음으로 조회수 1천 회를 넘다</h3>
-          <p class="work-desc">
-            계속 시청 12%에 머물던 영상을 문제 제기 → 공감 → 응원의 구조로 다시 만들었습니다.
-            관찰하고, 실패하고, 메시지와 첫 장면을 바꾼 과정이 그대로 숫자로 남았습니다.
-          </p>
-          <p class="work-meta">
-            <span>계속 시청 12.0% → 24.0%</span>
-            <span>유효 조회 22 → 229회</span>
-            <span>조회수 167 → 903회</span>
-          </p>
-          <details class="more">
-            <summary>만든 과정 6단계</summary>
-            <ul>
-              <li><b>관찰</b> — ‘갓생 브이로그’ 제목의 영상은 유튜브 쇼츠 계속 시청 비율이 12%에 그쳤습니다.</li>
-              <li><b>첫 시도와 실패</b> — 썸네일 가독성을 높이고 장면을 늘렸지만 반응은 오히려 줄었습니다.</li>
-              <li><b>핵심 메시지</b> — 20대라면 누구나 겪는 ‘노잼시기’에서 출발해 ‘극복’으로 변화를 약속했습니다.</li>
-              <li><b>첫 장면</b> — 출근 인증을 하는 손 동작에 짙은 박스의 제목 자막을 고정해 읽을 시간을 줬습니다.</li>
-              <li><b>구조</b> — 문제 제기로 시작해 마지막 응원 자막으로 끝나는 수미상관을 만들었습니다.</li>
-              <li><b>리듬</b> — 느려진 장면 전환을 효과음으로 채워 템포를 살렸습니다.</li>
-              <li><b>배운 것</b> — 가독성은 기본 조건이고 확산은 공감에서 옵니다. 자막 박스만 바꾸고 ‘갓생’ 제목을 유지한 영상은 반응이 평소 수준에 머물렀습니다.</li>
-            </ul>
-          </details>
-        </article>
-
-        <article class="work">
-          <p class="work-kicker">Project 03 · 신규 스킨케어 라인 기획</p>
-          <h3>듀이트리 — “순한데, 강하다”</h3>
-          <p class="work-desc">
-            저자극과 고기능성이 서로를 증명하는 듀이트리의 다음 스킨케어 라인을 6인 팀으로 설계하고,
-            원료 리서치·콘셉트 제안·중간 발표를 맡았습니다. 신흥 탄력 성분 ‘보르피린(Volufiline)’을 먼저 제안했고,
-            과제 기간 중 관련 제품이 잇따라 출시됐습니다.
-          </p>
-          <p class="work-meta">
-            <span class="work-when">2026.10 – 2026.12</span>
-            <span>6인 팀 · 기업 연계</span>
-            <span>실무진 중간 발표</span>
-          </p>
-          <details class="more">
-            <summary>소비자 근거와 피드백</summary>
-            <ul>
-              <li><b>선택 기준</b> — 30대 소비자의 고민은 건조·주름·탄력, 선택 기준은 효과 70% · 피부 적합성 40.2% · 사용감 33.5%(오픈서베이·화해 리프트)였습니다.</li>
-              <li><b>라인 구성</b> — 히어로 ‘보르피린 앰플’은 산뜻한 처방으로 얼굴 탄력을 일상 관리, 서브 ‘보르피린 부스터 샷’은 눈가·팔자·목에 맞춘 집중 관리입니다.</li>
-              <li><b>신규 라인 3조건</b> — 객관적인 효능 검증 · 부담 없는 사용감 · 부위별 집중 관리.</li>
-              <li><b>받은 피드백</b> — “고기능성만으로는 차별화가 어렵다, 왜 이 브랜드여야 하는가” → 브랜드 고유의 ‘순함’을 더한 ‘순한 고기능성’으로 콘셉트를 재정의했습니다.</li>
-              <li><b>보완</b> — 다른 탄력 원료와 비교 검토, 민감 피부·얇은 부위 사용 근거 보강, 효능 근거·사용 경험·비주얼을 하나의 콘셉트로 연결.</li>
-              <li><b>남은 일정</b> — 12/11 상세 페이지 제작 → 12/17 데모데이 최종 발표.</li>
-            </ul>
-          </details>
-        </article>
-
-        <article class="work wide">
-          <p class="work-kicker">Project 04 · AI 콘텐츠 제작</p>
-          <h3>AI 버추얼 모델 UGC와 가상 브랜드 ‘Bluron’ 광고 영상</h3>
-          <p class="work-desc">
-            국내 뷰티 브랜드의 멕시코 B2B 입점을 가정한 실습에서, 힉스필드로 현지 타깃에 맞는 버추얼 모델과 캐릭터 시트를 만들고
-            실제 크리에이터가 제품을 들어 보이는 UGC형 소개 숏폼을 구성했습니다.
-            가상 브랜드 ‘Bluron’은 마카롱처럼 생긴 블러리 틴트팟(립앤치크)으로, 제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷까지 직접 기획했습니다.
-          </p>
-          <p class="work-meta">
-            <span class="work-when">2026.11</span>
-            <span>힉스필드 제작</span>
-            <span>모델 섭외·촬영 없이 현지화</span>
-          </p>
-          <details class="more">
-            <summary>일관성 기준과 AI 티 점검</summary>
-            <ul>
-              <li><b>캐릭터 시트</b> — 얼굴 클로즈업과 전신 앞·뒤를 같은 스타일로 맞춰 영상마다 모델이 달라지지 않게 기준을 세웠습니다.</li>
-              <li><b>배운 점</b> — 해외 시장에서는 메시지뿐 아니라 ‘누가 말하느냐’까지 현지화해야 하고, AI 광고에서는 모델의 일관성이 곧 신뢰를 만듭니다.</li>
-              <li><b>Bluron</b> — 마카롱 케이스, 크림 텍스처, 5가지 컬러 라인업으로 립앤치크를 ‘맛있어 보이게’ 표현하고, 모든 컷에서 ‘Bluron’ 각인이 같은 모양으로 유지되도록 생성했습니다.</li>
-              <li><b>AI 티 점검</b> — 섬유처럼 보이는 크림 텍스처는 실제 제형 레퍼런스를 넣어 재생성, 모든 컷의 반짝이는 첫 컷에만, 라인업 배경은 제품과 같은 핑크에서 단색으로 바꿔 제품을 강조하기로 했습니다.</li>
-            </ul>
-          </details>
-          <a class="work-link" href="https://youtube.com/shorts/q8-iStUGqha?feature=share" target="_blank" rel="noopener">Bluron 광고 영상 보기<span aria-hidden="true"> ↗</span></a>
-        </article>
-
-        <article class="work">
-          <p class="work-kicker">Project 05 · 비건 브랜딩</p>
-          <h3>비건 코스메틱 브랜드 ‘메이링’ 기획</h3>
-          <p class="work-desc">
-            국내 농가와 협업한 식물성 원료와 재활용 가능한 패키징을 차별점으로 잡고,
-            브랜드 콘셉트·제품 라인업·소비자 설득용 슬로건을 일관되게 설계했습니다.
-          </p>
-          <p class="work-meta">
-            <span class="work-when">2026.11</span>
-            <span>부트캠프 미니 브랜드 과제</span>
-          </p>
-        </article>
-
-        <article class="work">
-          <p class="work-kicker">Project 06 · 현장</p>
-          <h3>‘아데시’ 뷰티 브랜드 팝업스토어 운영</h3>
-          <p class="work-desc">
-            이틀간 고객 응대, 제품 상세 안내, 구매 유도, 이벤트 안내, 재고 파악을 맡았습니다.
-            온라인 지표로는 보이지 않는 고객의 질문과 망설임을 현장에서 직접 확인했습니다.
-          </p>
-          <p class="work-meta">
-            <span class="work-when">2026.11 · 2일</span>
-            <span>고객 응대 · 구매 유도</span>
-          </p>
-        </article>
-      </div>
-
-      <p class="works-note">
-        채널은 <a href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램 @redi.action<span aria-hidden="true"> ↗</span></a> ·
-        <a href="https://www.youtube.com/@redi.action" target="_blank" rel="noopener">유튜브 @redi.action<span aria-hidden="true"> ↗</span></a>에서 볼 수 있습니다.
-      </p>
-    </div>
-  </section>
-
-  <!-- 프레임 제안 -->
-  <section class="section section-line" id="frame" aria-labelledby="frame-h">
-    <div class="shell">
-      <p class="eyebrow"><span class="bar" aria-hidden="true"></span>Proposal · 브랜드 숏폼·시딩 기획 프레임</p>
-      <h2 class="section-title" id="frame-h">채널에서 검증한 방식을 <em>시딩</em>에 적용하는 다섯 단계</h2>
-      <p class="section-lede">
-        제 채널에서 효과를 확인한 방식을 인플루언서 시딩에 옮긴 틀입니다.
-        기획이 감이 아니라 순서로 굴러가도록, 다섯 단계를 돌리고 마지막에 지표로 다시 첫 단계로 돌아옵니다.
-      </p>
-
-      <ol class="frame">
-        <li class="frame-step">
-          <span class="n">01</span>
-          <h3>소비자 상황 찾기</h3>
-          <p>리뷰와 댓글에서 반복되는 고민의 언어를 모읍니다.</p>
-        </li>
-        <li class="frame-step">
-          <span class="n">02</span>
-          <h3>공감형 제목</h3>
-          <p>제품이 아니라 그 상황에서 출발합니다.</p>
-        </li>
-        <li class="frame-step">
-          <span class="n">03</span>
-          <h3>첫 3초</h3>
-          <p>이야기의 한가운데, 가장 강한 장면으로 엽니다.</p>
-        </li>
-        <li class="frame-step">
-          <span class="n">04</span>
-          <h3>연재와 시그니처</h3>
-          <p>시리즈 형식과 고정 마무리로 다음 영상을 기다리게 합니다.</p>
-        </li>
-        <li class="frame-step">
-          <span class="n">05</span>
-          <h3>지표로 다시 01로</h3>
-          <p>건너뛰기·시청 유지율·공유율을 보고 다음 기획을 고칩니다.</p>
+        <li class="next rv">
+          <span class="tl-when">NEXT</span>
+          <span class="tl-icon" aria-hidden="true">✦</span>
+          <h3>뷰티 콘텐츠·인플루언서 마케터</h3>
+          <p>시딩 성과를 숫자로 읽고, 다음 캠페인의 크리에이터 소싱과 가이드로 돌려놓는 일</p>
         </li>
       </ol>
-
-      <div class="example">
-        <h3>예시 · 톤28 블루 펩타이드 고체 세럼 × 뷰티 유튜버 유트루</h3>
-        <p class="ex-sub">같은 프레임을 실제 브랜드·크리에이터 조합에 적용해 본 시딩 기획안입니다.</p>
-        <dl class="ex-list">
-          <div class="ex-row">
-            <dt>왜 유트루</dt>
-            <dd>시술과 홈케어 기기로 탄력을 관리하는 브이로그를 운영합니다. 탄력에 관심 높은 시청자에게 새 제품이 ‘원래 루틴’처럼 보일 수 있습니다.</dd>
-          </div>
-          <div class="ex-row">
-            <dt>형식</dt>
-            <dd>브이로그 채널의 흐름 속에 뷰티 광고를 구성합니다. 크리에이터의 기존 광고 방식을 그대로 존중합니다.</dd>
-          </div>
-          <div class="ex-row">
-            <dt>첫 장면</dt>
-            <dd>아침 루틴 인증 장면과 고체 제형 클로즈업으로 열고, “세럼인데 왜 고체야?”라는 질문을 던집니다.</dd>
-          </div>
-          <div class="ex-row">
-            <dt>성분 메시지</dt>
-            <dd>블루 펩타이드 10,000ppm 고함량 + “1973년에 발견된 성분, 이제야 씁니다” — 반세기 연구된 카퍼트라이펩타이드-1.</dd>
-          </div>
-          <div class="ex-row">
-            <dt>가이드 필수</dt>
-            <dd>제품명·제형 컷·유료 광고 표기. 수치를 인용할 때는 시험 조건 자막. 시술 대체 표현은 지양합니다.</dd>
-          </div>
-          <div class="ex-row">
-            <dt>모니터링</dt>
-            <dd>7일 차 조회수·참여율, 할인 코드 사용 수, 댓글 속 ‘고체’·‘제형’ 언급을 보고 다음 시딩 가이드에 반영합니다.</dd>
-          </div>
-        </dl>
-        <p class="ex-foot">과제·발표용으로 만든 제안 예시이며, 실제로 진행된 캠페인이 아닙니다.</p>
-      </div>
     </div>
   </section>
 
-  <!-- 강점 -->
-  <section class="section section-line" id="strengths" aria-labelledby="strengths-h">
-    <div class="shell">
-      <p class="eyebrow"><span class="bar" aria-hidden="true"></span>이런 일에 강점이 있습니다</p>
-      <h2 class="section-title" id="strengths-h">트렌드를 먼저 보고, <em>소비자의 말</em>로 기획하고, 숫자로 확인합니다</h2>
+  <!-- ===== 역량 ===== -->
+  <section class="sec sec-line" id="caps" aria-labelledby="caps-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">02</span><span class="sec-eyebrow">Core Strengths</span></div>
+      <h2 id="caps-h" class="rv">핵심 역량 4가지</h2>
+      <p class="sec-lede rv">말로만 하지 않고, 숫자와 결과물로 남긴 네 가지입니다.</p>
 
-      <div class="strengths">
-        <div class="pillar">
-          <p class="pillar-key">01 · 트렌드 포착</p>
-          <h3>유행의 시작을 먼저 알아봅니다</h3>
-          <p>듀이트리 기업 과제에서 신흥 탄력 성분 보르피린을 먼저 제안했고, 과제 기간 중 관련 제품이 잇따라 출시됐습니다. 같은 것이 서로 다른 곳에서 반복해 보이면 트렌드라고 읽는 기준으로 움직입니다.</p>
-        </div>
-        <div class="pillar">
-          <p class="pillar-key">02 · 공감형 콘텐츠 기획</p>
-          <h3>소비자의 언어로 말합니다</h3>
-          <p>리뷰를 쓰고 읽으며 소비자의 언어를 익혔습니다. 시청자의 상황에서 출발한 숏폼으로 조회의 98.9%를 처음 만나는 시청자에게서 얻었습니다.</p>
-        </div>
-        <div class="pillar">
-          <p class="pillar-key">03 · 데이터 검증</p>
-          <h3>직관은 출발점, 판단은 숫자로</h3>
-          <p>유튜브 쇼츠 계속 시청 비율을 12.0%에서 32.5%로 높이며, 가설을 세우고 숫자로 확인하는 습관을 들였습니다. 틀린 가설은 데이터로 잡아냅니다.</p>
-        </div>
-        <div class="pillar">
-          <p class="pillar-key">04 · AI 제작</p>
-          <h3>현지화 속도와 일관성</h3>
-          <p>힉스필드로 버추얼 모델과 캐릭터 시트를 만들고, 컷마다 브랜드 각인이 유지되는 광고 영상을 제작했습니다. AI 광고에서는 모델의 일관성이 신뢰를 만든다고 봅니다.</p>
-        </div>
+      <div class="caps">
+        <article class="cap rv">
+          <span class="cap-no">01</span>
+          <h3>데이터로 먼저 검증하는 숏폼 기획</h3>
+          <p class="cap-stat"><b>2.7배</b><span>유튜브 쇼츠 계속 시청<br>12.0% → 32.5%</span></p>
+          <ul>
+            <li>계속 시청 12.0%→32.5%, <b>유효 조회 영상당 22→423회</b> (2026.12.4 캡처)</li>
+            <li>인스타 첫 3초 건너뛰기 78.5%→44.3%, 평균 조회 4→8초, 조회 <b>173→1,194회</b> (12.2 캡처)</li>
+            <li>조회의 <b>98.9%가 비팔로워</b>, 유튜브 시청자 98%가 신규 — 처음 만나는 시청자에게서 나온 반응</li>
+          </ul>
+        </article>
+
+        <article class="cap rv">
+          <span class="cap-no">02</span>
+          <h3>소비자·현장을 직접 관찰하는 힘</h3>
+          <p class="cap-stat"><b>11장</b><span>피그마 카드뉴스<br>기획·촬영·디자인 1인</span></p>
+          <ul>
+            <li>아데시 팝업스토어 2일 — 고객 응대·제품 상세 안내·구매 유도·이벤트·재고 파악</li>
+            <li>퍼스널 컬러 진단 후기 × GPT 컬러리스트를 <b>3:4(1080×1440) 카드뉴스 11장</b>으로 제작</li>
+            <li>롬앤 제품으로 10년 추구미 분석, 뷰티 소모임 화보 촬영 — 브랜드·소비자·커뮤니티를 여러 방향에서</li>
+          </ul>
+        </article>
+
+        <article class="cap rv">
+          <span class="cap-no">03</span>
+          <h3>AI로 기획부터 숏폼까지 1인 완결</h3>
+          <p class="cap-stat"><b>1인</b><span>버추얼 모델 · 광고 영상<br>기획부터 편집까지</span></p>
+          <ul>
+            <li>힉스필드로 멕시코 B2B 입점을 가정한 <b>버추얼 모델과 캐릭터 시트</b> 제작, UGC형 소개 숏폼 구성</li>
+            <li>얼굴 클로즈업과 전신 앞·뒤를 같은 스타일로 맞춰 <b>영상마다 모델이 달라지지 않게</b> 기준을 세움</li>
+            <li>가상 브랜드 ‘Bluron’ — 제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷, 모든 컷에 같은 각인 유지</li>
+          </ul>
+        </article>
+
+        <article class="cap rv">
+          <span class="cap-no">04</span>
+          <h3>브랜드 기획·시딩 실행력</h3>
+          <p class="cap-stat"><b>5단계</b><span>채널에서 검증한 방식을<br>시딩에 옮긴 프레임</span></p>
+          <ul>
+            <li>듀이트리 신규 스킨케어 라인 6인 팀 — 신흥 탄력 성분 <b>‘보르피린(Volufiline)’을 먼저 제안</b>, 과제 기간 중 관련 제품이 잇따라 출시</li>
+            <li>30대 소비자 기준 <b>효과 70% · 피부 적합성 40.2% · 사용감 33.5%</b>(오픈서베이·화해 리프트)로 라인 구성</li>
+            <li>비건 브랜드 ‘메이링’ 기획, 톤28 블루 펩타이드 시딩 프레임 5단계 제안</li>
+          </ul>
+        </article>
       </div>
 
       <div class="cred">
-        <div class="cred-card">
-          <h3>교육</h3>
+        <div class="cred-c rv">
+          <h3>EDUCATION</h3>
           <ul>
-            <li>대진대학교 중국학전공 <span>(2021.03–2026.02 · 학점 3.68/4.5)</span></li>
-            <li>뷰티 마케팅 부트캠프 <span>서울시 AI 기반 K-뷰티 실무인재 양성 과정 · 2026.12 수료 예정</span></li>
+            <li>대진대학교 중국학전공 <span>(2021.03–2026.02 · 3.68/4.5)</span></li>
+            <li>서울시 AI 기반 K-뷰티 실무인재 양성 과정 <span>(2026.09–12 수료 예정)</span></li>
             <li>新HSK 4급 <span>(2025.03)</span></li>
           </ul>
         </div>
-        <div class="cred-card">
-          <h3>현장 경험</h3>
+        <div class="cred-c rv">
+          <h3>FIELD</h3>
           <ul>
-            <li>뷰티 브랜드 팝업 운영 <span>아데시 · 2일</span></li>
-            <li>콘서트·행사 현장 운영 다수 <span>(주)수호대 외 3곳</span></li>
-            <li>대학 축제 신규 가입 유치 <span>2일간 60명 목표 달성</span></li>
+            <li>뷰티 브랜드 ‘아데시’ 팝업스토어 <span>(2026.11 · 2일)</span></li>
+            <li>콘서트·행사 현장 운영 다수 <span>((주)수호대 외 3곳)</span></li>
+            <li>대학 축제 신규 가입 유치 <span>(2일간 60명)</span></li>
           </ul>
         </div>
-        <div class="cred-card">
-          <h3>도구</h3>
+        <div class="cred-c rv">
+          <h3>TOOLS</h3>
           <ul>
             <li>피그마 · 프리미어 프로 · 캡컷 · 블로</li>
             <li>힉스필드 · 클로드 · ChatGPT · Gemini</li>
@@ -963,411 +699,742 @@ em{font-style:normal;color:var(--rose)}
     </div>
   </section>
 
-  <!-- 함께 일하기 -->
-  <section class="section cta-section" id="contact" aria-labelledby="cta-h">
-    <div class="shell">
-      <div class="cta-band">
-        <div class="cta-text">
-          <h2 class="cta-title" id="cta-h">브랜드의 다음 숏폼을 함께 기획하고 싶습니다.</h2>
-          <p class="cta-sub">숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 자리에서 함께 일하고 싶습니다. 채용과 협업 제안은 아래로 보내 주세요.</p>
+  <!-- ===== 이런 사람 ===== -->
+  <section class="sec sec-line" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">03</span><span class="sec-eyebrow">About Me</span></div>
+      <h2 id="about-h" class="rv">이런 사람이에요</h2>
+      <p class="sec-lede rv">강점만 적지 않았습니다. 잘한 것도, 틀린 판단도 그대로 남겼습니다.</p>
+
+      <div class="about-grid">
+        <article class="ab rv">
+          <span class="ab-ic" aria-hidden="true">🗒️</span>
+          <h3>솔직함이 기본값</h3>
+          <p>잘된 것만 자랑하지 않습니다. 계속 시청 7.8%로 채널 최저를 기록한 영상도, 원인을 잘못 짚었던 판단도 포트폴리오에 그대로 적었습니다.</p>
+        </article>
+        <article class="ab rv">
+          <span class="ab-ic" aria-hidden="true">🛠️</span>
+          <h3>일단 직접 해 봅니다</h3>
+          <p>전공과 다른 뷰티로 진로를 바꿨고, 채널은 기획·촬영·편집·디자인·분석을 100% 혼자 합니다. 카드뉴스 11장도 AI 광고 영상도 직접 만들었습니다.</p>
+        </article>
+        <article class="ab rv">
+          <span class="ab-ic" aria-hidden="true">📊</span>
+          <h3>기록하고 숫자로 확인</h3>
+          <p>영상별 조회·계속 시청·건너뛰기·저장·공유를 표로 정리하고 캡처 기준일을 남깁니다. 기억이 아니라 기록으로 다음 편을 정합니다.</p>
+        </article>
+        <article class="ab warn rv">
+          <span class="ab-ic" aria-hidden="true">🔁</span>
+          <h3>단점 · 보완</h3>
+          <p>판단이 빨리 굳는 편입니다. 한 영상이 인스타에서 부진했을 때 원인을 팔로워 이탈로 단정했는데, 데이터를 나눠 보니 조회의 83.4%가 이미 비팔로워였습니다. 지금은 데이터를 나눠 보기 전에는 결론을 쓰지 않습니다.</p>
+        </article>
+      </div>
+
+      <div class="promise rv">
+        <h3>입사 후 3가지 약속</h3>
+        <div class="pr-grid">
+          <div>
+            <p class="pr-no">01</p>
+            <h4>시딩 성과를 한 표로</h4>
+            <p>조회수만 보지 않고 반응·저장·공유까지 한눈에 정리해, 다음 캠페인에 바로 반영하겠습니다.</p>
+          </div>
+          <div>
+            <p class="pr-no">02</p>
+            <h4>반응 좋은 첫 장면을 다음 가이드로</h4>
+            <p>반응이 좋았던 콘텐츠의 첫 장면과 메시지를 비교해 크리에이터 소싱과 가이드에 적용하겠습니다.</p>
+          </div>
+          <div>
+            <p class="pr-no">03</p>
+            <h4>트렌드를 미리 읽고 실행</h4>
+            <p>여러 채널에서 반복해 보이는 신호를 먼저 제안하겠습니다. 과제에서 보르피린을 먼저 제안했을 때처럼요.</p>
+          </div>
         </div>
-        <div class="cta-btns">
-          <a class="btn btn-cyan btn-lg" href="mailto:imgnueseel@gmail.com">
-            이메일 보내기
-            <span class="btn-hint" aria-hidden="true">imgnueseel@gmail.com</span>
-          </a>
-          <a class="btn btn-ghost btn-lg" href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">@redi.action 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 프로젝트 ===== -->
+  <section class="sec sec-line" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="sec-head-row">
+        <div>
+          <div class="sec-head rv"><span class="sec-no">04</span><span class="sec-eyebrow">Key Projects</span></div>
+          <h2 id="projects-h" class="rv">핵심 프로젝트</h2>
+          <p class="sec-lede rv">직접 만들고 숫자로 확인한 것만 담았습니다. 카드를 누르면 과정과 결과가 펼쳐집니다.</p>
         </div>
+      </div>
+
+      <div class="pgrid">
+        <article class="pcard rv">
+          <button type="button" class="pcard-hit" data-proj="p1" aria-haspopup="dialog">
+            <span class="pcard-vis vis-rose"><b>12.0% → 32.5%</b><small>계속 시청 비율</small></span>
+            <span class="pcard-body">
+              <span class="pcard-meta">01 · 1인 프로젝트</span>
+              <span class="pcard-title">레디(Redi) @redi.action — 숏폼 콘텐츠 채널 운영</span>
+              <span class="pcard-desc">부트캠프에 다니는 취준생의 하루를 인스타 릴스·유튜브 쇼츠로 만들고, 영상별 지표를 표로 정리해 다음 편을 고쳤습니다.</span>
+              <span class="pcard-foot">
+                <span class="pcard-tags"><i>인스타·유튜브</i><i>게시물 12개</i><i>최근 30일 6.4천</i></span>
+                <span class="pcard-more">자세히 <span class="ar" aria-hidden="true">→</span></span>
+              </span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pcard rv">
+          <button type="button" class="pcard-hit" data-proj="p2" aria-haspopup="dialog">
+            <span class="pcard-vis vis-mint"><b>167 → 903회</b><small>채널 첫 조회수 급등</small></span>
+            <span class="pcard-body">
+              <span class="pcard-meta">02 · 콘텐츠 하나 깊게</span>
+              <span class="pcard-title">‘인생노잼시기 극복하는 #부트캠프 일상’</span>
+              <span class="pcard-desc">계속 시청 12%에 머물던 영상을 문제 제기 → 공감 → 응원 구조로 다시 만들었습니다. 관찰하고, 실패하고, 첫 장면을 바꾼 과정이 숫자로 남았습니다.</span>
+              <span class="pcard-foot">
+                <span class="pcard-tags"><i>계속 시청 24.0%</i><i>유효 조회 229회</i></span>
+                <span class="pcard-more">자세히 <span class="ar" aria-hidden="true">→</span></span>
+              </span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pcard rv">
+          <button type="button" class="pcard-hit" data-proj="p3" aria-haspopup="dialog">
+            <span class="pcard-vis vis-sand"><b>Volufiline</b><small>보르피린을 먼저 제안</small></span>
+            <span class="pcard-body">
+              <span class="pcard-meta">03 · 기업연계 6인 팀</span>
+              <span class="pcard-title">듀이트리 신규 스킨케어 라인 — “순한데, 강하다”</span>
+              <span class="pcard-desc">저자극과 고기능성이 서로를 증명하는 다음 라인을 설계했습니다. 원료 리서치·콘셉트 제안·중간 발표를 맡고, 실무진 피드백으로 콘셉트를 다시 세웠습니다.</span>
+              <span class="pcard-foot">
+                <span class="pcard-tags"><i>6인 팀</i><i>실무진 중간 발표</i><i>12.17 데모데이</i></span>
+                <span class="pcard-more">자세히 <span class="ar" aria-hidden="true">→</span></span>
+              </span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pcard rv">
+          <button type="button" class="pcard-hit" data-proj="p4" aria-haspopup="dialog">
+            <span class="pcard-vis vis-ink"><b>Bluron</b><small>AI 버추얼 모델 · 광고 영상</small></span>
+            <span class="pcard-body">
+              <span class="pcard-meta">04 · AI 콘텐츠 제작</span>
+              <span class="pcard-title">AI 버추얼 모델 UGC와 가상 브랜드 ‘Bluron’</span>
+              <span class="pcard-desc">멕시코 B2B 입점을 가정한 실습에서 힉스필드로 현지 타깃 모델과 캐릭터 시트를 만들고, 모델 섭외·촬영 없이 UGC형 광고 숏폼을 완성했습니다.</span>
+              <span class="pcard-foot">
+                <span class="pcard-tags"><i>힉스필드</i><i>영상 링크</i></span>
+                <span class="pcard-more">자세히 <span class="ar" aria-hidden="true">→</span></span>
+              </span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pcard rv" data-extra hidden>
+          <button type="button" class="pcard-hit" data-proj="p5" aria-haspopup="dialog">
+            <span class="pcard-vis vis-mint"><b>메이링</b><small>비건 코스메틱 브랜딩</small></span>
+            <span class="pcard-body">
+              <span class="pcard-meta">05 · 브랜드 기획</span>
+              <span class="pcard-title">비건 코스메틱 브랜드 ‘메이링’</span>
+              <span class="pcard-desc">국내 농가와 협업한 식물성 원료와 재활용 가능한 패키징을 차별점으로 잡고, 브랜드 콘셉트·제품 라인업·소비자 설득용 슬로건을 일관되게 설계했습니다.</span>
+              <span class="pcard-foot">
+                <span class="pcard-tags"><i>2026.11</i><i>미니 브랜드 과제</i></span>
+                <span class="pcard-more">자세히 <span class="ar" aria-hidden="true">→</span></span>
+              </span>
+            </span>
+          </button>
+        </article>
+
+        <article class="pcard rv" data-extra hidden>
+          <button type="button" class="pcard-hit" data-proj="p6" aria-haspopup="dialog">
+            <span class="pcard-vis vis-sand"><b>60명</b><small>2일간 현장 응대</small></span>
+            <span class="pcard-body">
+              <span class="pcard-meta">06 · 현장</span>
+              <span class="pcard-title">‘아데시’ 뷰티 브랜드 팝업스토어 운영</span>
+              <span class="pcard-desc">이틀간 고객 응대, 제품 상세 안내, 구매 유도, 이벤트 안내, 재고 파악을 맡았습니다. 온라인 지표로는 보이지 않는 망설임을 현장에서 확인했습니다.</span>
+              <span class="pcard-foot">
+                <span class="pcard-tags"><i>2026.11 · 2일</i><i>고객 응대</i></span>
+                <span class="pcard-more">자세히 <span class="ar" aria-hidden="true">→</span></span>
+              </span>
+            </span>
+          </button>
+        </article>
+      </div>
+
+      <div class="pmore">
+        <button type="button" class="pmore-btn" id="pmore" aria-expanded="false">나머지 2개 프로젝트 더 보기 <span aria-hidden="true">↓</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 시딩 프레임 ===== -->
+  <section class="sec sec-line" id="proposal" aria-labelledby="proposal-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">05</span><span class="sec-eyebrow">Proposal</span></div>
+      <h2 id="proposal-h" class="rv">브랜드 숏폼·시딩 기획 프레임</h2>
+      <p class="sec-lede rv">채널에서 검증한 방식을 인플루언서 시딩에 옮긴 다섯 단계입니다. 기획이 감이 아니라 순서로 굴러가도록, 마지막에 지표로 다시 첫 단계로 돌아옵니다.</p>
+
+      <ol class="frame">
+        <li class="rv"><span class="fn">01</span><h3>소비자 상황 찾기</h3><p>리뷰와 댓글에서 반복되는 고민의 언어를 모읍니다.</p></li>
+        <li class="rv"><span class="fn">02</span><h3>공감형 제목</h3><p>제품이 아니라 그 상황에서 출발합니다.</p></li>
+        <li class="rv"><span class="fn">03</span><h3>첫 3초</h3><p>이야기의 한가운데, 가장 강한 장면으로 엽니다.</p></li>
+        <li class="rv"><span class="fn">04</span><h3>연재와 시그니처</h3><p>시리즈 형식과 고정 마무리로 다음 영상을 기다리게 합니다.</p></li>
+        <li class="rv"><span class="fn">05</span><h3>지표로 다시 01로</h3><p>건너뛰기·시청 유지율·공유율을 보고 다음 기획을 고칩니다.</p></li>
+      </ol>
+
+      <div class="example rv">
+        <h3>예시 · 톤28 블루 펩타이드 고체 세럼 × 뷰티 유튜버 유트루</h3>
+        <p class="ex-sub">같은 프레임을 실제 브랜드·크리에이터 조합에 적용해 본 시딩 기획안입니다.</p>
+        <dl class="ex-rows">
+          <div class="ex-row"><dt>왜 유트루</dt><dd>시술과 홈케어 기기로 탄력을 관리하는 브이로그를 운영합니다. 탄력에 관심 높은 시청자에게 새 제품이 ‘원래 루틴’처럼 보일 수 있습니다.</dd></div>
+          <div class="ex-row"><dt>형식</dt><dd>브이로그 채널의 흐름 속에 제품 컷과 광고를 구성합니다. 크리에이터의 기존 광고 방식을 그대로 존중합니다.</dd></div>
+          <div class="ex-row"><dt>첫 장면</dt><dd>그린 오일 층과 블루 하이드로 층이 나뉜 2층 제형 클로즈업 + “세럼인데 왜 고체야?”라는 질문.</dd></div>
+          <div class="ex-row"><dt>성분 메시지</dt><dd>블루 펩타이드 10,000ppm 고함량 + “1973년에 발견된 성분, 이제야 씁니다” — 반세기 연구된 카퍼트라이펩타이드-1.</dd></div>
+          <div class="ex-row"><dt>가이드 필수</dt><dd>제품명·제형 컷·유료 광고 표기. 수치를 인용할 때는 시험 조건 자막. 시술 대체 표현은 지양합니다.</dd></div>
+          <div class="ex-row"><dt>모니터링</dt><dd>7일 차 조회수·참여율, 할인 코드 사용 수, 댓글 속 ‘고체’·‘제형’ 언급을 다음 시딩 가이드에 반영합니다.</dd></div>
+        </dl>
+        <p class="ex-foot">과제·발표용으로 만든 제안 예시이며, 실제로 진행된 캠페인이 아닙니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 서류 ===== -->
+  <section class="sec sec-line" id="docs" aria-labelledby="docs-h">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="sec-no">06</span><span class="sec-eyebrow">Documents</span></div>
+      <h2 id="docs-h" class="rv">서류 한눈에 보기</h2>
+      <p class="sec-lede rv">공개 페이지라 원본 파일은 올리지 않았습니다. 채용·협업 검토용 원본은 지원하실 때 이메일로 바로 보내드립니다.</p>
+
+      <div class="docs">
+        <article class="doc rv">
+          <p class="doc-k">RESUME</p>
+          <h3>이력서 · 2쪽</h3>
+          <p>학력·경력·현장 경험과 채널 지표를 한 장에 정리했습니다.</p>
+          <span class="doc-state"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8"/></svg>지원 시 별도 전달</span>
+        </article>
+        <article class="doc rv">
+          <p class="doc-k">COVER LETTER</p>
+          <h3>자기소개서 · 2쪽</h3>
+          <p>지원 동기, 성과를 낸 경험, 실패에서 배운 경험을 담았습니다.</p>
+          <span class="doc-state"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8"/></svg>지원 시 별도 전달</span>
+        </article>
+        <article class="doc rv">
+          <p class="doc-k">PORTFOLIO</p>
+          <h3>포트폴리오 · 22쪽</h3>
+          <p>채널 운영, 듀이트리 기업 과제, AI 콘텐츠, 시딩 프레임까지 담았습니다.</p>
+          <span class="doc-state"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8"/></svg>지원 시 별도 전달</span>
+        </article>
+      </div>
+
+      <div class="docs-note rv">
+        <p><b>서류 원본 파일은 지원 시 별도로 전달드려요.</b><br>채용 담당자·협업 제안은 이메일로 연락 주시면 이력서·자기소개서·포트폴리오 PDF를 바로 보내드립니다.</p>
+        <a class="btn btn-rose btn-sm" href="mailto:imgnueseel@gmail.com?subject=%EC%9D%B4%EC%8A%B9%EB%AF%B8%20%EC%84%9C%EB%A5%98%20%EC%9A%94%EC%B2%AD">이메일로 서류 요청 <span class="ar" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta" id="contact" aria-labelledby="cta-h">
+    <div class="wrap cta-in">
+      <div>
+        <h2 id="cta-h">브랜드의 다음 숏폼을 함께 기획하고 싶습니다.</h2>
+        <p>숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 자리에서 함께 일하고 싶습니다. 채용과 협업 제안은 아래로 보내 주세요.</p>
+      </div>
+      <div class="cta-btns">
+        <a class="btn btn-rose" href="mailto:imgnueseel@gmail.com">이메일 보내기 <span class="ar" aria-hidden="true">→</span></a>
+        <a class="btn btn-line" href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">@redi.action 보기</a>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="footer">
-  <div class="shell footer-in">
-    <div class="footer-left">
-      <p class="footer-signature">“오늘은 이만 컷, 내일도 다시 레디, 액션!”</p>
-      <p class="footer-brand">이승미 · 콘텐츠 마케터</p>
-      <p class="footer-note">© 2026 이승미. 이 페이지의 내용은 확인된 사실만 담았습니다.</p>
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div>
+      <p class="ftr-sig">“오늘은 이만 컷, 내일도 다시 레디, 액션!”</p>
+      <p class="ftr-name">이승미 · 뷰티 콘텐츠 마케터</p>
+      <p class="ftr-note">© 2026 이승미. 이 페이지의 숫자와 경험은 직접 만든 결과와 캡처로 확인한 내용만 담았습니다.</p>
     </div>
-    <div class="footer-right">
-      <a href="mailto:imgnueseel@gmail.com">imgnueseel@gmail.com</a>
-      <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램</a>
-      <span class="footer-sep" aria-hidden="true">·</span>
-      <a href="https://www.youtube.com/@redi.action" target="_blank" rel="noopener">유튜브</a>
+    <div style="display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+      <div class="ftr-links">
+        <a href="mailto:imgnueseel@gmail.com">imgnueseel@gmail.com</a>
+        <a href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램 @redi.action</a>
+        <a href="https://www.youtube.com/@redi.action" target="_blank" rel="noopener">유튜브 @redi.action</a>
+      </div>
+      <a class="ftr-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
     </div>
   </div>
 </footer>
 
-<!-- AI 앰배서더: 이 페이지 내용만으로 답하는 위젯 -->
-<div class="amb">
-  <button type="button" class="amb-launcher" id="amb-launcher" aria-expanded="false" aria-controls="amb-panel" aria-label="AI 앰배서더 열기">
-    <span class="amb-launcher-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" aria-hidden="true">
-        <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.7 9.7 0 0 1-3.2-.5L4 21l1.4-4.1A8.2 8.2 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-      </svg>
-    </span>
-    <span class="amb-launcher-text">
-      AI 앰배서더
-      <span class="amb-launcher-sub">이승미에게 묻기</span>
-    </span>
-  </button>
+<!-- ===== 프로젝트 상세 템플릿 ===== -->
+<template id="det-p1">
+  <p class="mb-kicker">Project 01 · 숏폼 콘텐츠 채널 운영</p>
+  <h3 class="mb-title" id="mb-title">레디(Redi) @redi.action</h3>
+  <p class="mb-lede">부트캠프에 다니는 취준생의 하루를 담는 인스타그램 릴스·유튜브 쇼츠 채널입니다. 진로와 취업을 고민하는 20대, 뷰티 마케팅 지망생을 타깃으로 기획·촬영·편집·디자인·분석을 1인 100%로 맡았습니다.</p>
+  <dl class="mb-rows">
+    <div class="mb-row"><dt>채널</dt><dd>인스타그램 릴스 · 유튜브 쇼츠 (12.4 기준 게시물 12개 · 최근 30일 조회 6.4천 회)</dd></div>
+    <div class="mb-row"><dt>기간</dt><dd>2026.10 – 현재</dd></div>
+    <div class="mb-row"><dt>콘셉트</dt><dd>뷰티 마케팅 부트캠프에 다니는 취준생의 하루</dd></div>
+    <div class="mb-row"><dt>타깃</dt><dd>진로와 취업을 고민하는 20대, 뷰티 마케팅 지망생</dd></div>
+    <div class="mb-row"><dt>목표</dt><dd>배운 마케팅 이론을 직접 실행하고 데이터로 검증하기</dd></div>
+    <div class="mb-row"><dt>역할</dt><dd>개인 프로젝트 · 기획, 촬영, 편집, 디자인, 분석 100%</dd></div>
+  </dl>
+  <div class="mb-stats">
+    <div class="mb-stat"><span>계속 시청 비율</span><b>32.5<i>%</i></b></div>
+    <div class="mb-stat"><span>유효 조회수</span><b>423<i>회</i></b></div>
+    <div class="mb-stat"><span>인스타 조회수</span><b>1,194<i>회</i></b></div>
+  </div>
+  <p class="mb-h">세 가지 기획 원칙</p>
+  <ul class="mb-list">
+    <li><b>제목은 시청자의 상황에서 출발</b> — ‘뷰티 마케팅 부트캠프 다니는 갓생 브이로그’를 ‘인생노잼시기 극복하는 부캠 일상’으로 바꿨습니다.</li>
+    <li><b>이야기의 한가운데서 시작</b> — 하루를 요약한 인트로 대신, 첫 장면부터 속마음을 말하듯 여는 자막을 걸었습니다.</li>
+    <li><b>0.5초 안에 읽히게</b> — 흰 배경 위 흰·분홍 자막을 짙은 박스 속 밝은 글자로 바꾸고 핵심 단어만 강조했습니다.</li>
+  </ul>
+  <p class="mb-h">영상 하나에서 연재로</p>
+  <ul class="mb-list">
+    <li>썸네일 아래 ‘부캠 졸업 D-day’를 넣어 영상들을 하나의 이야기로 묶었습니다.</li>
+    <li>같은 박스·위치·폰트의 썸네일 템플릿에 배경만 바꿔 프로필에 통일감을 만들었습니다.</li>
+    <li>“오늘은 이만 컷, 내일도 다시 레디, 액션!”으로 매 영상을 닫았습니다.</li>
+    <li>추천 피드 비중이 큰 유튜브에는 ‘취준생’처럼 주제가 분명한 제목을 따로 붙였습니다.</li>
+  </ul>
+  <p class="mb-h">결과</p>
+  <ul class="mb-list">
+    <li>계속 시청 12.0% → 32.5%, 유효 조회 22 → 423회 (2026.12.4 캡처)</li>
+    <li>인스타 첫 3초 건너뛰기 78.5% → 44.3%, 평균 조회 4초 → 8초, 조회 173 → 1,194회 (12.2 캡처)</li>
+    <li>조회의 98.9%가 비팔로워, 유튜브 시청자 98%가 신규 · 저장·공유 비율 ‘평소보다 높음’</li>
+  </ul>
+  <a class="mb-link" href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">@redi.action 인스타그램 <span aria-hidden="true">↗</span></a>
+</template>
 
-  <section class="amb-panel" id="amb-panel" role="dialog" aria-labelledby="amb-title" aria-modal="false" tabindex="-1" hidden>
-    <header class="amb-head">
-      <span class="amb-avatar" aria-hidden="true">승</span>
-      <div class="amb-head-text">
-        <p class="amb-title" id="amb-title">이승미 AI 앰배서더</p>
-        <p class="amb-sub">페이지 내용으로만 답합니다</p>
-      </div>
-      <span class="amb-badge">준비된 답변</span>
-      <button type="button" class="amb-close" id="amb-close" aria-label="앰배서더 닫기">&times;</button>
-    </header>
-    <p class="amb-notice">이 페이지에 정리된 내용만 답합니다 · 모르는 것은 지어내지 않습니다</p>
-    <div class="amb-body" id="amb-body" role="log" aria-live="polite" aria-relevant="additions text"></div>
-    <div class="amb-chips" id="amb-chips" aria-label="추천 질문"></div>
-    <form class="amb-form" id="amb-form" autocomplete="off">
-      <label class="amb-sr" for="amb-input">질문 입력</label>
-      <input id="amb-input" class="amb-input" type="text" placeholder="궁금한 것을 적어 주세요" maxlength="200" enterkeyhint="send">
-      <button type="submit" class="amb-send" aria-label="보내기">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
-          <path d="M4 12 20 4l-3.2 16-4.6-5.6L4 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-        </svg>
-      </button>
-    </form>
-  </section>
+<template id="det-p2">
+  <p class="mb-kicker">Project 02 · 콘텐츠 하나 깊게 보기</p>
+  <h3 class="mb-title" id="mb-title">‘인생노잼시기 극복하는 #부트캠프 일상’</h3>
+  <p class="mb-lede">채널에서 처음으로 반응이 크게 달라진 영상입니다. 계속 시청 12%에 머물던 영상을 문제 제기 → 공감 → 응원의 구조로 다시 만들었고, 기획 원칙이 처음 만들어지는 과정을 그대로 담았습니다.</p>
+  <div class="mb-stats">
+    <div class="mb-stat"><span>계속 시청</span><b>24.0<i>%</i></b></div>
+    <div class="mb-stat"><span>유효 조회수</span><b>229<i>회</i></b></div>
+    <div class="mb-stat"><span>조회수</span><b>903<i>회</i></b></div>
+  </div>
+  <p class="mb-h">만든 과정 6단계</p>
+  <ul class="mb-list">
+    <li><b>관찰</b> — ‘갓생 브이로그’ 제목의 영상은 유튜브 쇼츠 계속 시청 비율이 12%에 그쳤습니다.</li>
+    <li><b>첫 시도와 실패</b> — 썸네일 가독성을 높이고 장면을 늘렸지만 반응은 오히려 줄었습니다.</li>
+    <li><b>핵심 메시지</b> — 20대라면 누구나 겪는 ‘노잼시기’에서 출발해 ‘극복’으로 변화를 약속했습니다.</li>
+    <li><b>첫 장면</b> — 출근 인증을 하는 손 동작에 짙은 박스의 제목 자막을 고정해 읽을 시간을 줬습니다.</li>
+    <li><b>구조</b> — 문제 제기로 시작해 마지막 응원 자막으로 끝나는 수미상관을 만들었습니다.</li>
+    <li><b>리듬</b> — 느려진 장면 전환을 효과음으로 채워 템포를 살렸습니다.</li>
+  </ul>
+  <p class="mb-h">결과와 인사이트</p>
+  <ul class="mb-list">
+    <li>계속 시청이 두 배, 조회수는 다섯 배 — 첫 반응이 좋은 영상을 플랫폼이 더 밀어 줬습니다.</li>
+    <li>자막 박스만 바꾸고 ‘갓생’ 제목을 유지한 영상은 반응이 평소 수준에 머물렀습니다. 가독성은 기본 조건이고 확산은 공감에서 온다는 것을 확인했습니다.</li>
+  </ul>
+  <p class="mb-note">이후 11/30 영상은 계속 시청 7.8%로 채널 최저를 기록했고, 다음 날 원칙으로 돌아간 12/01 영상은 32.5%가 됐습니다.</p>
+</template>
+
+<template id="det-p3">
+  <p class="mb-kicker">Project 03 · 신규 스킨케어 라인 기획</p>
+  <h3 class="mb-title" id="mb-title">듀이트리 — “순한데, 강하다”</h3>
+  <p class="mb-lede">저자극과 고기능성이 서로를 증명하는 듀이트리의 다음 스킨케어 라인을 6인 팀으로 설계했습니다. 원료 리서치·콘셉트 제안·중간 발표를 맡았고, 신흥 탄력 성분 ‘보르피린(Volufiline)’을 먼저 제안했습니다.</p>
+  <dl class="mb-rows">
+    <div class="mb-row"><dt>과제</dt><dd>“순한데, 강하다.” 저자극과 고기능성이 서로를 증명하는 듀이트리의 다음 스킨케어 라인 설계 (6인 팀)</dd></div>
+    <div class="mb-row"><dt>고민</dt><dd>진정·순함의 장점은 있지만, 소비자에게 더 선명한 ‘효능의 이유’와 브랜드 차별성이 필요했습니다.</dd></div>
+    <div class="mb-row"><dt>소비자</dt><dd>30대의 고민은 건조·주름·탄력. 선택 기준은 효과 70% · 피부 적합성 40.2% · 사용감 33.5% (오픈서베이·화해 리프트)</dd></div>
+    <div class="mb-row"><dt>결론</dt><dd>신규 라인 3조건 = 객관적인 효능 검증 · 부담 없는 사용감 · 부위별 집중 관리</dd></div>
+  </dl>
+  <p class="mb-h">라인 구성</p>
+  <ul class="mb-list">
+    <li><b>히어로 · 보르피린 앰플</b> — 경쟁 제품의 유분감·흡수 지연을 줄인 산뜻한 처방으로 얼굴 탄력을 일상 관리 (탄력 효능 검증 · 흡수력 · 메이크업 호환성)</li>
+    <li><b>서브 · 보르피린 부스터 샷</b> — 눈가·팔자·목에 맞춘 별도 처방으로 집중 관리 (주름 효능 검증 · 사용 적합성 · 보습·밀착력)</li>
+    <li><b>페르소나</b> — 32세 카페 운영자이자 릴스 제작자. 자극에 민감한 수분 부족형 지성·복합성 피부로, 볼·팔자 탄력 저하와 눈가 잔주름을 고민하는 소비자</li>
+  </ul>
+  <p class="mb-h">실무진 피드백과 보완</p>
+  <ul class="mb-list">
+    <li>“고기능성만으로는 차별화가 어렵다. 왜 이 브랜드여야 하는가” → 브랜드 고유의 ‘순함’을 더한 <b>‘순한 고기능성’</b>으로 콘셉트를 재정의했습니다.</li>
+    <li>“보르피린을 고른 근거와 사용 적합성이 더 필요하다” → 다른 탄력 원료와 비교 검토, 민감 피부·얇은 부위 사용 근거를 보강했습니다.</li>
+    <li>“높은 가격대를 설득할 이유가 필요하다” → 효능 근거·사용 경험·비주얼을 하나의 콘셉트로 연결했습니다.</li>
+  </ul>
+  <p class="mb-note">남은 일정: 12/11 상세 페이지 제작 → 12/17 데모데이 최종 발표</p>
+</template>
+
+<template id="det-p4">
+  <p class="mb-kicker">Project 04 · AI 콘텐츠 제작</p>
+  <h3 class="mb-title" id="mb-title">AI 버추얼 모델 UGC와 가상 브랜드 ‘Bluron’</h3>
+  <p class="mb-lede">국내 뷰티 브랜드의 멕시코 B2B 입점을 가정한 실습입니다. 현지 모델 섭외와 촬영 없이, 현지 소비자가 자기 모습처럼 느낄 수 있는 모델이 필요했습니다.</p>
+  <p class="mb-h">버추얼 모델 UGC</p>
+  <ul class="mb-list">
+    <li>타깃 소비자의 분위기에 맞춘 버추얼 모델을 힉스필드로 생성했습니다.</li>
+    <li>얼굴 클로즈업과 전신 앞·뒤를 같은 스타일로 맞춘 <b>캐릭터 시트</b>로, 영상마다 모델이 달라지지 않게 기준을 세웠습니다.</li>
+    <li>이 모델로 제품을 카메라 앞에 들어 보이는 <b>UGC형 제품 소개 숏폼</b>을 구성했습니다.</li>
+    <li>해외 시장에서는 메시지뿐 아니라 ‘누가 말하느냐’까지 현지화해야 하고, AI 광고에서는 모델의 일관성이 곧 신뢰를 만든다는 것을 배웠습니다.</li>
+  </ul>
+  <p class="mb-h">가상 브랜드 Bluron</p>
+  <ul class="mb-list">
+    <li>마카롱처럼 생긴 블러리 틴트팟(립앤치크). 마카롱 케이스·크림 텍스처·5가지 컬러 라인업으로 ‘맛있어 보이게’ 표현했습니다.</li>
+    <li>제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷. 모든 컷에서 ‘Bluron’ 각인이 같은 모양으로 유지되도록 생성했습니다.</li>
+    <li><b>AI 티 점검</b> — 섬유처럼 보이는 크림 텍스처는 실제 제형 레퍼런스를 넣어 재생성, 반짝임 효과는 첫 컷에만, 라인업 배경은 제품과 같은 핑크에서 단색으로 바꿔 제품을 강조했습니다.</li>
+  </ul>
+  <a class="mb-link" href="https://youtube.com/shorts/q8-iStUGqha?feature=share" target="_blank" rel="noopener">Bluron 광고 영상 보기 <span aria-hidden="true">↗</span></a>
+</template>
+
+<template id="det-p5">
+  <p class="mb-kicker">Project 05 · 브랜드 기획</p>
+  <h3 class="mb-title" id="mb-title">비건 코스메틱 브랜드 ‘메이링’</h3>
+  <p class="mb-lede">2026년 11월 부트캠프에서 기획한 비건 코스메틱 브랜드입니다. 국내 농가와 협업한 식물성 원료와 재활용 가능한 패키징을 차별점으로 잡았습니다.</p>
+  <p class="mb-h">설계한 것</p>
+  <ul class="mb-list">
+    <li>브랜드 콘셉트와 제품 라인업</li>
+    <li>소비자 설득용 슬로건과 메시지</li>
+    <li>국내 농가 협업 식물성 원료와 재활용 가능한 패키징이라는 차별점</li>
+  </ul>
+  <p class="mb-note">2026년 11월 부트캠프 미니 브랜드 과제로 진행했습니다.</p>
+</template>
+
+<template id="det-p6">
+  <p class="mb-kicker">Project 06 · 현장</p>
+  <h3 class="mb-title" id="mb-title">‘아데시’ 뷰티 브랜드 팝업스토어 운영</h3>
+  <p class="mb-lede">2026년 11월 이틀간 뷰티 브랜드 ‘아데시’ 팝업스토어에서 고객을 직접 응대했습니다. 온라인 지표로는 보이지 않는 질문과 망설임을 현장에서 확인한 경험입니다.</p>
+  <p class="mb-h">맡은 일</p>
+  <ul class="mb-list">
+    <li>고객 응대와 제품 상세 안내</li>
+    <li>구매 유도와 이벤트 안내</li>
+    <li>재고 파악</li>
+  </ul>
+  <p class="mb-h">현장에서 확인한 것</p>
+  <ul class="mb-list">
+    <li>온라인 지표로는 보이지 않는 고객의 질문과 망설임을 현장에서 직접 확인했습니다.</li>
+  </ul>
+  <p class="mb-note">2026년 11월, 이틀간 진행했습니다.</p>
+</template>
+
+<!-- ===== 모달 ===== -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-modal-close></div>
+  <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mb-title" tabindex="-1">
+    <button type="button" class="modal-x" data-modal-close aria-label="닫기">&times;</button>
+    <div class="modal-body" id="modal-body"></div>
+  </article>
 </div>
+
+<!-- ===== Q&A 챗봇 ===== -->
+<button type="button" class="bot-btn" id="bot-btn" aria-expanded="false" aria-controls="bot" aria-label="이승미 Q&A 챗봇 열기">
+  <span class="bot-btn-ic" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.7 9.7 0 0 1-3.2-.5L4 21l1.4-4.1A8.2 8.2 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+  </span>
+  <span class="bot-btn-tx">이승미 Q&amp;A 챗봇<small>이 페이지 내용으로 답해요</small></span>
+</button>
+
+<section class="bot" id="bot" role="dialog" aria-labelledby="bot-title" aria-modal="false" tabindex="-1" hidden>
+  <header class="bot-head">
+    <span class="bot-av" aria-hidden="true">승</span>
+    <div class="bot-ht">
+      <b id="bot-title">이승미 Q&amp;A 챗봇</b>
+      <span>이력서·자기소개서·포트폴리오 기반 즉시 답변</span>
+    </div>
+    <span class="bot-badge">준비된 답변</span>
+    <button type="button" class="bot-x" id="bot-x" aria-label="챗봇 닫기">&times;</button>
+  </header>
+  <p class="bot-note">이 페이지에 정리된 내용만 답합니다 · 모르는 것은 지어내지 않고 이메일을 안내합니다</p>
+  <div class="bot-body" id="bot-body" role="log" aria-live="polite" aria-relevant="additions text"></div>
+  <div class="bot-chips" id="bot-chips" aria-label="추천 질문"></div>
+  <form class="bot-form" id="bot-form" autocomplete="off">
+    <label class="sr" for="bot-in">질문 입력</label>
+    <input id="bot-in" class="bot-in" type="text" placeholder="궁금한 점을 적어 주세요 (예: 듀이트리, 단점)" maxlength="200" enterkeyhint="send">
+    <button type="submit" class="bot-send" aria-label="보내기">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M4 12 20 4l-3.2 16-4.6-5.6L4 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </form>
+</section>
 
 <script>
 (function () {
   'use strict';
 
-  /* ── 지식베이스: 이 페이지에 적힌 사실만 ───────────────────────── */
+  /* ── 스크롤 등장 ───────────────────────────── */
+  var rvs = Array.prototype.slice.call(document.querySelectorAll('.rv'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    rvs.forEach(function (el, i) {
+      el.style.transitionDelay = (Math.min(i % 4, 3) * 70) + 'ms';
+      io.observe(el);
+    });
+  } else {
+    rvs.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ── 진행 바 ──────────────────────────────── */
+  var bar = document.getElementById('progress');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ── 목차 활성 표시 ───────────────────────── */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var secs = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window && secs.length) {
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id);
+        });
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    secs.forEach(function (s) { so.observe(s); });
+  }
+
+  /* ── 프로젝트 더 보기 ─────────────────────── */
+  var more = document.getElementById('pmore');
+  more.addEventListener('click', function () {
+    var open = more.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('[data-extra]').forEach(function (el) {
+      if (open) { el.hidden = true; }
+      else { el.hidden = false; el.classList.add('in'); }
+    });
+    more.setAttribute('aria-expanded', String(!open));
+    more.innerHTML = open
+      ? '나머지 2개 프로젝트 더 보기 <span aria-hidden="true">↓</span>'
+      : '프로젝트 접기 <span aria-hidden="true">↑</span>';
+  });
+
+  /* ── 프로젝트 모달 ────────────────────────── */
+  var modal = document.getElementById('modal');
+  var mbody = document.getElementById('modal-body');
+  var mcard = modal.querySelector('.modal-card');
+  var lastFocus = null;
+
+  function openProj(id, trigger) {
+    var tpl = document.getElementById('det-' + id);
+    if (!tpl) return;
+    lastFocus = trigger || document.activeElement;
+    mbody.innerHTML = '';
+    mbody.appendChild(tpl.content.cloneNode(true));
+    modal.hidden = false;
+    document.body.classList.add('no-scroll');
+    mcard.scrollTop = 0;
+    mcard.focus({ preventScroll: true });
+  }
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('no-scroll');
+    mbody.innerHTML = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  document.addEventListener('click', function (e) {
+    var hit = e.target.closest('[data-proj]');
+    if (hit) { e.preventDefault(); openProj(hit.getAttribute('data-proj'), hit); return; }
+    if (e.target.closest('[data-modal-close]')) { e.preventDefault(); closeModal(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+  });
+
+  /* ── Q&A 챗봇 ─────────────────────────────── */
   var EMAIL = 'imgnueseel@gmail.com';
-  var UNKNOWN = '그건 이 페이지에 정리된 내용이 아니라서 답해 드릴 수 없습니다. 업무 관련 문의는 아래 이메일로 보내 주시면 이승미가 직접 답변드립니다.';
+  var UNKNOWN = '그건 이 페이지에 정리된 내용이 아니라서 답해 드릴 수 없습니다. 업무 관련 문의는 이메일로 보내 주시면 이승미가 직접 답변드립니다.';
 
   var KB = [
-    {
-      id: 'who', q: '누구세요?',
-      k: ['누구', '소개', '자기소개', '어떤사람', '누군가', '프로필', '누구세요', '뭘하', '무엇을하', '직업', '하는일', '어떤일을', '무슨일하'],
-      a: '이승미는 솔직함에서 출발해 데이터로 다듬는 콘텐츠 마케터입니다. 대진대학교 중국학전공을 마치고 뷰티 마케팅 부트캠프(2026.12 수료 예정)를 다니며, 인스타그램·유튜브 숏폼 채널 @redi.action을 1인으로 운영하고 있습니다.'
-    },
-    {
-      id: 'one_line', q: '한 줄로 어떻게 소개하나요?',
-      k: ['한줄', '한줄소개', '한문장', '슬로건', '한마디', '정체성'],
-      a: '“솔직함에서 출발해, 데이터로 다듬는 콘텐츠 마케터”입니다. 사람들이 열광하는 솔직하고 트렌디한 콘텐츠를 만들고, 마지막에는 숫자로 확인합니다.'
-    },
-    {
-      id: 'signature', q: '시그니처 문구가 있나요?',
-      k: ['시그니처', '마무리멘트', '마무리문구', '오늘은이만', '레디액션'],
-      a: '영상마다 “오늘은 이만 컷, 내일도 다시 레디, 액션!”으로 닫습니다. 연재물이라는 인상을 주는 고정 마무리입니다.'
-    },
-    {
-      id: 'numbers', q: '숫자로 뭘 바꿨나요?',
-      k: ['숫자', '지표', '성과', '실적', '수치', '얼마나', '결과', '데이터로'],
-      a: '다섯 가지가 크게 바뀌었습니다. 유튜브 쇼츠 계속 시청 12.0%→32.5%, 유효 조회 22→423회, 인스타 첫 3초 건너뛰기 78.5%→44.3%, 평균 조회 시간 4→8초, 인스타 조회수 173→1,194회입니다. 기준은 2026.12.2(인스타그램)·12.4(유튜브) 캡처입니다.'
-    },
-    {
-      id: 'stay', q: '계속 시청 32.5%는 어떻게 만들었나요?',
-      k: ['계속시청', '시청유지', '유지율', '32.5', '325', '끝까지', '시청비율', '423', '키웠', '어떻게키웠'],
-      a: '유튜브 쇼츠 계속 시청 비율을 12.0%에서 32.5%로 올렸고, 유효 조회수는 영상당 22회에서 423회로 늘었습니다. 제목을 시청자 상황에서 출발하게 바꾸고, 첫 장면을 이야기 한가운데서 열고, 자막을 0.5초 안에 읽히게 고친 결과입니다.'
-    },
-    {
-      id: 'skip', q: '건너뛰기 78.5%에서 44.3%로?',
-      k: ['건너뛰', '78.5', '44.3', '785', '443', '평균조회', '8초', '조회시간', '1194'],
-      a: '인스타그램 첫 3초 건너뛰기 비율이 78.5%에서 44.3%로 낮아졌고, 평균 조회 시간은 4초에서 8초가 됐습니다. 같은 영상의 인스타 조회수는 173회에서 1,194회로 늘었습니다.'
-    },
-    {
-      id: 'nonfollower', q: '비팔로워 98.9%는 무슨 뜻인가요?',
-      k: ['비팔로워', '팔로워', '98.9', '989', '유입', '신규시청자', '83.4'],
-      a: '인스타그램 조회의 98.9%가 팔로워가 아닌 시청자에게서 나왔고, 유튜브 시청자의 98%가 신규 시청자였습니다. 처음에는 팔로워 이탈로 판단했지만, 데이터를 나눠 보니 조회의 83.4%가 이미 비팔로워여서 원인은 처음 만난 시청자의 반응 차이였습니다.'
-    },
-    {
-      id: 'views', q: '조회수는 얼마나 나오나요?',
-      k: ['조회수', '6.4', '64', '6400', '육천', '조회', '게시물', '트래픽'],
-      a: '12.4 기준 게시물 12개, 최근 30일 조회 6.4천 회입니다. 가장 잘 된 영상은 ‘인생노잼시기 극복하는 #부트캠프 일상’으로 조회수 903회를 기록했습니다.'
-    },
-    {
-      id: 'experiment', q: '실패한 영상은 어떻게 회복했나요?',
-      k: ['실패', '7.8', '78', '회복', '실험', '유효조회', '1130', '1201'],
-      a: '하루 일과를 나열한 1130 영상은 유튜브 계속 시청이 7.8%였습니다. 다음 날 원칙으로 돌아간 1201 영상은 32.5%가 됐습니다. 원칙을 벗어나면 숫자가 바로 알려 준다는 것을 이 두 편으로 확인했습니다.'
-    },
-    {
-      id: 'principles', q: '기획 원칙 세 가지가 뭔가요?',
-      k: ['원칙', '기획원칙', '세가지', '제목', '첫3초', '가독성'],
-      a: '① 제목은 시청자의 상황에서 출발한다 ② 이야기의 한가운데서 시작한다 ③ 0.5초 안에 읽히게 한다, 세 가지입니다. 흰 배경 위 흰 자막을 짙은 박스 속 밝은 글자로 바꾸고 핵심 단어만 강조한 것도 세 번째 원칙입니다.'
-    },
-    {
-      id: 'series', q: '연재 구조는 어떻게 만들었나요?',
-      k: ['연재', 'dday', '디데이', '썸네일', '템플릿', '플랫폼별'],
-      a: '썸네일 아래 ‘부캠 졸업 D-day’를 넣어 영상들을 하나의 이야기로 묶었습니다. 같은 박스·위치·폰트의 썸네일 템플릿에 배경만 바꿔 통일감을 만들고, 유튜브에는 ‘취준생’처럼 주제가 분명한 제목을 따로 붙였습니다.'
-    },
-    {
-      id: 'redi', q: '@redi.action은 어떤 채널인가요?',
-      k: ['redi', '레디', '인스타', '유튜브', '채널', '숏폼', '릴스', '쇼츠', '타깃'],
-      a: '@redi.action은 ‘뷰티 마케팅 부트캠프에 다니는 취준생의 하루’를 담는 인스타그램 릴스·유튜브 쇼츠 채널입니다. 진로와 취업을 고민하는 20대, 뷰티 마케팅 지망생을 타깃으로 2026년 10월부터 기획·촬영·편집·디자인·분석을 1인 100%로 맡고 있습니다.',
-      link: { label: '@redi.action 인스타그램', href: 'https://www.instagram.com/redi.action/' }
-    },
-    {
-      id: 'cardnews', q: '카드뉴스는 어떻게 만들었나요?',
-      k: ['카드뉴스', '11장', '퍼스널컬러', '컬러리스트', '피그마', '프롬프트', 'gpt로'],
-      a: '피그마로 카드뉴스 11장을 직접 기획·촬영·디자인했습니다. 퍼스널 컬러 진단 후기와 GPT로 나만의 컬러리스트 만들기를 주제로, 공감 → 문제 공감 → 진단 과정·결과 → 만드는 법 → 프롬프트 공개 → 저장·DM 유도 흐름으로 3:4(1080×1440) 규격에 맞췄습니다.'
-    },
-    {
-      id: 'archive', q: '다른 콘텐츠도 있나요?',
-      k: ['아카이브', '롬앤', '소모임', '화보', '10년추구미', '추구미'],
-      a: '브랜드 분석부터 소비자, 뷰티 커뮤니티까지 다뤘습니다. 립 매트부터 주시 리스팅·텐트 베어 그래피까지 롬앤 제품으로 10년 추구미를 톺아봤고, 뷰티 소모임에 참여해 찍은 화보와 현장을 릴스로 담았습니다.'
-    },
-    {
-      id: 'deep', q: '조회수 1천 넘은 영상은 어떤 건가요?',
-      k: ['1천', '1천넘', '조회수1천', '1000', '903', '인생노잼', '노잼시기', '부트캠프일상', '깊게보기', '24.0', '240', '229'],
-      a: '‘인생노잼시기 극복하는 #부트캠프 일상’입니다. 계속 시청 12.0%→24.0%, 유효 조회 22→229회, 조회수 167→903회로 채널 첫 1천 회에 가까운 반응을 만들었습니다. 문제 제기로 시작해 마지막 응원 자막으로 끝나는 수미상관 구조를 썼습니다.'
-    },
-    {
-      id: 'dewytree', q: '듀이트리 프로젝트가 궁금해요',
-      k: ['듀이트리', '보르피린', 'volufiline', '스킨케어', '상품기획', '개발조건', '부스터샷'],
-      a: '듀이트리 신규 스킨케어 라인을 6인 팀으로 설계하며 원료 리서치·콘셉트 제안·중간 발표를 맡았습니다. 신흥 탄력 성분 ‘보르피린’을 먼저 제안했고, 히어로는 보르피린 앰플, 서브는 눈가·팔자·목용 부스터 샷으로 잡았습니다. 소비자 선택 기준은 효과 70%·피부 적합성 40.2%·사용감 33.5%였습니다.'
-    },
-    {
-      id: 'dewytree_feedback', q: '듀이트리 피드백은 어땠나요?',
-      k: ['피드백', '보완', '데모데이', '중간발표', '순한데', '순한고기능성', '듀이트리'],
-      a: '브랜드 마케팅·상품기획팀 리더 대상 중간 발표에서 고기능성 설계와 원료 콘셉트의 방향성은 긍정적으로 평가받았습니다. “왜 이 브랜드여야 하는가”라는 피드백에 ‘순한 고기능성’으로 콘셉트를 재정의했고, 12/11 상세 페이지 → 12/17 데모데이 최종 발표를 남겨 두고 있습니다.'
-    },
-    {
-      id: 'mering', q: '메이링은 어떤 브랜드인가요?',
-      k: ['메이링', '비건', '클린', '지속가능', '패키징', '브랜딩'],
-      a: '‘메이링’은 2026년 11월 부트캠프에서 기획한 비건 코스메틱 브랜드입니다. 국내 농가와 협업한 식물성 원료와 재활용 가능한 패키징을 차별점으로 잡고, 브랜드 콘셉트·제품 라인업·슬로건을 일관되게 설계했습니다.'
-    },
-    {
-      id: 'higgsfield', q: 'AI 콘텐츠는 어떻게 만들었나요?',
-      k: ['힉스필드', 'higgsfield', '버추얼', 'ugc', '멕시코', '글로벌', '버추얼모델', '일관성'],
-      a: '멕시코 B2B 입점을 가정해 힉스필드로 현지 타깃 버추얼 모델과 캐릭터 시트를 만들고, UGC형 제품 소개 숏폼을 구성했습니다. 얼굴 클로즈업과 전신 앞·뒤를 같은 스타일로 맞춰 영상마다 모델이 달라지지 않게 했고, 해외에서는 ‘누가 말하느냐’까지 현지화해야 한다는 것을 배웠습니다.'
-    },
-    {
-      id: 'bluron', q: 'Bluron은 뭔가요?',
-      k: ['bluron', '블루론', '마카롱', '틴트팟', '립앤치크', '광고영상'],
-      a: '‘Bluron’은 마카롱처럼 생긴 블러리 틴트팟(립앤치크)을 가정해 만든 가상 브랜드입니다. 제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷으로 광고를 구성하고, 모든 컷에서 ‘Bluron’ 각인이 같은 모양으로 유지되도록 생성했습니다. 영상은 유튜브 링크로 볼 수 있습니다.',
-      link: { label: 'Bluron 광고 영상 보기', href: 'https://youtube.com/shorts/q8-iStUGqha?feature=share' }
-    },
-    {
-      id: 'adesi', q: '아데시 팝업은 어떤 일이었나요?',
-      k: ['아데시', '팝업', '팝업스토어', '현장', '고객응대', '매장'],
-      a: '‘아데시’ 뷰티 브랜드 팝업스토어에서 2026년 11월 이틀간 고객 응대와 제품 상세 안내, 구매 유도, 이벤트 안내, 재고 파악을 맡았습니다.'
-    },
-    {
-      id: 'frame', q: '시딩 프레임이 뭔가요?',
-      k: ['프레임', '시딩', '다섯단계', '제안', '인플루언서'],
-      a: '제 채널에서 검증한 방식을 인플루언서 시딩에 옮긴 다섯 단계 틀입니다. ① 소비자 상황 찾기 ② 공감형 제목 ③ 첫 3초 ④ 연재와 시그니처 ⑤ 지표로 다시 01로 — 마지막에 건너뛰기·시청 유지율·공유율을 보고 다음 기획을 고칩니다.'
-    },
-    {
-      id: 'tone28', q: '톤28 예시는 어떤 내용인가요?',
-      k: ['톤28', '톤이십팔', '유트루', '블루펩타이드', '고체세럼', '시딩예시'],
-      a: '톤28 블루 펩타이드 고체 세럼을 뷰티 유튜버 유트루와 함께한다고 가정한 제안 예시입니다. 브이로그 흐름 속에 “세럼인데 왜 고체야?”라는 첫 장면을 두고, 블루 펩타이드 10,000ppm 고함량과 카퍼트라이펩타이드-1 스토리를 얹은 뒤 7일 차 조회수·참여율·댓글 언급으로 다음 가이드를 고치는 구성입니다. 실제로 진행된 캠페인은 아닙니다.'
-    },
-    {
-      id: 'education', q: '어떤 교육을 받았나요?',
-      k: ['부트캠프', 'sessac', '에듀코스', '서울시', '교육', '수강', '수료', 'k뷰티', '케이뷰티', '실무인재'],
-      a: '서울시 AI 기반 K-뷰티 실무인재 양성 과정(SeSAC 에듀코스)을 2026년 9월부터 12월까지 수강하며 12월 수료를 앞두고 있습니다. 상품기획·브랜딩·CRM·광고 기획·데이터 분석·AI 콘텐츠를 실습했습니다.'
-    },
-    {
-      id: 'school', q: '전공과 학점이 어떻게 되나요?',
-      k: ['대진대', '중국학', '전공', 'hsk', '학점', '대학교', '학과'],
-      a: '대진대학교 중국학전공에서 2021년 3월부터 2026년 2월까지 공부했고 학점은 3.68/4.5입니다. 중국 소비자 대상 마케팅을 수강했고 2025년 3월 新HSK 4급을 취득했습니다.'
-    },
-    {
-      id: 'path', q: '커리어 경로를 알려주세요',
-      k: ['경로', '커리어', '경력', '이력', '5단계', '다섯', '단계', '지나온'],
-      a: '중국학 전공 → 팝업·행사 현장 → 뷰티 마케팅 부트캠프 → 숏폼 데이터 실험 → 콘텐츠 마케터, 다섯 단계로 이어집니다. 페이지의 ‘경로’ 섹션에 각 단계의 기간과 한 일이 정리되어 있습니다.'
-    },
-    {
-      id: 'tools', q: '어떤 툴을 쓰나요?',
-      k: ['툴', '프로그램', '편집', '프리미어', 'premiere', '캡컷', 'capcut', '블로', 'vllo', 'figma', '피그마', '노션', 'notion', '사용', '툴뭐', '툴써', '무슨툴', '어떤툴'],
-      a: '피그마·프리미어 프로·캡컷·블로로 디자인과 편집을 하고, 힉스필드·클로드·ChatGPT·Gemini로 AI 콘텐츠를 만듭니다. 분석은 인스타그램 인사이트와 유튜브 스튜디오를 씁니다.'
-    },
-    {
-      id: 'strengths', q: '어떤 일을 잘하나요?',
-      k: ['강점', '잘하', '잘해', '잘하는', '장점', '역량', '무엇을할수', '할수있는일'],
-      a: '네 가지에 강합니다. 유행의 시작을 먼저 알아보는 트렌드 포착, 리뷰와 댓글에서 소비자의 언어를 모으는 공감형 기획, 가설을 숫자로 확인하는 데이터 검증, 그리고 힉스필드로 일관된 크리에이티브를 뽑는 AI 제작입니다.'
-    },
-    {
-      id: 'method', q: '어떻게 분석하나요?',
-      k: ['방법', '분석', '프로세스', '일하는방식', '어떻게일', '노하우'],
-      a: '영상별 조회수·계속 시청·건너뛰기·저장·공유를 직접 표로 정리하고, 반응이 약한 원인을 첫 3초 훅·제목·전달 방식으로 나눠 다음 영상에 바로 반영합니다. 직관은 출발점일 뿐, 판단은 데이터로 확인합니다.'
-    },
-    {
-      id: 'lesson', q: '틀린 가설에서 뭘 배웠나요?',
-      k: ['가설', '틀린가설', '배운점', '배웠', '깨달', '실수'],
-      a: '한 영상이 유튜브에서는 잘 되고 인스타그램에서는 부진했을 때 처음엔 팔로워 이탈로 판단했습니다. 데이터를 팔로워와 비팔로워로 나눠 보니 조회의 83.4%가 이미 비팔로워여서, 원인은 처음 만난 시청자의 반응 차이였습니다. 이후 판단은 항상 데이터로 확인합니다.'
-    },
-    {
-      id: 'projects', q: '어떤 프로젝트를 했나요?',
-      k: ['프로젝트', '작업물', '포트폴리오', '사례', '무슨일'],
-      a: '이 페이지에는 여섯 개가 정리되어 있습니다. @redi.action 숏폼 채널 1인 운영, 조회수 1천을 넘긴 영상 분석, 듀이트리 신규 스킨케어 라인 기획, AI 버추얼 모델 UGC와 Bluron 광고 영상, 비건 브랜드 ‘메이링’, ‘아데시’ 팝업스토어 운영입니다.'
-    },
-    {
-      id: 'hire', q: '채용·협업 제안은 어떻게 하나요?',
-      k: ['채용', '면접', '협업', '함께', '제안', '구인', '지원', '일하고', '포지션'],
-      a: '채용과 협업 제안은 이메일 ' + EMAIL + '로 보내 주시면 됩니다. 숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 분야에서 함께 일하고 싶습니다.',
-      link: { label: EMAIL, href: 'mailto:' + EMAIL }
-    },
-    {
-      id: 'contact', q: '연락은 어떻게 하나요?',
-      k: ['연락', '이메일', '메일', '문의', 'dm', '컨택', '연락처', '주소'],
-      a: '이메일 ' + EMAIL + ', 인스타그램 @redi.action DM, 유튜브 @redi.action으로 연락하시면 됩니다.',
-      link: { label: EMAIL, href: 'mailto:' + EMAIL }
-    },
-    {
-      id: 'private', q: '전화번호 알려주세요',
-      k: ['전화', '전화번호', '휴대폰', '핸드폰', '생일', '나이', '사는곳', '집주소', '몇년생', '태어'],
-      a: '전화번호·생년월일 같은 개인 신상 정보는 이 페이지에서 안내하지 않습니다. 업무 관련 문의는 ' + EMAIL + '으로 보내 주세요.'
-    }
+    { id:'who', k:['누구','소개','자기소개','어떤사람','누군가','프로필','뭘하','무엇을하','하는일','직업','어떤일'],
+      a:'이승미는 솔직함에서 출발해 데이터로 다듬는 뷰티 콘텐츠 마케터입니다. 대진대학교 중국학전공을 마치고 서울시 AI 기반 K-뷰티 부트캠프(2026.12 수료 예정)를 다니며, 인스타그램·유튜브 숏폼 채널 @redi.action을 1인으로 운영하고 있습니다.' },
+    { id:'one', k:['한줄','한문장','슬로건','한마디','정체성','소개한줄'],
+      a:'“솔직함에서 출발해, 데이터로 다듬는 콘텐츠 마케터”입니다. 사람들이 열광하는 솔직하고 트렌디한 콘텐츠를 만들고, 마지막에는 숫자로 확인합니다.' },
+    { id:'sig', k:['시그니처','마무리멘트','마무리문구','오늘은이만','레디액션'],
+      a:'영상마다 “오늘은 이만 컷, 내일도 다시 레디, 액션!”으로 닫습니다. 연재물이라는 인상을 주는 고정 마무리입니다.' },
+    { id:'num', k:['숫자','지표','성과','실적','수치','결과','데이터로','얼마나'],
+      a:'다섯 지표가 크게 바뀌었습니다. 유튜브 쇼츠 계속 시청 12.0%→32.5%, 유효 조회 22→423회, 인스타 첫 3초 건너뛰기 78.5%→44.3%, 평균 조회 4→8초, 인스타 조회수 173→1,194회입니다. 기준은 2026.12.2(인스타그램)·12.4(유튜브) 캡처입니다.' },
+    { id:'stay', k:['계속시청','시청유지','유지율','32.5','325','423','끝까지','시청비율'],
+      a:'계속 시청 비율을 12.0%에서 32.5%로 올렸고, 유효 조회수는 영상당 22회에서 423회로 늘었습니다. 제목을 시청자 상황에서 출발하게 바꾸고, 첫 장면을 이야기 한가운데서 열고, 자막을 0.5초 안에 읽히게 고친 결과입니다.' },
+    { id:'skip', k:['건너뛰','78.5','44.3','785','443','평균조회','8초','조회시간','1194'],
+      a:'인스타그램 첫 3초 건너뛰기 비율이 78.5%에서 44.3%로 낮아졌고, 평균 조회 시간은 4초에서 8초가 됐습니다. 같은 영상의 인스타 조회수는 173회에서 1,194회로 늘었습니다.' },
+    { id:'nonf', k:['비팔로워','팔로워','98.9','989','유입','신규시청자','83.4'],
+      a:'인스타그램 조회의 98.9%가 팔로워가 아닌 시청자에게서 나왔고, 유튜브 시청자의 98%가 신규 시청자였습니다. 처음엔 팔로워 이탈로 판단했지만, 데이터를 나눠 보니 원인은 처음 만난 시청자의 반응 차이였습니다.' },
+    { id:'views', k:['조회수','6.4','64','6400','조회','게시물','트래픽'],
+      a:'12.4 기준 게시물 12개, 최근 30일 조회 6.4천 회입니다. 가장 잘 된 영상은 ‘인생노잼시기 극복하는 #부트캠프 일상’으로 조회수 903회를 기록했습니다.' },
+    { id:'fail', k:['실패','7.8','78','회복','실험','틀린','유효조회','1130','1201'],
+      a:'하루 일과를 나열한 1130 영상은 유튜브 계속 시청이 7.8%로 채널 최저였습니다. 다음 날 원칙으로 돌아간 1201 영상은 32.5%가 됐습니다. 원칙을 벗어나면 숫자가 바로 알려 준다는 것을 이 두 편으로 확인했습니다.' },
+    { id:'rule', k:['원칙','기획원칙','세가지','제목','첫3초','가독성'],
+      a:'① 제목은 시청자의 상황에서 출발한다 ② 이야기의 한가운데서 시작한다 ③ 0.5초 안에 읽히게 한다, 세 가지입니다. 흰 배경 위 흰 자막을 짙은 박스 속 밝은 글자로 바꾸고 핵심 단어만 강조한 것도 세 번째 원칙입니다.' },
+    { id:'seri', k:['연재','dday','디데이','썸네일','템플릿','플랫폼별'],
+      a:'썸네일 아래 ‘부캠 졸업 D-day’를 넣어 영상들을 하나의 이야기로 묶었습니다. 같은 박스·위치·폰트의 썸네일 템플릿에 배경만 바꿔 통일감을 만들고, 유튜브에는 ‘취준생’처럼 주제가 분명한 제목을 따로 붙였습니다.' },
+    { id:'redi', k:['redi','레디','인스타','유튜브','채널','숏폼','릴스','쇼츠','타깃'],
+      a:'@redi.action은 ‘뷰티 마케팅 부트캠프에 다니는 취준생의 하루’를 담는 인스타그램 릴스·유튜브 쇼츠 채널입니다. 진로와 취업을 고민하는 20대, 뷰티 마케팅 지망생을 타깃으로 2026년 10월부터 기획·촬영·편집·디자인·분석을 1인 100%로 맡고 있습니다.',
+      link:{ label:'@redi.action 인스타그램', href:'https://www.instagram.com/redi.action/' } },
+    { id:'card', k:['카드뉴스','11장','퍼스널컬러','컬러리스트','피그마','프롬프트'],
+      a:'피그마로 카드뉴스 11장을 직접 기획·촬영·디자인했습니다. 퍼스널 컬러 진단 후기와 GPT로 나만의 컬러리스트 만들기를 주제로, 공감 → 문제 공감 → 진단 과정·결과 → 만드는 법 → 프롬프트 공개 → 저장·DM 유도 흐름을 3:4(1080×1440) 규격에 맞췄습니다.' },
+    { id:'arch', k:['아카이브','롬앤','소모임','화보','10년추구미','추구미'],
+      a:'브랜드 분석부터 소비자, 뷰티 커뮤니티까지 다뤘습니다. 롬앤 제품으로 10년 추구미를 톺아봤고, 뷰티 소모임에 참여해 찍은 화보와 현장을 릴스로 담았습니다.' },
+    { id:'deep', k:['1천','903','인생노잼','노잼시기','부트캠프일상','24.0','240','229'],
+      a:'‘인생노잼시기 극복하는 #부트캠프 일상’입니다. 계속 시청 12.0%→24.0%, 유효 조회 22→229회, 조회수 167→903회로 채널 최고 반응을 만들었습니다. 문제 제기로 시작해 마지막 응원 자막으로 끝나는 수미상관 구조를 썼습니다.' },
+    { id:'dew', k:['듀이트리','보르피린','volufiline','스킨케어','상품기획','부스터샷'],
+      a:'듀이트리 신규 스킨케어 라인을 6인 팀으로 설계하며 원료 리서치·콘셉트 제안·중간 발표를 맡았습니다. 신흥 탄력 성분 ‘보르피린’을 먼저 제안했고, 히어로는 보르피린 앰플, 서브는 눈가·팔자·목용 부스터 샷으로 잡았습니다. 소비자 선택 기준은 효과 70%·피부 적합성 40.2%·사용감 33.5%였습니다.' },
+    { id:'dewf', k:['피드백','보완','데모데이','중간발표','순한데','순한고기능성'],
+      a:'브랜드 마케팅·상품기획팀 리더 대상 중간 발표에서 고기능성 설계와 원료 콘셉트의 방향성은 긍정적으로 평가받았습니다. “왜 이 브랜드여야 하는가”라는 피드백에 ‘순한 고기능성’으로 콘셉트를 재정의했고, 12/11 상세 페이지 → 12/17 데모데이 최종 발표를 남겨 두고 있습니다.' },
+    { id:'mer', k:['메이링','비건','클린','지속가능','패키징','브랜딩'],
+      a:'‘메이링’은 2026년 11월 부트캠프에서 기획한 비건 코스메틱 브랜드입니다. 국내 농가와 협업한 식물성 원료와 재활용 가능한 패키징을 차별점으로 잡고, 브랜드 콘셉트·제품 라인업·슬로건을 일관되게 설계했습니다.' },
+    { id:'hig', k:['힉스필드','higgsfield','버추얼','ugc','멕시코','글로벌','일관성'],
+      a:'멕시코 B2B 입점을 가정해 힉스필드로 현지 타깃 버추얼 모델과 캐릭터 시트를 만들고, UGC형 제품 소개 숏폼을 구성했습니다. 얼굴 클로즈업과 전신 앞·뒤를 같은 스타일로 맞춰 영상마다 모델이 달라지지 않게 했고, 해외에서는 ‘누가 말하느냐’까지 현지화해야 한다는 것을 배웠습니다.' },
+    { id:'blu', k:['bluron','블루론','마카롱','틴트팟','립앤치크','광고영상'],
+      a:'‘Bluron’은 마카롱처럼 생긴 블러리 틴트팟(립앤치크)을 가정해 만든 가상 브랜드입니다. 제품 단독 → 텍스처 → 컬러 라인업 → 콘셉트 컷으로 광고를 구성하고, 모든 컷에서 ‘Bluron’ 각인이 같은 모양으로 유지되도록 생성했습니다. 영상은 유튜브 링크로 볼 수 있습니다.',
+      link:{ label:'Bluron 광고 영상 보기', href:'https://youtube.com/shorts/q8-iStUGqha?feature=share' } },
+    { id:'ade', k:['아데시','팝업','팝업스토어','현장','고객응대','매장'],
+      a:'‘아데시’ 뷰티 브랜드 팝업스토어에서 2026년 11월 이틀간 고객 응대와 제품 상세 안내, 구매 유도, 이벤트 안내, 재고 파악을 맡았습니다.' },
+    { id:'frame', k:['프레임','시딩','다섯단계','제안','인플루언서'],
+      a:'채널에서 검증한 방식을 인플루언서 시딩에 옮긴 다섯 단계 틀입니다. ① 소비자 상황 찾기 ② 공감형 제목 ③ 첫 3초 ④ 연재와 시그니처 ⑤ 지표로 다시 01로 — 마지막에 건너뛰기·시청 유지율·공유율을 보고 다음 기획을 고칩니다.' },
+    { id:'tone', k:['톤28','톤이십팔','유트루','블루펩타이드','고체세럼','시딩예시'],
+      a:'톤28 블루 펩타이드 고체 세럼을 뷰티 유튜버 유트루와 함께한다고 가정한 제안 예시입니다. 브이로그 흐름 속에 “세럼인데 왜 고체야?”라는 첫 장면을 두고, 블루 펩타이드 10,000ppm 고함량과 카퍼트라이펩타이드-1 스토리를 얹은 뒤 7일 차 조회수·참여율·댓글 언급으로 다음 가이드를 고치는 구성입니다. 실제로 진행된 캠페인은 아닙니다.' },
+    { id:'edu', k:['부트캠프','sessac','에듀코스','서울시','교육','수료','k뷰티','케이뷰티','실무인재'],
+      a:'서울시 AI 기반 K-뷰티 실무인재 양성 과정(SeSAC 에듀코스)을 2026년 9월부터 12월까지 수강하며 12월 수료를 앞두고 있습니다. 상품기획·브랜딩·CRM·광고 기획·데이터 분석·AI 콘텐츠를 실습했습니다.' },
+    { id:'school', k:['대진대','중국학','전공','hsk','학점','대학교','학과','중국어'],
+      a:'대진대학교 중국학전공에서 2021년 3월부터 2026년 2월까지 공부했고 학점은 3.68/4.5입니다. 중국 소비자 대상 마케팅을 수강했고 2025년 3월 新HSK 4급을 취득했습니다.' },
+    { id:'tool', k:['툴','프로그램','편집','프리미어','캡컷','블로','figma','피그마','사용','무슨툴','어떤툴'],
+      a:'피그마·프리미어 프로·캡컷·블로로 디자인과 편집을 하고, 힉스필드·클로드·ChatGPT·Gemini로 AI 콘텐츠를 만듭니다. 분석은 인스타그램 인사이트와 유튜브 스튜디오를 씁니다.' },
+    { id:'str', k:['강점','잘하','잘해','장점','역량','할수있는'],
+      a:'네 가지에 강합니다. 가설을 숫자로 확인하는 데이터 검증, 현장에서 소비자를 관찰하는 힘, AI로 기획부터 숏폼까지 혼자 끝내는 제작, 브랜드 기획과 시딩 실행력입니다.' },
+    { id:'weak', k:['단점','보완','약점','부족','고칠','개선'],
+      a:'판단이 빨리 굳는 편입니다. 한 영상이 인스타에서 부진했을 때 원인을 팔로워 이탈로 단정했는데, 데이터를 나눠 보니 조회의 83.4%가 이미 비팔로워였습니다. 지금은 데이터를 나눠 보기 전에는 결론을 쓰지 않습니다.' },
+    { id:'prom', k:['입사후','약속','기여','어떻게일하','포부'],
+      a:'세 가지를 약속합니다. ① 시딩 성과를 조회수뿐 아니라 반응·저장·공유까지 한 표로 정리해 다음 캠페인에 반영 ② 반응 좋은 콘텐츠의 첫 장면과 메시지를 크리에이터 소싱·가이드에 적용 ③ 여러 채널에서 반복되는 신호를 먼저 읽고 제안.' },
+    { id:'hire', k:['채용','면접','협업','함께','제안','구인','지원','포지션'],
+      a:'채용과 협업 제안은 이메일 ' + EMAIL + '로 보내 주시면 됩니다. 숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 분야에서 함께 일하고 싶습니다.',
+      link:{ label: EMAIL, href:'mailto:' + EMAIL } },
+    { id:'contact', k:['연락','이메일','메일','문의','dm','컨택','연락처'],
+      a:'이메일 ' + EMAIL + ', 인스타그램 @redi.action DM, 유튜브 @redi.action으로 연락하시면 됩니다.',
+      link:{ label: EMAIL, href:'mailto:' + EMAIL } },
+    { id:'docs', k:['서류','pdf','이력서','자기소개서','포트폴리오','다운로드','원본'],
+      a:'공개 페이지라 서류 원본 파일은 올리지 않았습니다. 이력서 2쪽, 자기소개서 2쪽, 포트폴리오 22쪽이며, 채용·협업 검토용 원본은 이메일로 요청하시면 바로 보내드립니다.',
+      link:{ label:'이메일로 서류 요청', href:'mailto:' + EMAIL + '?subject=%EC%9D%B4%EC%8A%B9%EB%AF%B8%20%EC%84%9C%EB%A5%98%20%EC%9A%94%EC%B2%AD' } },
+    { id:'priv', k:['전화','전화번호','휴대폰','핸드폰','생일','나이','사는곳','집주소','몇년생'],
+      a:'전화번호·생년월일 같은 개인 신상 정보는 이 페이지에서 안내하지 않습니다. 업무 관련 문의는 ' + EMAIL + '으로 보내 주세요.' }
   ];
 
-  var GREETING = '안녕하세요. 이승미의 AI 앰배서더입니다.\n이 페이지에 정리된 이력·숫자·프로젝트만으로 답합니다. 아래 질문을 누르거나 직접 적어 주세요.';
-  var CHIPS = ['누구세요?', '숫자로 뭘 바꿨나요?', '숏폼은 어떻게 키웠나요?', '듀이트리에서 뭘 했나요?', '채용·협업 제안은 어떻게 하나요?'];
+  var GREET = '안녕하세요, 인사담당자님! 뷰티 콘텐츠 마케터 이승미 지원자 Q&A 챗봇입니다.\n이 페이지에 정리된 이력·숫자·프로젝트만으로 답합니다. 아래 질문을 누르거나 직접 적어 주세요.';
+  var CHIPS = ['핵심 역량 4가지', '데이터 성과 사례', '단점과 보완', '입사 후 약속', '서류는 어떻게 받나요?'];
 
-  /* ── DOM ──────────────────────────────────────────────────────── */
-  var launcher = document.getElementById('amb-launcher');
-  var panel = document.getElementById('amb-panel');
-  var closeBtn = document.getElementById('amb-close');
-  var body = document.getElementById('amb-body');
-  var chipsBox = document.getElementById('amb-chips');
-  var form = document.getElementById('amb-form');
-  var input = document.getElementById('amb-input');
-  var isOpen = false;
-  var busy = false;
+  var btn = document.getElementById('bot-btn');
+  var panel = document.getElementById('bot');
+  var bclose = document.getElementById('bot-x');
+  var bbody = document.getElementById('bot-body');
+  var bchips = document.getElementById('bot-chips');
+  var bform = document.getElementById('bot-form');
+  var binput = document.getElementById('bot-in');
+  var isOpen = false, busy = false;
 
-  function scrollDown() { body.scrollTop = body.scrollHeight; }
+  function scrollDown() { bbody.scrollTop = bbody.scrollHeight; }
 
   function addMsg(who, text, opts) {
     opts = opts || {};
     var row = document.createElement('div');
-    row.className = 'amb-msg amb-msg-' + who;
-    var bubble = document.createElement('div');
-    bubble.className = 'amb-bubble';
+    row.className = 'msg ' + (who === 'user' ? 'u' : 'b');
+    var bub = document.createElement('div');
+    bub.className = 'bub';
     String(text).split('\n').forEach(function (line, i) {
-      if (i) bubble.appendChild(document.createElement('br'));
-      bubble.appendChild(document.createTextNode(line));
+      if (i) bub.appendChild(document.createElement('br'));
+      bub.appendChild(document.createTextNode(line));
     });
-    row.appendChild(bubble);
+    row.appendChild(bub);
     if (opts.link) {
       var a = document.createElement('a');
-      a.className = 'amb-link';
+      a.className = 'bot-a';
       a.href = opts.link.href;
       a.target = opts.link.href.indexOf('mailto:') === 0 ? '_self' : '_blank';
       a.rel = 'noopener';
       a.textContent = opts.link.label;
       row.appendChild(a);
     }
-    body.appendChild(row);
+    bbody.appendChild(row);
     scrollDown();
-    return row;
   }
 
-  function showTyping() {
+  function typing() {
     var row = document.createElement('div');
-    row.className = 'amb-msg amb-msg-bot amb-typing';
+    row.className = 'msg b typing';
     row.setAttribute('aria-label', '답변 작성 중');
-    row.innerHTML = '<div class="amb-bubble"><span class="amb-dot"></span><span class="amb-dot"></span><span class="amb-dot"></span></div>';
-    body.appendChild(row);
+    row.innerHTML = '<div class="bub"><i></i><i></i><i></i></div>';
+    bbody.appendChild(row);
     scrollDown();
     return row;
   }
 
-  function normalize(s) {
-    return String(s).toLowerCase()
-      .replace(/[\s.,?!·…~'"“”‘’()\[\]{}<>\/\\|:;+\-—–_*=@#$%^&]/g, '');
+  function norm(s) {
+    return String(s).toLowerCase().replace(/[\s.,?!·…~'"“”‘’()\[\]{}<>\/\\|:;+\-—–_*=@#$%^&]/g, '');
   }
 
-  function answer(question) {
-    var q = normalize(question);
-    if (!q) return { text: UNKNOWN, link: { label: EMAIL, href: 'mailto:' + EMAIL } };
-    if (/^(안녕|하이|헬로|반가|hi|hello)/.test(q)) {
-      return { text: '안녕하세요. 이승미의 AI 앰배서더입니다. 이 페이지에 정리된 이력·숫자·프로젝트만으로 답합니다. 아래 질문을 눌러 보시거나 궁금한 것을 적어 주세요.' };
-    }
-    if (/^(고마|감사|땡큐|thank)/.test(q)) {
-      return { text: '천천히 둘러봐 주셔서 감사합니다. 더 궁금한 점은 ' + EMAIL + '으로 문의하시면 이승미가 직접 답변드립니다.' };
-    }
-    if (/수상|어워드|award|상받|입상|표창/.test(q)) {
-      return { text: UNKNOWN, link: { label: EMAIL, href: 'mailto:' + EMAIL } };
-    }
+  function answer(q) {
+    var t = norm(q);
+    if (!t) return { text: UNKNOWN, link: { label: EMAIL, href: 'mailto:' + EMAIL } };
+    if (/^(안녕|하이|헬로|반가|hi|hello)/.test(t)) return { text: GREET };
+    if (/^(고마|감사|땡큐|thank)/.test(t)) return { text: '천천히 둘러봐 주셔서 감사합니다. 더 궁금한 점은 ' + EMAIL + '으로 문의하시면 이승미가 직접 답변드립니다.' };
+    if (/수상|어워드|award|입상|표창|자격증/.test(t)) return { text: '이 페이지에 정리된 수상 이력은 없습니다. 확인되지 않은 내용은 답하지 않습니다. 자세한 경력은 ' + EMAIL + '으로 문의해 주세요.', link: { label: EMAIL, href: 'mailto:' + EMAIL } };
     var best = null, bestScore = 0;
     KB.forEach(function (item) {
-      var score = 0;
+      var s = 0;
       item.k.forEach(function (kw) {
-        var k = normalize(kw);
-        if (k && q.indexOf(k) !== -1) score += Math.min(k.length, 8);
+        var k = norm(kw);
+        if (k && t.indexOf(k) !== -1) s += Math.min(k.length, 8);
       });
-      if (score > bestScore) { bestScore = score; best = item; }
+      if (s > bestScore) { bestScore = s; best = item; }
     });
     if (best && bestScore >= 2) return { text: best.a, link: best.link || null };
     return { text: UNKNOWN, link: { label: EMAIL, href: 'mailto:' + EMAIL } };
   }
 
-  function reply(question) {
+  function reply(q) {
     if (busy) return;
     busy = true;
-    input.value = '';
-    addMsg('user', question);
-    var typing = showTyping();
+    binput.value = '';
+    addMsg('user', q);
+    var t = typing();
     setTimeout(function () {
-      var r = answer(question);
-      typing.remove();
+      var r = answer(q);
+      t.remove();
       addMsg('bot', r.text, r.link ? { link: r.link } : null);
       busy = false;
     }, 420);
   }
 
-  function renderChips() {
-    CHIPS.forEach(function (q) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'amb-chip';
-      b.textContent = q;
-      b.addEventListener('click', function () { reply(q); });
-      chipsBox.appendChild(b);
-    });
-  }
+  CHIPS.forEach(function (q) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip';
+    b.textContent = q;
+    b.addEventListener('click', function () { reply(q); });
+    bchips.appendChild(b);
+  });
 
-  function open() {
+  function openBot() {
     if (isOpen) return;
     isOpen = true;
     panel.hidden = false;
-    launcher.setAttribute('aria-expanded', 'true');
+    btn.setAttribute('aria-expanded', 'true');
     panel.focus({ preventScroll: true });
   }
-
-  function close() {
+  function closeBot() {
     if (!isOpen) return;
     isOpen = false;
     panel.hidden = true;
-    launcher.setAttribute('aria-expanded', 'false');
-    launcher.focus({ preventScroll: true });
+    btn.setAttribute('aria-expanded', 'false');
+    btn.focus({ preventScroll: true });
   }
-
-  launcher.addEventListener('click', function () { isOpen ? close() : open(); });
-  closeBtn.addEventListener('click', close);
-
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && isOpen) close();
-  });
-
+  btn.addEventListener('click', function () { isOpen ? closeBot() : openBot(); });
+  bclose.addEventListener('click', closeBot);
   document.addEventListener('click', function (e) {
-    var trigger = e.target.closest ? e.target.closest('[data-amb-open]') : null;
-    if (trigger) { e.preventDefault(); open(); }
+    var t = e.target.closest('[data-bot-open]');
+    if (t) { e.preventDefault(); openBot(); }
   });
-
-  form.addEventListener('submit', function (e) {
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen && modal.hidden) closeBot();
+  });
+  bform.addEventListener('submit', function (e) {
     e.preventDefault();
-    var v = input.value.trim();
+    var v = binput.value.trim();
     if (!v) return;
     reply(v);
   });
 
-  renderChips();
-  addMsg('bot', GREETING);
+  addMsg('bot', GREET);
 })();
 </script>
 </body>
