@@ -599,6 +599,22 @@ main,.ftr{position:relative;z-index:1}
   .row.wide{overflow-x:auto}
   .row.wide figure{flex:0 0 760px!important}
 }
+.mslate{display:block;width:min(340px,100%);margin:0 0 28px;padding:0;border:0;background:none;text-align:left;cursor:pointer;color:inherit}
+.mslate>span{display:block}
+.mslate .ms-arm{height:18px;border-radius:4px;background:repeating-linear-gradient(115deg,#3E2B23 0 16px,#E88CA5 16px 32px);transform-origin:0 100%;margin-bottom:3px}
+.mslate .ms-board{background:#3E2B23;border-radius:4px 4px 12px 12px;padding:12px 18px 14px}
+.mslate .ms-meta{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#F0B7C6;margin-bottom:4px}
+.mslate .ms-line{display:block;font-size:15px;font-weight:800;letter-spacing:-.02em;color:#FFF6EF}
+.mslate.light .ms-board{background:#FFF6EF}
+.mslate.light .ms-meta{color:var(--rose-deep)}
+.mslate.light .ms-line{color:#3E2B23}
+.mslate.light .ms-arm{background:repeating-linear-gradient(115deg,#FFF6EF 0 16px,#E88CA5 16px 32px)}
+.mslate .ms-arm{transition:transform .18s}
+.mslate .ms-line{transition:opacity .45s .16s,transform .45s .16s}
+.mslate.wait .ms-arm{transform:rotate(-11deg)}
+.mslate.wait .ms-line{opacity:0;transform:translateX(-14px)}
+.mslate.hit .ms-arm{transition:transform .13s cubic-bezier(.6,0,1,.6)}
+.mslate.hit{animation:thud .18s .13s}
 #intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#FBF7F2;transition:opacity .5s,visibility .5s}
 #intro.out{opacity:0;visibility:hidden}
 #intro:focus{outline:none}
@@ -732,7 +748,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== 프로젝트 ===== -->
   <section class="sec" id="projects" aria-labelledby="projects-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">01</span><span class="sec-eyebrow">Now Showing</span></div>
+      <button type="button" class="mslate" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">SCENE 01 / 07 · Now Showing</span><span class="ms-line">첫 장면, 결과물부터 갑니다</span></span></button>
       <h2 id="projects-h" class="rv">작품부터 보여 드릴게요</h2>
       <p class="sec-lede rv">어떤 도구로 무엇을 만들 수 있는지 결과물로 보여 드립니다. 만든 과정과 숫자는 ‘자세히’에 있습니다.</p>
       <nav class="jump rv" aria-label="도구별 결과물">
@@ -845,7 +861,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== NG / OK ===== -->
   <section class="sec" id="caps" aria-labelledby="caps-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">02</span><span class="sec-eyebrow">NG &amp; OK Takes</span></div>
+      <button type="button" class="mslate" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">SCENE 02 / 07 · NG &amp; OK Takes</span><span class="ms-line">잠깐, NG 컷도 있어요</span></span></button>
       <h2 id="caps-h" class="rv">NG를 내고, 다시 찍었습니다</h2>
       <p class="sec-lede rv">잘된 컷만 남기지 않았습니다. 무엇이 틀렸고 어떻게 바꿨는지가 제가 일하는 방식입니다.</p>
       <ol class="takes">
@@ -861,7 +877,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== 크레딧 ===== -->
   <section class="sec" id="about" aria-labelledby="about-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">03</span><span class="sec-eyebrow">Credits</span></div>
+      <button type="button" class="mslate" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">SCENE 03 / 07 · Credits</span><span class="ms-line">이 컷들, 누가 만들었을까요?</span></span></button>
       <h2 id="about-h" class="rv">이 채널의 크레딧</h2>
       <p class="sec-lede rv">기획·촬영·편집·디자인·분석, 크레딧에 올라가는 이름은 모두 한 사람입니다.</p>
       <dl class="roll">
@@ -903,7 +919,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== 스토리 ===== -->
   <section class="sec" id="story" aria-labelledby="story-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">04</span><span class="sec-eyebrow">Making Film</span></div>
+      <button type="button" class="mslate" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">SCENE 04 / 07 · Making Film</span><span class="ms-line">카메라 뒤 이야기</span></span></button>
       <h2 id="story-h" class="rv">메이킹 필름</h2>
       <p class="story-quote rv">전공도, 현장도, 채널도 — <em>직접 해 보고 숫자로 확인</em>한 것들입니다.</p>
       <p class="story-txt rv">
@@ -956,7 +972,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== 다음 편 ===== -->
   <section class="sec" id="next" aria-labelledby="next-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">05</span><span class="sec-eyebrow">Coming Next</span></div>
+      <button type="button" class="mslate" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">SCENE 05 / 07 · Coming Next</span><span class="ms-line">입사 후 첫 세 편, 미리 보기</span></span></button>
       <h2 id="next-h" class="rv">다음 편 예고</h2>
       <p class="sec-lede rv">입사하면 이 세 편부터 찍겠습니다.</p>
       <div class="promise rv">
@@ -984,7 +1000,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== 시딩 프레임 ===== -->
   <section class="sec sec-line" id="proposal" aria-labelledby="proposal-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">06</span><span class="sec-eyebrow">Proposal</span></div>
+      <button type="button" class="mslate" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">SCENE 06 / 07 · Proposal</span><span class="ms-line">시딩은 다섯 단계로 찍습니다</span></span></button>
       <h2 id="proposal-h" class="rv">브랜드 숏폼·시딩 기획 프레임</h2>
       <p class="sec-lede rv">채널에서 검증한 방식을 인플루언서 시딩에 옮긴 다섯 단계입니다. 기획이 감이 아니라 순서로 굴러가도록, 마지막에 지표로 다시 첫 단계로 돌아옵니다.</p>
 
@@ -1015,7 +1031,7 @@ main,.ftr{position:relative;z-index:1}
   <!-- ===== 서류 ===== -->
   <section class="sec sec-line" id="docs" aria-labelledby="docs-h">
     <div class="wrap">
-      <div class="sec-head rv"><span class="sec-no">07</span><span class="sec-eyebrow">Documents</span></div>
+      <button type="button" class="mslate" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">SCENE 07 / 07 · Documents</span><span class="ms-line">끝나기 전에, 서류 확인</span></span></button>
       <h2 id="docs-h" class="rv">서류 한눈에 보기</h2>
       <p class="sec-lede rv">공개 페이지라 원본 파일은 올리지 않았습니다. 채용·협업 검토용 원본은 지원하실 때 이메일로 바로 보내드립니다.</p>
 
@@ -1051,6 +1067,7 @@ main,.ftr{position:relative;z-index:1}
   <section class="cta" id="contact" aria-labelledby="cta-h">
     <div class="wrap cta-in">
       <div>
+        <button type="button" class="mslate light" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">LAST SCENE</span><span class="ms-line">컷! 다음 장면은 함께 찍어요</span></span></button>
         <h2 id="cta-h">브랜드의 다음 숏폼을 함께 기획하고 싶습니다.</h2>
         <p>숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 자리에서 함께 일하고 싶습니다. 채용과 협업 제안은 아래로 보내 주세요.</p>
       </div>
@@ -1610,6 +1627,27 @@ main,.ftr{position:relative;z-index:1}
 </script>
 <script>
 (function () {
+  /* 슬레이트 "딱" 소리: 음원 파일 없이 브라우저에서 바로 만든다 */
+  window.slateClack = function (delay) {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    var ctx = new AC(), t = ctx.currentTime + (delay || 0.13);
+    if (ctx.resume) ctx.resume();
+    var len = Math.floor(ctx.sampleRate * 0.14), buf = ctx.createBuffer(1, len, ctx.sampleRate), data = buf.getChannelData(0);
+    for (var i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 7);
+    var src = ctx.createBufferSource(), band = ctx.createBiquadFilter(), gain = ctx.createGain();
+    src.buffer = buf; band.type = 'bandpass'; band.frequency.value = 1900; band.Q.value = 0.7; gain.gain.value = 1.1;
+    src.connect(band); band.connect(gain); gain.connect(ctx.destination); src.start(t);
+    var osc = ctx.createOscillator(), low = ctx.createGain();
+    osc.type = 'triangle'; osc.frequency.setValueAtTime(240, t); osc.frequency.exponentialRampToValueAtTime(90, t + 0.08);
+    low.gain.setValueAtTime(0.0001, ctx.currentTime); low.gain.setValueAtTime(0.4, t); low.gain.exponentialRampToValueAtTime(0.001, t + 0.1);
+    osc.connect(low); low.connect(ctx.destination); osc.start(t); osc.stop(t + 0.12);
+    setTimeout(function () { ctx.close(); }, 900);
+  };
+})();
+</script>
+<script>
+(function () {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var seen = false;
   try { seen = sessionStorage.getItem('intro') === '1'; sessionStorage.setItem('intro', '1'); } catch (e) {}
@@ -1631,27 +1669,10 @@ main,.ftr{position:relative;z-index:1}
       o.classList.add('out');
       setTimeout(function () { o.remove(); }, 600);
     };
-    /* 슬레이트 "딱" 소리: 음원 파일 없이 브라우저에서 바로 만든다 */
-    var clack = function () {
-      var AC = window.AudioContext || window.webkitAudioContext;
-      if (!AC) return;
-      var ctx = new AC(), t = ctx.currentTime + 0.13;
-      if (ctx.resume) ctx.resume();
-      var len = Math.floor(ctx.sampleRate * 0.14), buf = ctx.createBuffer(1, len, ctx.sampleRate), data = buf.getChannelData(0);
-      for (var i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 7);
-      var src = ctx.createBufferSource(), band = ctx.createBiquadFilter(), gain = ctx.createGain();
-      src.buffer = buf; band.type = 'bandpass'; band.frequency.value = 1900; band.Q.value = 0.7; gain.gain.value = 1.2;
-      src.connect(band); band.connect(gain); gain.connect(ctx.destination); src.start(t);
-      var osc = ctx.createOscillator(), low = ctx.createGain();
-      osc.type = 'triangle'; osc.frequency.setValueAtTime(240, t); osc.frequency.exponentialRampToValueAtTime(90, t + 0.08);
-      low.gain.setValueAtTime(0.0001, ctx.currentTime); low.gain.setValueAtTime(0.4, t); low.gain.exponentialRampToValueAtTime(0.001, t + 0.1);
-      osc.connect(low); low.connect(ctx.destination); osc.start(t); osc.stop(t + 0.12);
-      setTimeout(function () { ctx.close(); }, 900);
-    };
     slate.addEventListener('click', function () {
       if (done) return;
       done = true;
-      try { clack(); } catch (e) {}
+      try { window.slateClack(); } catch (e) {}
       slate.classList.add('hit');
       setTimeout(close, 650);
     });
@@ -1672,6 +1693,32 @@ main,.ftr{position:relative;z-index:1}
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  var slates = Array.prototype.slice.call(document.querySelectorAll('.mslate'));
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* 스크롤해서 도착하면 한 번 친다 (소리 없음) */
+  if (!still && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        setTimeout(function () { en.target.classList.remove('wait'); en.target.classList.add('hit'); }, 250);
+      });
+    }, { rootMargin: '0px 0px -18% 0px', threshold: 0.6 });
+    slates.forEach(function (el) { el.classList.add('wait'); io.observe(el); });
+  }
+  /* 누르면 다시 열었다가 소리와 함께 친다 */
+  slates.forEach(function (el) {
+    el.addEventListener('click', function () {
+      try { window.slateClack(0.31); } catch (e) {}
+      if (still) return;
+      el.classList.remove('hit'); el.classList.add('wait');
+      setTimeout(function () { el.classList.remove('wait'); el.classList.add('hit'); }, 180);
+    });
   });
 })();
 </script>
