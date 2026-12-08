@@ -713,8 +713,14 @@ body.scenes .scene-bar .mslate{display:block}
   .sb-next{width:100%}
 }
 .scene-back.show{display:block;position:fixed;left:16px;bottom:18px;z-index:90;background:#3E2B23;color:#FFF6EF;border:0;border-radius:999px;padding:11px 18px;font-size:13px;font-weight:800;cursor:pointer}
-#cut{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:#FBF7F2;opacity:0;visibility:hidden;transition:opacity .16s,visibility .16s}
-#cut.on{opacity:1;visibility:visible}
+#cut{position:fixed;inset:0;z-index:300;display:grid;place-items:center;visibility:hidden;background:rgba(251,247,242,0);transition:background .34s,opacity .3s}
+#cut.on{visibility:visible;background:rgba(251,247,242,1)}
+#cut.out{opacity:0}
+#cut .slate{width:min(560px,86vw);transition:transform .46s cubic-bezier(.2,.85,.25,1)}
+#cut .slate .slate-top,#cut .slate .slate-hinge{height:54px;border-radius:9px;background:repeating-linear-gradient(115deg,#3E2B23 0 38px,#E88CA5 38px 76px)}
+#cut .slate .slate-board{padding:30px 34px 32px;border-radius:0 0 20px 20px}
+#cut .slate-board b{font-size:3.2rem;margin-bottom:12px}
+#cut .slate-board span{font-size:14px}
 #cut .slate{cursor:default}
 #cut .slate:hover .slate-top{transform:rotate(-17deg)}
 #cut .slate.hit .slate-top{transform:rotate(0)}
@@ -1846,17 +1852,28 @@ body.scenes .scene-bar .mslate{display:block}
   /* 슬레이트를 치면: 큰 슬레이트가 올라와 "딱" 하고 다음 장면으로 */
   function clapTo(i) {
     if (busy) return;
-    try { window.slateClack(still ? 0.05 : 0.34); } catch (e) {}
-    if (still) { go(i); return; }
+    if (still) { try { window.slateClack(0.05); } catch (e) {} go(i); return; }
     busy = true;
     var slate = cut.querySelector('.slate');
-    slate.classList.remove('hit');
     cut.querySelector('b').textContent = 'SCENE ' + pad(i + 1);
     cut.querySelector('.slate-board span').textContent = list[i].line || 'Redi, Action!';
-    next.classList.add('hit');
+    /* 1) 큰 슬레이트를 작은 슬레이트 자리·크기에 겹쳐 놓는다 */
+    slate.classList.remove('hit'); cut.classList.remove('out');
+    slate.style.transition = 'none'; slate.style.transform = '';
+    var from = next.getBoundingClientRect(), to = slate.getBoundingClientRect();
+    var k = from.width / to.width;
+    slate.style.transform = 'translate(' + (from.left + from.width / 2 - (to.left + to.width / 2)) + 'px,' +
+      (from.bottom - k * to.height / 2 - (to.top + to.height / 2)) + 'px) scale(' + k + ')';
+    void slate.offsetWidth;
+    /* 2) 커지면서 화면 가운데로 */
+    next.style.visibility = 'hidden';
     cut.classList.add('on');
-    setTimeout(function () { go(i); slate.classList.add('hit'); }, 210);
-    setTimeout(function () { cut.classList.remove('on'); busy = false; }, 780);
+    slate.style.transition = ''; slate.style.transform = '';
+    try { window.slateClack(0.62); } catch (e) {}
+    /* 3) 탁! 그리고 다음 씬 */
+    setTimeout(function () { slate.classList.add('hit'); }, 490);
+    setTimeout(function () { go(i); next.style.visibility = ''; cut.classList.add('out'); }, 900);
+    setTimeout(function () { cut.classList.remove('on', 'out'); busy = false; }, 1220);
   }
   function setMode(scenes) {
     on = scenes;
