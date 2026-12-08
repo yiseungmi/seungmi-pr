@@ -562,7 +562,7 @@ main,.ftr{position:relative;z-index:1}
 .sns-menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .sns-menu a{flex:1 1 auto;display:flex;justify-content:center;gap:8px;padding:11px 16px;border-radius:11px;background:#FBF7F2;font-size:14px;font-weight:700;color:#3E2B23;white-space:nowrap}
 .sns-menu a:hover{background:#F7D6E1;text-decoration:none}
-@media (max-width:720px){.sns{flex:1 1 100%;width:100%}.cta-btns{align-items:stretch}}
+@media (max-width:720px){.cta-btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.cta-btns .btn{justify-content:center;padding-left:8px;padding-right:8px}}
 .jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .jump a{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:600;color:var(--muted)}
 .jump a b{color:var(--rose-deep)}
@@ -1460,18 +1460,12 @@ body.scenes main.combo #docs .req-h span{display:none}
       <div>
         <button type="button" class="mslate light" title="누르면 슬레이트를 칩니다"><span class="ms-arm" aria-hidden="true"></span><span class="ms-board"><span class="ms-meta">LAST SCENE</span><span class="ms-line">컷! 다음 장면은 함께 찍어요</span></span></button>
         <h2 id="cta-h">브랜드의 다음 숏폼을 함께 기획하고 싶습니다.</h2>
-        <p>숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 자리에서 함께 일하고 싶습니다. 채용과 협업 제안은 아래로 보내 주세요.</p>
+        <p>숏폼 콘텐츠 기획·분석, 상품기획, AI 콘텐츠 제작 자리에서 함께 일하고 싶습니다. @redi.action 채널은 아래에서 바로 보실 수 있어요.</p>
       </div>
       <div class="cta-btns">
-        <a class="btn btn-rose" href="mailto:imgnueseel@gmail.com">이메일 보내기 <span class="ar" aria-hidden="true">→</span></a>
-        <details class="sns">
-          <summary class="btn btn-line">@redi.action 보기</summary>
-          <div class="sns-menu">
-            <a href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램 <span aria-hidden="true">↗</span></a>
-            <a href="https://www.youtube.com/@redi.action" target="_blank" rel="noopener">유튜브 <span aria-hidden="true">↗</span></a>
-            <a href="https://www.tiktok.com/@redi.action" target="_blank" rel="noopener">틱톡 <span aria-hidden="true">↗</span></a>
-          </div>
-        </details>
+        <a class="btn btn-rose" href="https://www.instagram.com/redi.action/" target="_blank" rel="noopener">인스타그램 <span class="ar" aria-hidden="true">↗</span></a>
+        <a class="btn btn-line" href="https://www.youtube.com/@redi.action" target="_blank" rel="noopener">유튜브 <span class="ar" aria-hidden="true">↗</span></a>
+        <a class="btn btn-line" href="https://www.tiktok.com/@redi.action" target="_blank" rel="noopener">틱톡 <span class="ar" aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
