@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>이승미 · 뷰티 콘텐츠 마케터</title>
 <meta name="description" content="솔직함에서 출발해 데이터로 다듬는 콘텐츠 마케터 이승미. @redi.action 1인 운영, 유튜브 쇼츠 계속 시청 12.0%→32.5%, 인스타 첫 3초 건너뛰기 78.5%→44.3%, 듀이트리·AI 버추얼 모델·Bluron·시딩 프레임.">
-<meta name="theme-color" content="#FBF7F2">
+<meta name="theme-color" content="#141011">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="이승미 · 뷰티 콘텐츠 마케터">
 <meta property="og:description" content="솔직함에서 출발해, 데이터로 다듬는 콘텐츠 마케터. 숏폼 채널 1인 운영 · 계속 시청 32.5% · 비팔로워 98.9%.">
@@ -463,6 +463,147 @@ body.no-scroll{overflow:hidden}
   .rv{opacity:1;transform:none}
 }
 </style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<style id="editorial-theme">
+/* ===== 다크 에디토리얼 테마 · "레디, 액션!" 슬레이트 콘셉트 ===== */
+:root{
+  --bg:#141011;--bg-2:#191415;--card:#1D1719;--card-2:#221B1E;
+  --line:rgba(242,155,180,.2);--line-soft:rgba(242,155,180,.12);
+  --ink:#F8F1F0;--body:#DDD0D1;--muted:#C0AFB2;--faint:#A08E92;
+  --rose:#F29BB4;--rose-mid:#F29BB4;--rose-deep:#F6B3C6;
+  --rose-soft:rgba(242,155,180,.14);--rose-wash:rgba(242,155,180,.08);
+  --mint:#1B2B25;--mint-2:#18221E;--mint-ink:#B9E5D3;--mint-muted:#8FB9A8;
+  --dark:#141011;
+  --shadow-1:none;--shadow-2:0 26px 50px -30px rgba(0,0,0,.85);
+  --wrap:1040px;
+  --serif:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+main,.ftr{position:relative;z-index:1}
+#spark{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+
+.hdr{background:rgba(20,16,17,.84);border-bottom-color:var(--line)}
+.brand-mk,.bot-av{background:var(--rose);color:var(--dark)}
+.brand-tx,.nav a{font-size:13.5px}
+.btn-solid{background:var(--rose);color:var(--dark);box-shadow:0 14px 30px -18px rgba(242,155,180,.7)}
+.btn-solid:hover{background:#F8B2C6}
+.btn{border-radius:13px}
+.btn-rose{color:var(--dark)}
+.btn-line{color:var(--ink);border-color:var(--line)}
+.btn-line:hover{background:var(--rose-wash);border-color:var(--rose)}
+.skip{background:var(--rose);color:var(--dark)}
+
+/* 히어로 */
+.hero{padding-top:28px}
+.hero::before{background:radial-gradient(900px 560px at 100% 0%,rgba(242,155,180,.13),transparent 70%)}
+.masthead{position:relative;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:13px;margin-bottom:22px;border-bottom:1px solid var(--line);font:500 11.5px var(--mono);letter-spacing:.1em;color:var(--rose)}
+.hero-in{align-items:center;background:rgba(29,23,25,.9);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,4.4vw,48px)}
+.hero-eyebrow{font-family:var(--mono);color:var(--rose);margin-bottom:16px}
+.hero-name{font-family:var(--serif);font-size:clamp(2.7rem,6.6vw,4.5rem);font-weight:700;line-height:.98;letter-spacing:-.015em;color:#fff;margin:0 0 20px}
+.hero-name i{display:block;color:var(--rose);font-weight:500}
+.hero h1{font-size:clamp(1.45rem,2.7vw,2rem);line-height:1.38;font-weight:800;margin-bottom:18px}
+.hero h1 em{background:none;color:var(--rose)}
+.hero-lead{font-size:1rem;color:var(--muted)}
+.tag{background:transparent;color:var(--body)}
+
+/* 슬레이트 카드 */
+.hcard{background:#100D0E;padding:0 24px 24px;overflow:hidden;transform:rotate(1.4deg);border-radius:18px}
+.hcard::before{position:static;display:block;height:26px;margin:0 -24px 22px;border-radius:0;background:repeating-linear-gradient(115deg,#F8F1F0 0 22px,#141011 22px 44px)}
+.hcard-name{color:var(--ink)}
+.hcard-role{font-family:var(--mono);font-size:11px}
+.hcard-badge{font-family:var(--mono)}
+.hcard-stats{grid-template-columns:1fr}
+.hcard-stats div,.hcard-stats div+div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-left:0}
+.hcard-stats div+div{border-top:1px dashed var(--line)}
+.hcard-k{min-height:0}.hcard-k br{display:none}
+.hcard-v{margin:0;font-family:var(--mono);font-size:1.6rem}
+
+/* 숫자 타일 */
+.kpi{border-top:0;gap:12px;margin-top:14px}
+.kpi div,.kpi div+div,.kpi div:nth-child(n){background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.kpi-v{font-family:var(--mono);font-size:clamp(1.5rem,2.4vw,1.9rem)}
+.kpi-v em{display:block;margin:10px 0 0;font-size:12px}
+.kpi p.kpi-note{border-top:0;padding-top:2px}
+.kpi{padding-bottom:40px}
+
+.tick{background:var(--rose);border:0}
+.tick span,.tick span b,.tick .sep{color:var(--dark);font-family:var(--mono)}
+
+/* 섹션 */
+.sec{padding:80px 0}
+.sec-line{border-top:0}
+.sec-head{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:11px;margin-bottom:24px}
+.sec-no,.sec-eyebrow{font-family:var(--mono);color:var(--rose);font-weight:500;font-size:11.5px}
+.sec-no::before{content:"SCENE "}
+.sec h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
+.sec-head-row>div{width:100%}
+
+.story-quote{background:linear-gradient(135deg,rgba(242,155,180,.17),rgba(242,155,180,.03) 65%),var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 28px;max-width:none}
+
+.tl li.next{background:var(--rose);border-color:var(--rose)}
+.tl li.next h3,.tl li.next p,.tl li.next .tl-when{color:var(--dark)}
+.cap-stat b,.mb-stat b{font-family:var(--mono)}
+.cred-c li::before{background:var(--rose)}
+.ab.warn{background:var(--mint-2);border-color:rgba(185,229,211,.22)}
+.ab.warn h3{color:var(--mint-ink)}.ab.warn p{color:#A9CDBF}
+.promise,.cta{background:linear-gradient(140deg,#2A1D22,#1D1719 65%);color:var(--body)}
+.promise{border:1px solid var(--line)}
+
+.pcard-vis{border-bottom-color:var(--line)}
+.pcard-vis::after{background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px)}
+.pcard-vis b{font-family:var(--serif);font-weight:700;letter-spacing:-.01em}
+.vis-rose{background:linear-gradient(140deg,#4A2432,#2A171E)}
+.vis-mint{background:linear-gradient(140deg,#1F3A31,#16231E)}
+.vis-sand{background:linear-gradient(140deg,#43322A,#251C18)}
+.vis-ink{background:linear-gradient(140deg,#332438,#1D1521)}
+.vis-rose b,.vis-ink b{color:#F6B3C6}.vis-mint b{color:#B9E5D3}.vis-sand b{color:#EDD3B8}
+.pcard-vis small,.vis-ink small{color:#E6D8DA}
+
+.example{border-color:rgba(185,229,211,.2)}
+.ex-row{border-top-color:rgba(185,229,211,.16)}
+.ex-row dd{color:#D3E8DF}
+
+.ftr{background:#0E0B0C;border-top-color:var(--line)}
+.modal-bg{background:rgba(5,3,4,.76)}
+.modal-card{background:var(--card);border:1px solid var(--rose)}
+.modal-x{background:#2A2125}
+.modal-x:hover,.bot-x:hover{border-color:var(--rose)}
+.bot-btn,.bot-btn:hover{background:var(--rose);border-color:var(--rose);color:var(--dark)}
+.bot-btn-ic{background:var(--dark);border-color:var(--dark)}
+.bot-btn-tx small{color:#4A2A35}
+.bot{border-color:var(--rose);background:var(--card)}
+.msg.b .bub{background:var(--card-2)}
+.msg.u .bub{color:var(--dark)}
+.bot-send,.bot-send:hover{background:var(--rose);color:var(--dark)}
+.bot-in::placeholder{color:#8D7B80}
+.bot-body{scrollbar-color:#4A3A40 transparent}
+
+/* 인트로 슬레이트 */
+#intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#0E0B0C;transition:opacity .5s,visibility .5s}
+#intro.out{opacity:0;visibility:hidden}
+.slate{width:min(340px,82vw);color:var(--ink);font-family:var(--mono)}
+.slate-top,.slate-hinge{height:34px;background:repeating-linear-gradient(115deg,#F8F1F0 0 24px,#F29BB4 24px 48px);border-radius:6px}
+.slate-top{transform-origin:0 100%;transform:rotate(-17deg);animation:clap .34s .75s cubic-bezier(.6,0,1,.6) forwards}
+.slate-board{border:2px solid var(--rose);border-radius:0 0 14px 14px;padding:20px 22px;background:#1D1719}
+.slate-board b{display:block;font:700 2rem var(--serif);margin-bottom:10px}
+.slate-board span{display:block;font-size:11.5px;letter-spacing:.14em;color:var(--rose)}
+@keyframes clap{to{transform:rotate(0)}}
+
+@media (hover:hover) and (pointer:fine){
+  html,body{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2728%27%20height%3D%2728%27%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%2711%27%20fill%3D%27none%27%20stroke%3D%27%23F29BB4%27%20stroke-width%3D%271.4%27/%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%275%27%20fill%3D%27%23F29BB4%27/%3E%3C/svg%3E") 14 14,auto}
+  a,button,a *,button *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2732%27%20height%3D%2732%27%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%2714%27%20fill%3D%27%23F29BB4%27/%3E%3Cpath%20d%3D%27M12.5%209.5v13L23%2016z%27%20fill%3D%27%23141011%27/%3E%3C/svg%3E") 16 16,pointer}
+  input{cursor:text}
+}
+@media (max-width:1080px){.hcard{transform:none;max-width:none}}
+@media (max-width:900px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.sec{padding:56px 0}.hero{padding-top:18px}.hero-in{padding:22px 18px}.masthead span+span{display:none}}
+@media (prefers-reduced-motion:reduce){#intro,#spark{display:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -490,9 +631,11 @@ body.no-scroll{overflow:hidden}
   <!-- ===== 히어로 ===== -->
   <section class="hero" id="top">
     <div class="wrap">
+      <div class="masthead"><span>SEUNGMI LEE // TAKE 01</span><span>BEAUTY CONTENT MARKETER</span></div>
       <div class="hero-in">
         <div>
-          <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>Content Marketing Portfolio · 2026</p>
+          <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>CONTENT MARKETING PORTFOLIO · 2026</p>
+          <p class="hero-name" lang="en">SEUNGMI <i>Lee</i></p>
           <h1>솔직함에서 출발해,<br><em>데이터</em>로 다듬는<br>콘텐츠 마케터</h1>
           <p class="hero-lead">
             이승미입니다. 사람들이 열광하는 솔직하고 트렌디한 콘텐츠를 만듭니다.
@@ -521,15 +664,15 @@ body.no-scroll{overflow:hidden}
           </div>
           <div class="hcard-stats">
             <div>
-              <p class="hcard-k">최근 30일<br>조회수</p>
+              <p class="hcard-k">최근 30일 <br>조회수</p>
               <p class="hcard-v">6.4<em>천</em></p>
             </div>
             <div>
-              <p class="hcard-k">계속 시청<br>12.0% →</p>
+              <p class="hcard-k">계속 시청 <br>12.0% →</p>
               <p class="hcard-v">32.5<small>%</small></p>
             </div>
             <div>
-              <p class="hcard-k">조회 중<br>비팔로워</p>
+              <p class="hcard-k">조회 중 <br>비팔로워</p>
               <p class="hcard-v">98.9<small>%</small></p>
             </div>
           </div>
@@ -1437,6 +1580,39 @@ body.no-scroll{overflow:hidden}
   });
 
   addMsg('bot', GREET);
+})();
+</script>
+<script>
+(function () {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var seen = false;
+  try { seen = sessionStorage.getItem('intro') === '1'; sessionStorage.setItem('intro', '1'); } catch (e) {}
+  if (!seen && !location.hash) {
+    var o = document.createElement('div');
+    o.id = 'intro'; o.setAttribute('aria-hidden', 'true');
+    o.innerHTML = '<div class="slate"><div class="slate-top"></div><div class="slate-hinge"></div><div class="slate-board"><b>Ready, Action!</b><span>SEUNGMI LEE · SCENE 01 · TAKE 01</span></div></div>';
+    document.body.appendChild(o);
+    var close = function () { o.classList.add('out'); setTimeout(function () { o.remove(); }, 600); };
+    o.addEventListener('click', close);
+    setTimeout(close, 1700);
+  }
+  var c = document.createElement('canvas'), x = c.getContext('2d'), pts = [], w, h;
+  c.id = 'spark'; c.setAttribute('aria-hidden', 'true'); document.body.prepend(c);
+  function size() { w = c.width = innerWidth; h = c.height = innerHeight; }
+  size(); addEventListener('resize', size);
+  for (var i = 0; i < 34; i++) pts.push({ x: Math.random() * w, y: Math.random() * h, r: 1.5 + Math.random() * 3, v: .12 + Math.random() * .3, t: Math.random() * 6 });
+  (function draw() {
+    x.clearRect(0, 0, w, h);
+    pts.forEach(function (p) {
+      p.y -= p.v; p.t += .02; if (p.y < -8) { p.y = h + 8; p.x = Math.random() * w; }
+      x.fillStyle = 'rgba(242,155,180,' + (.2 + .25 * Math.abs(Math.sin(p.t))) + ')';
+      x.beginPath(); x.moveTo(p.x, p.y - p.r);
+      x.quadraticCurveTo(p.x, p.y, p.x + p.r, p.y); x.quadraticCurveTo(p.x, p.y, p.x, p.y + p.r);
+      x.quadraticCurveTo(p.x, p.y, p.x - p.r, p.y); x.quadraticCurveTo(p.x, p.y, p.x, p.y - p.r);
+      x.fill();
+    });
+    requestAnimationFrame(draw);
+  })();
 })();
 </script>
 </body>
