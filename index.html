@@ -463,28 +463,29 @@ body.no-scroll{overflow:hidden}
   .rv{opacity:1;transform:none}
 }
 </style>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 
 <style id="editorial-theme">
 /* ===== 에디토리얼 레이아웃 · "레디, 액션!" 슬레이트 콘셉트 (색은 기존 팔레트) ===== */
 :root{
   --wrap:1040px;
-  --serif:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --serif:var(--font);
+  --mono:var(--font);
 }
-body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+body,input,button{font-family:var(--font)}
+.tl-when,.pr-no,.frame .fn{font-family:var(--font)}
+.hcard-v,.kpi-v,.cap-stat b,.mb-stat b{font-variant-numeric:tabular-nums}
 main,.ftr{position:relative;z-index:1}
 #spark{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .btn{border-radius:13px}
 
 .hero{padding-top:28px}
-.masthead{position:relative;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:13px;margin-bottom:22px;border-bottom:1px solid var(--line);font:500 11.5px var(--mono);letter-spacing:.1em;color:var(--rose-deep)}
+.masthead{position:relative;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:13px;margin-bottom:22px;border-bottom:1px solid var(--line);font:700 11.5px var(--mono);letter-spacing:.1em;color:var(--rose-deep)}
 .hero-in{align-items:center;background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,4.4vw,48px)}
 .hero-eyebrow{font-family:var(--mono);margin-bottom:16px}
-.hero-name{font-family:var(--serif);font-size:clamp(2.7rem,6.6vw,4.5rem);font-weight:700;line-height:.98;letter-spacing:-.015em;color:var(--ink);margin:0 0 20px}
-.hero-name i{display:block;color:var(--rose-mid);font-weight:500}
+.hero-name{font-family:var(--serif);font-size:clamp(2.7rem,6.6vw,4.5rem);font-weight:900;line-height:1;letter-spacing:-.035em;color:var(--ink);margin:0 0 20px}
+.hero-name i{display:block;font-style:normal;color:var(--rose-mid);font-weight:900}
 .hero h1{font-size:clamp(1.45rem,2.7vw,2rem);line-height:1.38;font-weight:800;margin-bottom:18px}
 .hero-lead{font-size:1rem}
 
@@ -513,7 +514,7 @@ main,.ftr{position:relative;z-index:1}
 .sec-head-row>div{width:100%}
 .story-quote{background:linear-gradient(135deg,rgba(232,140,165,.17),rgba(232,140,165,.03) 65%),var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 28px;max-width:none}
 .cap-stat b,.mb-stat b{font-family:var(--mono)}
-.pcard-vis b{font-family:var(--serif);font-weight:700;letter-spacing:-.01em}
+.pcard-vis b{font-weight:900;letter-spacing:-.045em}
 
 #intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#FBF7F2;transition:opacity .5s,visibility .5s}
 #intro.out{opacity:0;visibility:hidden}
@@ -521,7 +522,7 @@ main,.ftr{position:relative;z-index:1}
 .slate-top,.slate-hinge{height:34px;background:repeating-linear-gradient(115deg,#3E2B23 0 24px,#E88CA5 24px 48px);border-radius:6px}
 .slate-top{transform-origin:0 100%;transform:rotate(-17deg);animation:clap .34s .75s cubic-bezier(.6,0,1,.6) forwards}
 .slate-board{border-radius:0 0 14px 14px;padding:20px 22px;background:#3E2B23}
-.slate-board b{display:block;font:700 2rem var(--serif);margin-bottom:10px;color:#FFF6EF}
+.slate-board b{display:block;font:900 2rem var(--font);margin-bottom:10px;color:#FFF6EF}
 .slate-board span{display:block;font-size:11.5px;letter-spacing:.14em;color:#F0B7C6}
 @keyframes clap{to{transform:rotate(0)}}
 
