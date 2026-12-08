@@ -601,13 +601,22 @@ main,.ftr{position:relative;z-index:1}
 }
 #intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#FBF7F2;transition:opacity .5s,visibility .5s}
 #intro.out{opacity:0;visibility:hidden}
-.slate{width:min(340px,82vw);font-family:var(--mono)}
-.slate-top,.slate-hinge{height:34px;background:repeating-linear-gradient(115deg,#3E2B23 0 24px,#E88CA5 24px 48px);border-radius:6px}
-.slate-top{transform-origin:0 100%;transform:rotate(-17deg);animation:clap .34s .75s cubic-bezier(.6,0,1,.6) forwards}
-.slate-board{border-radius:0 0 14px 14px;padding:20px 22px;background:#3E2B23}
+#intro:focus{outline:none}
+.intro-in{display:grid;justify-items:center;gap:22px}
+.slate{display:block;width:min(340px,82vw);font-family:var(--mono);text-align:left;background:none;border:0;padding:0;cursor:pointer}
+.slate:focus-visible{outline:3px solid var(--rose);outline-offset:10px;border-radius:10px}
+.slate>span{display:block}
+.slate .slate-top,.slate .slate-hinge{height:34px;background:repeating-linear-gradient(115deg,#3E2B23 0 24px,#E88CA5 24px 48px);border-radius:6px}
+.slate-top{transform-origin:0 100%;transform:rotate(-17deg);transition:transform .2s}
+.slate:hover .slate-top{transform:rotate(-23deg)}
+.slate .slate-board{border-radius:0 0 14px 14px;padding:20px 22px;background:#3E2B23}
 .slate-board b{display:block;font:900 2rem var(--font);margin-bottom:10px;color:#FFF6EF}
 .slate-board span{display:block;font-size:11.5px;letter-spacing:.14em;color:#F0B7C6}
-@keyframes clap{to{transform:rotate(0)}}
+.slate.hit .slate-top{transform:rotate(0);transition:transform .13s cubic-bezier(.6,0,1,.6)}
+.slate.hit{animation:thud .18s .13s}
+@keyframes thud{30%{transform:translateY(5px)}65%{transform:translateY(-2px)}}
+.intro-hint{font-size:14px;font-weight:800;color:var(--ink)}
+.intro-skip{background:none;border:0;padding:6px 10px;font-size:12.5px;color:var(--faint);text-decoration:underline;cursor:pointer}
 
 @media (max-width:1080px){.hcard{transform:none;width:100%;max-width:380px;justify-self:center}}
 @media (max-width:900px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -1606,12 +1615,51 @@ main,.ftr{position:relative;z-index:1}
   try { seen = sessionStorage.getItem('intro') === '1'; sessionStorage.setItem('intro', '1'); } catch (e) {}
   if (!seen && !location.hash) {
     var o = document.createElement('div');
-    o.id = 'intro'; o.setAttribute('aria-hidden', 'true');
-    o.innerHTML = '<div class="slate"><div class="slate-top"></div><div class="slate-hinge"></div><div class="slate-board"><b>Redi, Action!</b><span>SEUNGMI LEE · SCENE 01 · TAKE 01</span></div></div>';
+    o.id = 'intro'; o.tabIndex = -1;
+    o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', '인트로');
+    o.innerHTML = '<div class="intro-in"><button type="button" class="slate" aria-label="슬레이트를 치고 사이트 보기"><span class="slate-top"></span><span class="slate-hinge"></span><span class="slate-board"><b>Redi, Action!</b><span>SEUNGMI LEE · SCENE 01 · TAKE 01</span></span></button><p class="intro-hint">슬레이트를 눌러 주세요</p><button type="button" class="intro-skip">소리 없이 바로 보기</button></div>';
+    var behind = Array.prototype.filter.call(document.body.children, function (el) { return el.tagName !== 'SCRIPT' && !el.inert; });
+    behind.forEach(function (el) { el.inert = true; });
     document.body.appendChild(o);
-    var close = function () { o.classList.add('out'); setTimeout(function () { o.remove(); }, 600); };
-    o.addEventListener('click', close);
-    setTimeout(close, 1700);
+    document.body.classList.add('no-scroll');
+    var slate = o.querySelector('.slate'), done = false;
+    o.focus({ preventScroll: true });
+
+    var close = function () {
+      behind.forEach(function (el) { el.inert = false; });
+      document.body.classList.remove('no-scroll');
+      o.classList.add('out');
+      setTimeout(function () { o.remove(); }, 600);
+    };
+    /* 슬레이트 "딱" 소리: 음원 파일 없이 브라우저에서 바로 만든다 */
+    var clack = function () {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      var ctx = new AC(), t = ctx.currentTime + 0.13;
+      if (ctx.resume) ctx.resume();
+      var len = Math.floor(ctx.sampleRate * 0.14), buf = ctx.createBuffer(1, len, ctx.sampleRate), data = buf.getChannelData(0);
+      for (var i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 7);
+      var src = ctx.createBufferSource(), band = ctx.createBiquadFilter(), gain = ctx.createGain();
+      src.buffer = buf; band.type = 'bandpass'; band.frequency.value = 1900; band.Q.value = 0.7; gain.gain.value = 1.4;
+      src.connect(band); band.connect(gain); gain.connect(ctx.destination); src.start(t);
+      var osc = ctx.createOscillator(), low = ctx.createGain();
+      osc.type = 'triangle'; osc.frequency.setValueAtTime(240, t); osc.frequency.exponentialRampToValueAtTime(90, t + 0.08);
+      low.gain.setValueAtTime(0.0001, ctx.currentTime); low.gain.setValueAtTime(0.4, t); low.gain.exponentialRampToValueAtTime(0.001, t + 0.1);
+      osc.connect(low); low.connect(ctx.destination); osc.start(t); osc.stop(t + 0.12);
+      setTimeout(function () { ctx.close(); }, 900);
+    };
+    slate.addEventListener('click', function () {
+      if (done) return;
+      done = true;
+      try { clack(); } catch (e) {}
+      slate.classList.add('hit');
+      setTimeout(close, 650);
+    });
+    o.querySelector('.intro-skip').addEventListener('click', function () { if (!done) { done = true; close(); } });
+    o.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !done) { done = true; close(); }
+      else if (e.target === o && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); slate.click(); }
+    });
   }
 })();
 </script>
