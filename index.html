@@ -1078,6 +1078,7 @@ body.scenes main.combo #docs .req-h span{display:none}
 .slate.hit .slate-top{transform:rotate(0);transition:transform .13s cubic-bezier(.6,0,1,.6)}
 .slate.hit{animation:thud .18s .13s}
 @keyframes thud{30%{transform:translateY(5px)}65%{transform:translateY(-2px)}}
+.slate-board .sl-pre{display:block;font-family:var(--mono);font-size:13px;letter-spacing:.3em;color:#FFF6EF;margin-bottom:6px}
 .intro-hint{font-size:14px;font-weight:800;color:var(--ink)}
 .intro-skip{background:none;border:0;padding:6px 10px;font-size:12.5px;color:var(--faint);text-decoration:underline;cursor:pointer}
 
@@ -2167,7 +2168,7 @@ body.scenes main.combo #docs .req-h span{display:none}
     var o = document.createElement('div');
     o.id = 'intro'; o.tabIndex = -1;
     o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', '인트로');
-    o.innerHTML = '<div class="intro-in"><button type="button" class="slate" aria-label="슬레이트를 치고 사이트 보기"><span class="slate-top"></span><span class="slate-hinge"></span><span class="slate-board"><b>Redi, Action!</b><span>SEUNGMI LEE · SCENE 01 · TAKE 01</span></span></button><p class="intro-hint">슬레이트를 눌러 주세요</p><button type="button" class="intro-skip">소리 없이 바로 보기</button></div>';
+    o.innerHTML = '<div class="intro-in"><button type="button" class="slate" aria-label="슬레이트를 치고 사이트 보기"><span class="slate-top"></span><span class="slate-hinge"></span><span class="slate-board"><span class="sl-pre">I&#39;M REDI.</span><b>Redi, Action!</b><span>SEUNGMI LEE · SCENE 01 · TAKE 01</span></span></button><p class="intro-hint">슬레이트를 눌러 주세요</p><button type="button" class="intro-skip">소리 없이 바로 보기</button></div>';
     var behind = Array.prototype.filter.call(document.body.children, function (el) { return el.tagName !== 'SCRIPT' && !el.inert; });
     behind.forEach(function (el) { el.inert = true; });
     document.body.appendChild(o);
