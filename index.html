@@ -2459,6 +2459,123 @@ document.querySelectorAll('img[data-film]').forEach(function (img) {
   });
 })();
 </script>
+<script>
+/* GoatCounter 클릭 이벤트 추적: 정해진 UI 요소의 클릭만 익명 이벤트로 보냄 (입력값·개인정보 없음) */
+(function () {
+  'use strict';
+
+  function gcEvent(path, title) {
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: path, title: title, event: true });
+      }
+    } catch (e) {}
+  }
+
+  var PROJECT = {
+    p1: ['click/project-redi', '프로젝트 상세 · @redi.action 채널 운영'],
+    p2: ['click/project-daily', '프로젝트 상세 · 부트캠프 일상 영상'],
+    p5: ['click/project-interview', '프로젝트 상세 · 첫 면접 브이로그'],
+    p3: ['click/project-dewytree', '프로젝트 상세 · 듀이트리 신제품 라인'],
+    p4: ['click/project-bluron', '프로젝트 상세 · Bluron AI 콘텐츠']
+  };
+  var JUMP = {
+    '#w1': ['click/jump-cards', '점프 · Figma 카드뉴스'],
+    '#w4': ['click/jump-higgsfield', '점프 · Higgsfield AI 모델·광고 컷'],
+    '#w2': ['click/jump-shorts', '점프 · 숏폼 릴스·쇼츠'],
+    '#w3': ['click/jump-product', '점프 · 상품기획 신제품 라인'],
+    '#w6': ['click/jump-prompt', '점프 · AI 도구 프롬프트 스튜디오']
+  };
+  var NAV = {
+    '#projects': ['click/nav-projects', '내비 · 작품'],
+    '#caps': ['click/nav-caps', '내비 · NG·OK'],
+    '#about': ['click/nav-about', '내비 · 크레딧'],
+    '#docs': ['click/nav-docs', '내비 · 서류']
+  };
+  var CHIP = [
+    ['click/chatbot-chip-role', '챗봇 질문 · 맡을 수 있는 역할'],
+    ['click/chatbot-chip-data', '챗봇 질문 · 데이터 성과 사례'],
+    ['click/chatbot-chip-ng', '챗봇 질문 · NG에서 배운 것'],
+    ['click/chatbot-chip-plan', '챗봇 질문 · 다음 편 계획'],
+    ['click/chatbot-chip-docs', '챗봇 질문 · 서류는 어떻게 받나요?']
+  ];
+
+  document.addEventListener('click', function (e) {
+    try {
+      var t = e.target;
+      if (!t || typeof t.closest !== 'function') return;
+      var hit, v;
+
+      hit = t.closest('[data-proj]');
+      if (hit) { v = PROJECT[hit.getAttribute('data-proj')]; if (v) gcEvent(v[0], v[1]); return; }
+
+      hit = t.closest('[data-bot-open]');
+      if (hit) {
+        if (hit.closest('.nav')) gcEvent('click/chatbot-open-nav', '내비 · Q&A 챗봇 열기');
+        else if (hit.closest('.hero')) gcEvent('click/chatbot-open-hero', '히어로 · Q&A 챗봇에게 묻기');
+        else gcEvent('click/chatbot-open', 'Q&A 챗봇 열기');
+        return;
+      }
+
+      if (t.closest('#bot-btn')) { gcEvent('click/chatbot-fab', '플로팅 Q&A 챗봇 버튼'); return; }
+
+      hit = t.closest('#bot-chips .chip');
+      if (hit) {
+        var idx = Array.prototype.indexOf.call(document.querySelectorAll('#bot-chips .chip'), hit);
+        if (idx > -1 && CHIP[idx]) gcEvent(CHIP[idx][0], CHIP[idx][1]);
+        return;
+      }
+
+      hit = t.closest('.req-way');
+      if (hit) {
+        if (hit.classList.contains('req-copy')) gcEvent('click/docs-copy', '서류 요청 · 내용 복사');
+        else {
+          var rh = hit.getAttribute('href') || '';
+          if (rh.indexOf('mail.google.com') > -1) gcEvent('click/docs-send-gmail', '서류 요청 · Gmail로 보내기');
+          else if (rh.indexOf('outlook') > -1) gcEvent('click/docs-send-outlook', '서류 요청 · Outlook으로 보내기');
+          else if (rh.indexOf('mailto:') === 0) gcEvent('click/docs-send-mailto', '서류 요청 · 메일 앱으로 열기');
+        }
+        return;
+      }
+
+      if (t.closest('.sb-next')) { gcEvent('click/scene-next', '씬 바 · 다음 씬'); return; }
+      if (t.closest('.sb-prev')) { gcEvent('click/scene-prev', '씬 바 · 이전 씬'); return; }
+      if (t.closest('.sb-all')) { gcEvent('click/scene-all', '씬 바 · 전체 보기'); return; }
+      if (t.closest('.scene-back')) { gcEvent('click/scene-back', '씬 바 · 씬으로 보기'); return; }
+
+      var a = t.closest('a[href]');
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+
+      if (a.closest('.nav')) { v = NAV[href]; if (v) gcEvent(v[0], v[1]); return; }
+      if (a.closest('.brand')) { gcEvent('click/nav-brand', '헤더 · 로고(맨 위)'); return; }
+      if (a.closest('.hero-cta')) { gcEvent('click/hero-projects', '히어로 · 작품부터 보기'); return; }
+      if (a.closest('.jump')) { v = JUMP[href]; if (v) gcEvent(v[0], v[1]); return; }
+      if (a.closest('.ftr-top')) { gcEvent('click/footer-top', '푸터 · 맨 위로'); return; }
+
+      if (href.indexOf('https://www.instagram.com/reel/') === 0) { gcEvent('click/video-interview-instagram', '영상 · 첫 면접 브이로그 (인스타그램)'); return; }
+      if (href === 'https://www.instagram.com/redi.action/') { gcEvent('click/social-instagram', '인스타그램 @redi.action'); return; }
+      if (href === 'https://www.youtube.com/@redi.action') { gcEvent('click/social-youtube', '유튜브 @redi.action'); return; }
+      if (href === 'https://www.tiktok.com/@redi.action') { gcEvent('click/social-tiktok', '틱톡 @redi.action'); return; }
+      if (href.indexOf('youtu.be/bozUawfieJo') > -1) { gcEvent('click/video-daily', '영상 · 부트캠프 일상 (유튜브)'); return; }
+      if (href.indexOf('DDR_IHTBnps') > -1) { gcEvent('click/video-interview', '영상 · 첫 면접 브이로그 (유튜브)'); return; }
+      if (href.indexOf('q8-iStUGqhA') > -1) { gcEvent('click/video-bluron', '영상 · Bluron 광고 (유튜브)'); return; }
+      if (href === 'prompt/') { gcEvent('click/prompt-studio', '숏폼 프롬프트 스튜디오 체험판'); return; }
+      if (href.indexOf('mailto:imgnueseel@gmail.com') === 0) { gcEvent('click/email', '이메일 imgnueseel@gmail.com'); return; }
+    } catch (err) {}
+  }, true);
+
+  /* 폼 제출(버튼 클릭 또는 Enter) — 입력 내용은 보내지 않고 제출 사실만 기록 */
+  document.addEventListener('submit', function (e) {
+    try {
+      var f = e.target;
+      if (!f || !f.closest) return;
+      if (f.id === 'bot-form') gcEvent('click/chatbot-ask', '챗봇 질문 보내기');
+      else if (f.closest('.docs-form')) gcEvent('click/docs-request', '서류 요청 · 요청 메일 만들기');
+    } catch (err) {}
+  }, true);
+})();
+</script>
 <script data-goatcounter="https://seungmi.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
