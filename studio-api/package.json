@@ -1,0 +1,7 @@
+{
+  "name": "seungmi-studio-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "숏폼 프롬프트 스튜디오 서버",
+  "engines": { "node": "24.x" }
+}
