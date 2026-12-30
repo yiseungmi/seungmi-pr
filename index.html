@@ -2570,7 +2570,11 @@ document.querySelectorAll('img[data-film]').forEach(function (img) {
     try {
       var f = e.target;
       if (!f || !f.closest) return;
-      if (f.id === 'bot-form') gcEvent('click/chatbot-ask', '챗봇 질문 보내기');
+      if (f.id === 'bot-form') {
+        var inp = f.querySelector('.bot-in');
+        if (inp && !inp.value.trim()) return; /* 빈 입력으로 보낸 경우는 세지 않음 (내용은 전송하지 않음) */
+        gcEvent('click/chatbot-ask', '챗봇 질문 보내기');
+      }
       else if (f.closest('.docs-form')) gcEvent('click/docs-request', '서류 요청 · 요청 메일 만들기');
     } catch (err) {}
   }, true);
